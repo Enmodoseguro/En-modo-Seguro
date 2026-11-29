@@ -1,7 +1,43 @@
 {
-  "actualizado": "2026-11-28T14:16-03:00",
+  "actualizado": "2026-11-29T14:21-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "Allianz advierte: el AI washing puede costar hasta US$100 millones",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Allianz advirtió el 7/11/2024 que el \"AI washing\" —presentar soluciones como IA sin respaldo— podría costar hasta US$100 millones. Recomienda validación…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-11-29",
+      "url": "https://mercadosyseguros.com/allianz-advierte-el-ai-washing-puede-costar-hasta-us100-millones/",
+      "imagen": ""
+    },
+    {
+      "titulo": "NAIC mantiene revisión de IA y evalúa datos de surplus lines",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La NAIC anunció el 28/11/2025 que seguirá con la revisión de políticas sobre inteligencia artificial en seguros y que añadirá datos de surplus lines sobre primas y…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-11-29",
+      "url": "https://mercadosyseguros.com/naic-mantiene-revision-de-ia-y-evalua-datos-de-surplus-lines/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Configurar GLM-5.4 en Claude Code y Cursor",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com GLM-5.4, anunciado el 23/11/2026, puede usarse en Claude Code (Anthropic Messages: glm-5.4 o glm-5.4[1m]) y en Cursor (OpenAI compatible: GLM-5.4). Esta guía explica…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-11-29",
+      "url": "https://mercadosyseguros.com/configurar-glm-5-4-en-claude-code-y-cursor/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Wiki Markdown para agentes: ranking por grafo y BM25",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El script wiki_rank.py (publicado el 23/11/2026 en dev.to por affineofficial) combina PageRank y BM25 para priorizar páginas en una wiki Markdown; detecta links…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-11-29",
+      "url": "https://mercadosyseguros.com/wiki-markdown-para-agentes-ranking-por-grafo-y-bm25/",
+      "imagen": ""
+    },
     {
       "titulo": "Consejo de SureEV a insurtechs: apuntar a necesidades específicas",
       "resumen": "Contenido publicado en el sitio mercadosyseguros.com David Martínez, CEO de SureEV, pidió en 2026 que las insurtechs diseñen coberturas específicas para vehículos eléctricos (batería, asistencia de carga, software) para…",
@@ -39,6 +75,15 @@
       "imagen": ""
     },
     {
+      "titulo": "Horacio Rocha y Juan Pablo Rodríguez: el rol del productor asesor, capacitación y riesgos emergentes",
+      "resumen": "Horacio Rocha (director técnico) y Juan Pablo Rodríguez (director comercial) de la organización Técnica y Servicios dialogan con Aníbal Cejas sobre la actualidad de los productores asesores de seguros (PAS), los…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-11-28",
+      "url": "https://elseguroenaccion.com.ar/horacio-rocha-y-juan-pablo-rodriguez-el-rol-del-productor-asesor-capacitacion-y-riesgos-emergentes/",
+      "imagen": ""
+    },
+    {
       "titulo": "Siniestralidad en caución sube del 14% al 48% y lo absorbió el reaseguro",
       "resumen": "Contenido publicado en el sitio mercadosyseguros.com La siniestralidad del ramo caución escaló del 14% al 48% a junio de 2026; Prudencia Seguros indica que el reaseguro absorbió la mayor parte del impacto, mientras…",
       "fuente": "Mercado y Seguros",
@@ -54,24 +99,6 @@
       "categoria": "Mercado",
       "fecha": "2026-11-27",
       "url": "https://mercadosyseguros.com/seguros-a-medida-para-pymes-nueva-oferta-de-pyme-protegida/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Reunión del Comité de Control Interno de la SSN con la SIGEN",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El 17 de noviembre la SSN y la SIGEN realizaron la 12ª reunión del Comité de Control Interno para evaluar avances, definir nuevos plazos y fortalecer los mecanismos…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-11-27",
-      "url": "https://mercadosyseguros.com/reunion-del-comite-de-control-interno-de-la-ssn-con-la-sigen/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Lavarropas automático: cómo prevenir riesgos en el hogar",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El uso del lavarropas automático exige precauciones por riesgos eléctricos, fugas y sobrecargas. Revisá mangueras mensualmente, reemplazalas cada 3 a 5 años y respetá…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-27",
-      "url": "https://mercadosyseguros.com/lavarropas-automatico-como-prevenir-riesgos-en-el-hogar/",
       "imagen": ""
     },
     {
@@ -117,24 +144,6 @@
       "categoria": "Mercado",
       "fecha": "2026-11-27",
       "url": "https://nbs.ar/banco-nacion-financiamiento-productivo-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Ranking septiembre 2026: las 50 patrimoniales y mixtas que más facturaron",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com En septiembre de 2026 las 50 patrimoniales y mixtas facturaron 4.867.557.432 miles de pesos, 24,54% más que en septiembre de 2025. Federación Patronal Seguros lideró…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-26",
-      "url": "https://mercadosyseguros.com/ranking-septiembre-2026-las-50-patrimoniales-y-mixtas-que-mas-facturaron/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AALPS cierra inscripciones para curso de gestión de siniestros",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com AALPS cerró inscripciones para el curso \"Gestión de siniestros en el sector asegurador\", que comienza el 11 de enero, dura ocho meses y se dicta 100% online. El…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-26",
-      "url": "https://mercadosyseguros.com/aalps-cierra-inscripciones-para-curso-de-gestion-de-siniestros/",
       "imagen": ""
     },
     {
@@ -207,15 +216,6 @@
       "categoria": "Regulación",
       "fecha": "2026-11-26",
       "url": "https://elseguroenaccion.com.ar/if-2026-112227646-apn-geyessn-tasa-testigo-rentas-vitalicias-previsionales-noviembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-112073123-APN-GEYE#SSN – DE COBERTURA DE COMPROMISOS EXIGIBLES Y SINIESTROS LIQUIDADOS A PAGAR – JUNIO DE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-11-26",
-      "url": "https://elseguroenaccion.com.ar/if-2026-112073123-apn-geyessn-de-cobertura-de-compromisos-exigibles-y-siniestros-liquidados-a-pagar-junio-de-2026/",
       "imagen": ""
     }
   ]
