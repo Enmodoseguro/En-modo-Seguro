@@ -1,23 +1,131 @@
 {
-  "actualizado": "2026-11-29T14:21-03:00",
+  "actualizado": "2026-11-30T18:51-03:00",
   "total": 24,
   "noticias": [
     {
-      "titulo": "Allianz advierte: el AI washing puede costar hasta US$100 millones",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Allianz advirtió el 7/11/2024 que el \"AI washing\" —presentar soluciones como IA sin respaldo— podría costar hasta US$100 millones. Recomienda validación…",
+      "titulo": "SSN multa a Providencia por $30,36 M por enviar estados fuera de plazo",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La SSN sancionó a Providencia Compañía Argentina de Seguros S.A. con $30.360.170,07 por presentar fuera de plazo los estados contables al 30/06/2026; la resolución,…",
       "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-29",
-      "url": "https://mercadosyseguros.com/allianz-advierte-el-ai-washing-puede-costar-hasta-us100-millones/",
+      "categoria": "Regulación",
+      "fecha": "2026-11-30",
+      "url": "https://mercadosyseguros.com/ssn-multa-a-providencia-por-3036-m-por-enviar-estados-fuera-de-plazo/",
       "imagen": ""
     },
     {
-      "titulo": "NAIC mantiene revisión de IA y evalúa datos de surplus lines",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La NAIC anunció el 28/11/2025 que seguirá con la revisión de políticas sobre inteligencia artificial en seguros y que añadirá datos de surplus lines sobre primas y…",
+      "titulo": "Excedente de capital de aseguradoras a junio de 2026",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com A junio de 2026 el indicador G muestra compañías con excedentes por encima del 100% y una que alcanzó más del 600% en 2024 (cerca del 500% en 2026). Varias…",
       "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://mercadosyseguros.com/excedente-de-capital-de-aseguradoras-a-junio-de-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Autoridades de tránsito: deben dar ejemplo al conducir",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Dos incidentes recientes con patrulleros —en Lomas de Zamora y Las Heras— muestran conductas de riesgo de fuerzas policiales. Expertos piden capacitación práctica en…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://mercadosyseguros.com/autoridades-de-transito-deben-dar-ejemplo-al-conducir/",
+      "imagen": ""
+    },
+    {
+      "titulo": "National Brokers celebró el cierre de 2026 con foco en la innovación tecnológica, la expansión reaseguradora y el recambio generacional",
+      "resumen": "National Brokers, una de las principales firmas de brokers de seguros del país con más de 35 años de trayectoria, celebró el cierre de un 2026 de fuerte consolidación y crecimiento, y delineó sus ejes estratégicos de…",
+      "fuente": "100% Seguro",
       "categoria": "Innovación",
-      "fecha": "2026-11-29",
-      "url": "https://mercadosyseguros.com/naic-mantiene-revision-de-ia-y-evalua-datos-de-surplus-lines/",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/national-brokers-celebro-el-cierre-de-2026-con-foco-en-la-innovacion-tecnologica-la-expansion-reaseguradora-y-el-recambio-generacional/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/Discurso.jpg"
+    },
+    {
+      "titulo": "Mapfre y Sanos anuncian una alianza estratégica para ampliar el acceso a soluciones de protección y bienestar",
+      "resumen": "La empresa argentina de medicina prepaga incorporará a su oferta seguros de Vida y Seguros Generales de Mapfre. La aseguradora capacitó a la red comercial de Sanos sobre los productos y sus coberturas para acompañar la…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/mapfre-y-sanos-anuncian-una-alianza-estrategica-para-ampliar-el-acceso-a-soluciones-de-proteccion-y-bienestar/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La IA sale del laboratorio y empieza a meterse en el corazón del negocio asegurador",
+      "resumen": "Los responsables tecnológicos de Sancor Seguros, La Segunda y La Caja cuentan cómo están llevando la inteligencia artificial desde las primeras pruebas hacia procesos concretos de suscripción, siniestros, cobranzas,…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/la-ia-sale-del-laboratorio-y-empieza-a-meterse-en-el-corazon-del-negocio-asegurador/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/Marcelo-Bertola-CIO-CTO-del-Grupo-Sancor-Seguros.jpeg"
+    },
+    {
+      "titulo": "Fullcober celebró junto al mercado asegurador en vísperas de sus 10 años de trayectoria",
+      "resumen": "En la antesala de sus diez años de trayectoria en el mercado, Fullcober realizó su primer evento institucional, reuniendo a clientes, socios estratégicos y referentes de distintos sectores de la industria. La…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/fullcober-celebro-junto-al-mercado-asegurador-en-visperas-de-sus-10-anos-de-trayectoria/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/DFA9C977-C2F2-4933-96CA-7A4175AE3931.jpg"
+    },
+    {
+      "titulo": "Balances de las aseguradoras: accedé de manera interactiva a los rankings completos al 30 de septiembre de 2026",
+      "resumen": "La entrada Balances de las aseguradoras: accedé de manera interactiva a los rankings completos al 30 de septiembre de 2026 se publicó primero en 100% SEGURO .",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/informe-de-mercado-de-seguros-al-30-de-septiembre-de-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Federación Patronal ART impulsa mejoras ergonómicas en la industria manufacturera y promueve la reducción de la siniestralidad",
+      "resumen": "A través del acompañamiento técnico a empresas del sector, la aseguradora trabajó en la identificación de riesgos ergonómicos, la implementación de mejoras en los procesos productivos y la gestión de acciones…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/federacion-patronal-art-impulsa-mejoras-ergonomicas-en-la-industria-manufacturera-y-promueve-la-reduccion-de-la-siniestralidad/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Respaldo económico ante imprevistos: el seguro de salud de La Segunda que complementa coberturas médicas tradicionales y ahora se cotiza online",
+      "resumen": "A un año de su lanzamiento, la cobertura suma beneficios diarios y se puede contratar desde el celular en cuatro pasos, con el respaldo de la red de Productores Asesores. La entrada Respaldo económico ante imprevistos:…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/respaldo-economico-ante-imprevistos-el-seguro-de-salud-de-la-segunda-que-complementa-coberturas-medicas-tradicionales-y-ahora-se-cotiza-online/",
+      "imagen": ""
+    },
+    {
+      "titulo": "CESVI Argentina realizó su segundo ensayo de impacto delantero sobre un vehículo 100% eléctrico",
+      "resumen": "El BAIC EU5 fue el protagonista de una nueva prueba de impacto realizada por CESVI Argentina. Entre las primeras observaciones se detectaron deformaciones en el capot, daños en el parante delantero derecho y…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/cesvi-argentina-realizo-su-segundo-ensayo-de-impacto-delantero-sobre-un-vehiculo-100-electrico/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/dsc03752__1_.jpg"
+    },
+    {
+      "titulo": "Carnes de pastura, cortes poco habituales y platos de bodegón contemporáneo en Palermo",
+      "resumen": "La entrada Carnes de pastura, cortes poco habituales y platos de bodegón contemporáneo en Palermo se publicó primero en Informe Operadores de Mercado .",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://informeoperadores.com.ar/2026/11/30/carnes-de-pastura-cortes-poco-habituales-y-platos-de-bodegon-contemporaneo-en-palermo/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/11/ficha-822.jpg"
+    },
+    {
+      "titulo": "Economía 2027: dos escenarios, entre la actividad y las reservas",
+      "resumen": "Irina Moroni, economista jefe de Fundación Capital, analiza dos posibles escenarios para la economía argentina en 2027. La recuperación de la actividad, la acumulación de reservas internacionales y la reducción de la…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://nbs.ar/economia-2027-dos-escenarios-entre-la-actividad-y-las-reservas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Hernán Barrea: “La tokenización viene a ampliar el universo de potenciales inversores”",
+      "resumen": "Hernán Barrea, director comercial de Grupo Transatlántica, analiza cómo la tokenización inmobiliaria amplía el acceso a nuevos inversores, facilita la diversificación de carteras y complementa el mercado tradicional.…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://nbs.ar/hernan-barrea-tokenizacion-inmobiliaria-inversores/",
       "imagen": ""
     },
     {
@@ -36,24 +144,6 @@
       "categoria": "Mercado",
       "fecha": "2026-11-29",
       "url": "https://mercadosyseguros.com/wiki-markdown-para-agentes-ranking-por-grafo-y-bm25/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Consejo de SureEV a insurtechs: apuntar a necesidades específicas",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com David Martínez, CEO de SureEV, pidió en 2026 que las insurtechs diseñen coberturas específicas para vehículos eléctricos (batería, asistencia de carga, software) para…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-11-28",
-      "url": "https://mercadosyseguros.com/consejo-de-sureev-a-insurtechs-apuntar-a-necesidades-especificas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Progressive lanza Snapshot Pro para flotas con dispositivos elegibles",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Progressive presentó Snapshot Pro, que integra Snapshot ProView y Smart Haul y permite a flotas usar dispositivos telemáticos elegibles propios o provistos por la…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-28",
-      "url": "https://mercadosyseguros.com/progressive-lanza-snapshot-pro-para-flotas-con-dispositivos-elegibles/",
       "imagen": ""
     },
     {
@@ -102,6 +192,15 @@
       "imagen": ""
     },
     {
+      "titulo": "Reunión del Comité de Control Interno de la SSN con la SIGEN",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El 17 de noviembre la SSN y la SIGEN realizaron la 12ª reunión del Comité de Control Interno para evaluar avances, definir nuevos plazos y fortalecer los mecanismos…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-11-27",
+      "url": "https://mercadosyseguros.com/reunion-del-comite-de-control-interno-de-la-ssn-con-la-sigen/",
+      "imagen": ""
+    },
+    {
       "titulo": "AACS y CESSI: la digitalización gana terreno y la rentabilidad vuelve al centro del debate",
       "resumen": "En un programa especial de 100% SEGURO, analizamos la quinta edición del Índice de Maduración Digital, elaborado por la Asociación Argentina de Compañías de Seguros (AACS) y la Cámara de la Industria Argentina del…",
       "fuente": "100% Seguro",
@@ -117,105 +216,6 @@
       "categoria": "Mercado",
       "fecha": "2026-11-27",
       "url": "https://100seguro.com.ar/allianz-se-sumo-al-programa-de-educacion-financiera-de-junior-achievement-en-argentina/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El respaldo de una historia, el impulso de lo que viene: Mapfre cumple 40 años en Argentina",
-      "resumen": "La cercanía, la solvencia y la calidad de atención son los ejes de la campaña con la que Mapfre celebra sus 40 años en Argentina, con presencia en redes sociales, vía pública y medios del sector asegurador. Mapfre…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-11-27",
-      "url": "https://informeoperadores.com.ar/2026/11/27/el-respaldo-de-una-historia-el-impulso-de-lo-que-viene-mapfre-cumple-40-anos-en-argentina/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Sobran dólares, falta actividad: el costo económico del ajuste",
-      "resumen": "Guido Zack, director de Economía de Fundar, analiza por qué el superávit comercial y el ingreso de dólares no logran revertir la debilidad de la actividad económica argentina. Advierte sobre el impacto del ajuste en las…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-11-27",
-      "url": "https://nbs.ar/sobran-dolares-falta-actividad-el-costo-economico-del-ajuste/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Banco Nación: el financiamiento productivo ya alcanza los ARS 15,61 billones",
-      "resumen": "Banco Nación alcanzó los 15,61 billones de pesos en financiamiento productivo durante 2026, con 53.000 empresas beneficiadas. Gastón Álvarez, gerente general de la entidad, analiza las líneas de crédito, el crecimiento…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-11-27",
-      "url": "https://nbs.ar/banco-nacion-financiamiento-productivo-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Black Friday: cómo controlar las flotas en uno de los mayores picos de demanda del año",
-      "resumen": "Cada edición de Black Friday moviliza miles de compras en pocos días y pone en marcha una enorme operación logística. Y no es solo la fecha en sí, la proximidad de las fiestas de fin de año también impulsa la demanda.…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-26",
-      "url": "https://100seguro.com.ar/black-friday-como-controlar-las-flotas-en-uno-de-los-mayores-picos-de-demanda-del-ano/",
-      "imagen": ""
-    },
-    {
-      "titulo": "THB Regional renueva por segundo año consecutivo su certificación Great Place to Work®",
-      "resumen": "El 94% de las personas que integran la compañía considera que THB Regional es un gran lugar para trabajar. La entrada THB Regional renueva por segundo año consecutivo su certificación Great Place to Work® se publicó…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-26",
-      "url": "https://100seguro.com.ar/thb-regional-renueva-por-segundo-ano-consecutivo-su-certificacion-great-place-to-work/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/THB-Regional-GPTW.png"
-    },
-    {
-      "titulo": "La moto gana terreno como solución de movilidad: qué tener en cuenta antes de asegurarla",
-      "resumen": "ENTREVISTA 100% SEGURO.- El crecimiento de los patentamientos de motos y su consolidación como alternativa de movilidad cotidiana están transformando las necesidades de protección de sus usuarios. Ya sea para…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-26",
-      "url": "https://100seguro.com.ar/la-moto-gana-terreno-como-solucion-de-movilidad-que-tener-en-cuenta-antes-de-asegurarla/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/Alejandro-Mena-La-Caja-6.jpg"
-    },
-    {
-      "titulo": "Estudiantes va por la gloria: todo lo que tenés que saber para viajar en auto a Uruguay y alentar sin contratiempos",
-      "resumen": "Miles de hinchas del Pincha preparan las caravanas desde La Plata rumbo a Montevideo para acompañar al equipo en una final histórica de la Copa Libertadores. Para quienes viajen en auto, hay algunas cuestiones…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-26",
-      "url": "https://100seguro.com.ar/estudiantes-va-por-la-gloria-todo-lo-que-tenes-que-saber-para-viajar-en-auto-a-uruguay-y-alentar-sin-contratiempos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los riesgos de la inteligencia artificial ponen a prueba los límites de la asegurabilidad",
-      "resumen": "Un informe de Zurich y la Universidad de St. Gallen advierte que la expansión de la IA puede amplificar pérdidas conocidas y propagarlas entre empresas, sectores y países. La concentración en proveedores tecnológicos…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-11-26",
-      "url": "https://100seguro.com.ar/los-riesgos-de-la-inteligencia-artificial-ponen-a-prueba-los-limites-de-la-asegurabilidad/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Solo el 1% de las aseguradoras ya mide el retorno de su inversión en IA, pese a que el 82% la considera prioritaria",
-      "resumen": "El dato surge del \"2026 Global Insurance CEO Outlook\", elaborado por KPMG a partir de una encuesta a 100 máximos ejecutivos del sector. Aunque las compañías prevén destinar una parte creciente de sus presupuestos a…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-26",
-      "url": "https://100seguro.com.ar/solo-el-1-de-las-aseguradoras-ya-mide-el-retorno-de-su-inversion-en-ia-pese-a-que-el-82-la-considera-prioritaria/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-112228105-APN-GEYE#SSN – Tasa Testigo Seguro de Retiro Voluntario –Noviembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-11-26",
-      "url": "https://elseguroenaccion.com.ar/if-2026-112228105-apn-geyessn-tasa-testigo-seguro-de-retiro-voluntario-noviembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-112227646-APN-GEYE#SSN – Tasa Testigo Rentas Vitalicias Previsionales – Noviembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-11-26",
-      "url": "https://elseguroenaccion.com.ar/if-2026-112227646-apn-geyessn-tasa-testigo-rentas-vitalicias-previsionales-noviembre-de-2026/",
       "imagen": ""
     }
   ]
