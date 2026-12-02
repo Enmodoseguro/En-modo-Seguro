@@ -1,32 +1,113 @@
 {
-  "actualizado": "2026-11-30T18:51-03:00",
+  "actualizado": "2026-12-02T03:29-03:00",
   "total": 24,
   "noticias": [
     {
-      "titulo": "SSN multa a Providencia por $30,36 M por enviar estados fuera de plazo",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La SSN sancionó a Providencia Compañía Argentina de Seguros S.A. con $30.360.170,07 por presentar fuera de plazo los estados contables al 30/06/2026; la resolución,…",
-      "fuente": "Mercado y Seguros",
+      "titulo": "«La emoción decide y la razón justifica: por qué la experiencia de cliente es una diferencia estratégica»",
+      "resumen": "Cristina Miglio, presidente de DEC Argentina, explica en diálogo con El Seguro en Acción por qué la experiencia de cliente (CX) dejó de ser una moda para convertirse en un proceso de transformación cultural que lleva…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-02",
+      "url": "https://elseguroenaccion.com.ar/la-emocion-decide-y-la-razon-justifica-por-que-la-experiencia-de-cliente-es-una-diferencia-estrategica/",
+      "imagen": ""
+    },
+    {
+      "titulo": "823",
+      "resumen": "La entrada 823 se publicó primero en Informe Operadores de Mercado .",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-02",
+      "url": "https://informeoperadores.com.ar/2026/12/01/823/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Tapa-823-R90.jpg"
+    },
+    {
+      "titulo": "Ciberseguridad en la era de la IA: los incidentes se duplican en un semestre y el tiempo de intrusión ya se mide en segundos",
+      "resumen": "Tras las últimas interrupciones masivas en servicios críticos globales y la alerta urgente del FBI sobre el uso malicioso de herramientas de auditoría, Marsh analiza el nuevo escenario de amenazas. Los datos más…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-01",
+      "url": "https://100seguro.com.ar/ciberseguridad-en-la-era-de-la-ia-los-incidentes-se-duplican-en-un-semestre-y-el-tiempo-de-intrusion-ya-se-mide-en-segundos/",
+      "imagen": ""
+    },
+    {
+      "titulo": "De la experimentación al retorno operativo: las cinco tendencias tecnológicas que definirán los negocios en Argentina en 2027",
+      "resumen": "La agenda corporativa para el próximo año estará marcada por el despliegue de agentes autónomos de IA, la exigencia de gobernanza sobre los datos y una ciberseguridad obligada a responder frente a amenazas automatizadas…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-01",
+      "url": "https://100seguro.com.ar/de-la-experimentacion-al-retorno-operativo-las-cinco-tendencias-tecnologicas-que-definiran-los-negocios-en-argentina-en-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "En 2026, Strix consolida un 97% de eficiencia operativa en recuperos en todo el país",
+      "resumen": "Los datos corresponden a los resultados operativos acumulados entre enero y octubre de este año, en un mercado caracterizado por el aumento de las denuncias de robo en el interior del país con casos transfronterizos,…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-01",
+      "url": "https://100seguro.com.ar/en-2026-strix-consolida-un-97-de-eficiencia-operativa-en-recuperos-en-todo-el-pais/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Donde-va-lo-que-te-importa-va-Strix-moto.jpg"
+    },
+    {
+      "titulo": "Provincia ART: cronograma de cursos gratuitos para el mes de diciembre",
+      "resumen": "Provincia ART, la aseguradora de riesgos de Grupo Provincia, confirmó su cronograma de cursos gratuitos para el último mes del año. La entrada Provincia ART: cronograma de cursos gratuitos para el mes de diciembre se…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-01",
+      "url": "https://100seguro.com.ar/provincia-art-cronograma-de-cursos-gratuitos-para-el-mes-de-diciembre/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cotizar y consultar la cartera desde un chat: VISRED lanzó el nuevo RoVIS",
+      "resumen": "La nueva versión del asistente con inteligencia artificial ya está disponible para los Productores Asesores de Seguros de la red a través del Portal Socios. La entrada Cotizar y consultar la cartera desde un chat:…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-01",
+      "url": "https://100seguro.com.ar/cotizar-y-consultar-la-cartera-desde-un-chat-visred-lanzo-el-nuevo-rovis/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cursos gratuitos de Provincia ART",
+      "resumen": "Provincia ART, la aseguradora de riesgos de Grupo Provincia, confirmó su cronograma de cursos gratuitos para el mes de diciembre. En ese sentido, se destacan los encuentros «Atención al público», que se dictará el lunes…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-01",
+      "url": "https://elseguroenaccion.com.ar/cursos-gratuitos-de-provincia-art-17/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Nueva modalidad de seguros colectivos de retiro",
+      "resumen": "FUENTE: SSN Contempla una rentabilidad mínima garantizada vinculada a la evolución de un índice elaborado por el BCRA y la posibilidad de obtener rendimientos adicionales. La Superintendencia de Seguros de la Nación…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Regulación",
-      "fecha": "2026-11-30",
-      "url": "https://mercadosyseguros.com/ssn-multa-a-providencia-por-3036-m-por-enviar-estados-fuera-de-plazo/",
+      "fecha": "2026-12-01",
+      "url": "https://elseguroenaccion.com.ar/nueva-modalidad-de-seguros-colectivos-de-retiro/",
       "imagen": ""
     },
     {
-      "titulo": "Excedente de capital de aseguradoras a junio de 2026",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com A junio de 2026 el indicador G muestra compañías con excedentes por encima del 100% y una que alcanzó más del 600% en 2024 (cerca del 500% en 2026). Varias…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-30",
-      "url": "https://mercadosyseguros.com/excedente-de-capital-de-aseguradoras-a-junio-de-2026/",
+      "titulo": "RR. HH. en clave IA: Somnio y su innovador agente de inteligencia artificial",
+      "resumen": "Somnio, empresa uruguaya de tecnología, desarrolló Caliber, un agente de inteligencia artificial que realizó 120 entrevistas laborales técnicas en cuatro meses y liberó 180 horas de trabajo de ingenieros senior,…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-01",
+      "url": "https://nbs.ar/somnio-caliber-inteligencia-artificial-seleccion-personal/",
       "imagen": ""
     },
     {
-      "titulo": "Autoridades de tránsito: deben dar ejemplo al conducir",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Dos incidentes recientes con patrulleros —en Lomas de Zamora y Las Heras— muestran conductas de riesgo de fuerzas policiales. Expertos piden capacitación práctica en…",
-      "fuente": "Mercado y Seguros",
+      "titulo": "Genneia coloca exitosamente bonos verdes a tasa de 6,25% por USD 70 millones",
+      "resumen": "Genneia colocó bonos verdes por 70 millones de dólares, con una tasa del 6,25% y un plazo de 36 meses. La emisión busca financiar proyectos de energías renovables y fortalecer el desarrollo del financiamiento sostenible…",
+      "fuente": "NBS",
       "categoria": "Mercado",
-      "fecha": "2026-11-30",
-      "url": "https://mercadosyseguros.com/autoridades-de-transito-deben-dar-ejemplo-al-conducir/",
+      "fecha": "2026-12-01",
+      "url": "https://nbs.ar/genneia-colocacion-bonos-verdes-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Riesgo climático, gobernanza y financiamiento: los desafíos en el IV Summit de Desarrollo Sostenible",
+      "resumen": "El IV Summit de Desarrollo Sostenible Co-Creando Conciencia, organizado por Grupo NBS, reunirá a especialistas y líderes empresariales el 3 de diciembre en Buenos Aires para analizar los desafíos del riesgo climático,…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-01",
+      "url": "https://nbs.ar/summit-desarrollo-sostenible-co-creando-conciencia-2026/",
       "imagen": ""
     },
     {
@@ -48,6 +129,15 @@
       "imagen": ""
     },
     {
+      "titulo": "Balances de las aseguradoras: accedé de manera interactiva a los rankings completos al 30 de septiembre de 2026",
+      "resumen": "La entrada Balances de las aseguradoras: accedé de manera interactiva a los rankings completos al 30 de septiembre de 2026 se publicó primero en 100% SEGURO .",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-11-30",
+      "url": "https://100seguro.com.ar/informe-de-mercado-de-seguros-al-30-de-septiembre-de-2026/",
+      "imagen": ""
+    },
+    {
       "titulo": "La IA sale del laboratorio y empieza a meterse en el corazón del negocio asegurador",
       "resumen": "Los responsables tecnológicos de Sancor Seguros, La Segunda y La Caja cuentan cómo están llevando la inteligencia artificial desde las primeras pruebas hacia procesos concretos de suscripción, siniestros, cobranzas,…",
       "fuente": "100% Seguro",
@@ -66,40 +156,13 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/DFA9C977-C2F2-4933-96CA-7A4175AE3931.jpg"
     },
     {
-      "titulo": "Balances de las aseguradoras: accedé de manera interactiva a los rankings completos al 30 de septiembre de 2026",
-      "resumen": "La entrada Balances de las aseguradoras: accedé de manera interactiva a los rankings completos al 30 de septiembre de 2026 se publicó primero en 100% SEGURO .",
-      "fuente": "100% Seguro",
+      "titulo": "CESVI ARGENTINA realizó su segundo ensayo de impacto delantero sobre un vehículo 100% eléctrico",
+      "resumen": "El BAIC EU5 fue el protagonista de una nueva prueba de impacto realizada por CESVI ARGENTINA. Entre las primeras observaciones se detectaron deformaciones en el capot, daños en el parante delantero derecho y…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Mercado",
       "fecha": "2026-11-30",
-      "url": "https://100seguro.com.ar/informe-de-mercado-de-seguros-al-30-de-septiembre-de-2026/",
+      "url": "https://elseguroenaccion.com.ar/cesvi-argentina-realizo-su-segundo-ensayo-de-impacto-delantero-sobre-un-vehiculo-100-electrico/",
       "imagen": ""
-    },
-    {
-      "titulo": "Federación Patronal ART impulsa mejoras ergonómicas en la industria manufacturera y promueve la reducción de la siniestralidad",
-      "resumen": "A través del acompañamiento técnico a empresas del sector, la aseguradora trabajó en la identificación de riesgos ergonómicos, la implementación de mejoras en los procesos productivos y la gestión de acciones…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-30",
-      "url": "https://100seguro.com.ar/federacion-patronal-art-impulsa-mejoras-ergonomicas-en-la-industria-manufacturera-y-promueve-la-reduccion-de-la-siniestralidad/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Respaldo económico ante imprevistos: el seguro de salud de La Segunda que complementa coberturas médicas tradicionales y ahora se cotiza online",
-      "resumen": "A un año de su lanzamiento, la cobertura suma beneficios diarios y se puede contratar desde el celular en cuatro pasos, con el respaldo de la red de Productores Asesores. La entrada Respaldo económico ante imprevistos:…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-30",
-      "url": "https://100seguro.com.ar/respaldo-economico-ante-imprevistos-el-seguro-de-salud-de-la-segunda-que-complementa-coberturas-medicas-tradicionales-y-ahora-se-cotiza-online/",
-      "imagen": ""
-    },
-    {
-      "titulo": "CESVI Argentina realizó su segundo ensayo de impacto delantero sobre un vehículo 100% eléctrico",
-      "resumen": "El BAIC EU5 fue el protagonista de una nueva prueba de impacto realizada por CESVI Argentina. Entre las primeras observaciones se detectaron deformaciones en el capot, daños en el parante delantero derecho y…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-30",
-      "url": "https://100seguro.com.ar/cesvi-argentina-realizo-su-segundo-ensayo-de-impacto-delantero-sobre-un-vehiculo-100-electrico/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/11/dsc03752__1_.jpg"
     },
     {
       "titulo": "Carnes de pastura, cortes poco habituales y platos de bodegón contemporáneo en Palermo",
@@ -129,39 +192,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Configurar GLM-5.4 en Claude Code y Cursor",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com GLM-5.4, anunciado el 23/11/2026, puede usarse en Claude Code (Anthropic Messages: glm-5.4 o glm-5.4[1m]) y en Cursor (OpenAI compatible: GLM-5.4). Esta guía explica…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-29",
-      "url": "https://mercadosyseguros.com/configurar-glm-5-4-en-claude-code-y-cursor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Wiki Markdown para agentes: ranking por grafo y BM25",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El script wiki_rank.py (publicado el 23/11/2026 en dev.to por affineofficial) combina PageRank y BM25 para priorizar páginas en una wiki Markdown; detecta links…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-29",
-      "url": "https://mercadosyseguros.com/wiki-markdown-para-agentes-ranking-por-grafo-y-bm25/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mitos del tránsito y cambios en el seguro automotor",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El Dr. Martín Diego Pirota explicó las diferencias entre causa física y jurídica en choques, desmintió mitos sobre porte y velocidad, y analizó la Resolución SSN 480…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-11-28",
-      "url": "https://mercadosyseguros.com/mitos-del-transito-y-cambios-en-el-seguro-automotor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Pymes bonaerenses: costos, seguradores y litigios laborales",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Camilo Kahale (FEBA) y Julián Niccolo (APAS) analizaron el 25 de noviembre la situación de las pymes bonaerenses: caída del consumo, suba de tarifas, y la función del…",
-      "fuente": "Mercado y Seguros",
+      "titulo": "Allianz se sumó al programa de educación financiera de Junior Achievement en Argentina",
+      "resumen": "Como parte de su estrategia Move Now de Impacto Social, la compañía impulsó junto a Junior Achievement Argentina una implementación especial del programa «Activo mi economía», incorporando un módulo exclusivo sobre…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Mercado",
       "fecha": "2026-11-28",
-      "url": "https://mercadosyseguros.com/pymes-bonaerenses-costos-seguradores-y-litigios-laborales/",
+      "url": "https://elseguroenaccion.com.ar/allianz-se-sumo-al-programa-de-educacion-financiera-de-junior-achievement-en-argentina/",
       "imagen": ""
     },
     {
@@ -174,48 +210,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Siniestralidad en caución sube del 14% al 48% y lo absorbió el reaseguro",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La siniestralidad del ramo caución escaló del 14% al 48% a junio de 2026; Prudencia Seguros indica que el reaseguro absorbió la mayor parte del impacto, mientras…",
-      "fuente": "Mercado y Seguros",
+      "titulo": "El respaldo de una historia, el impulso de lo que viene: Mapfre cumple 40 años en Argentina",
+      "resumen": "La cercanía, la solvencia y la calidad de atención son los ejes de la campaña con la que Mapfre celebra sus 40 años en Argentina, con presencia en redes sociales, vía pública y medios del sector asegurador. Mapfre…",
+      "fuente": "Informe Operadores",
       "categoria": "Mercado",
       "fecha": "2026-11-27",
-      "url": "https://mercadosyseguros.com/siniestralidad-en-caucion-sube-del-14-al-48-y-lo-absorbio-el-reaseguro/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguros a medida para PyMEs: nueva oferta de PyME Protegida",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com PyME Protegida, de CIS UNO con el apoyo de Galicia Seguros, lanzó un portafolio que evalúa sin costo pólizas vigentes y diseña seguros a medida para más de 20 rubros,…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-11-27",
-      "url": "https://mercadosyseguros.com/seguros-a-medida-para-pymes-nueva-oferta-de-pyme-protegida/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Reunión del Comité de Control Interno de la SSN con la SIGEN",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El 17 de noviembre la SSN y la SIGEN realizaron la 12ª reunión del Comité de Control Interno para evaluar avances, definir nuevos plazos y fortalecer los mecanismos…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-11-27",
-      "url": "https://mercadosyseguros.com/reunion-del-comite-de-control-interno-de-la-ssn-con-la-sigen/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AACS y CESSI: la digitalización gana terreno y la rentabilidad vuelve al centro del debate",
-      "resumen": "En un programa especial de 100% SEGURO, analizamos la quinta edición del Índice de Maduración Digital, elaborado por la Asociación Argentina de Compañías de Seguros (AACS) y la Cámara de la Industria Argentina del…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-11-27",
-      "url": "https://100seguro.com.ar/aacs-y-cessi-la-digitalizacion-gana-terreno-y-la-rentabilidad-vuelve-al-centro-del-debate/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Allianz se sumó al programa de educación financiera de Junior Achievement en Argentina",
-      "resumen": "Como parte de su estrategia Move Now de Impacto Social, la compañía impulsó junto a Junior Achievement Argentina una implementación especial del programa “Activo mi economía”, incorporando un módulo exclusivo sobre…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-11-27",
-      "url": "https://100seguro.com.ar/allianz-se-sumo-al-programa-de-educacion-financiera-de-junior-achievement-en-argentina/",
+      "url": "https://informeoperadores.com.ar/2026/11/27/el-respaldo-de-una-historia-el-impulso-de-lo-que-viene-mapfre-cumple-40-anos-en-argentina/",
       "imagen": ""
     }
   ]
