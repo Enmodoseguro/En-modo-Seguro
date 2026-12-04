@@ -1,7 +1,97 @@
 {
-  "actualizado": "2026-12-03T07:52-03:00",
+  "actualizado": "2026-12-04T14:36-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "Claude Code: comandos con credenciales expuestas en proyectos",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Investigadores de Apiiro detectaron el 5/11/2026 1.122 copias públicas de .claude/settings.local.json con secretos en GitHub, incluyendo 379 contraseñas de bases y…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://mercadosyseguros.com/claude-code-comandos-con-credenciales-expuestas-en-proyectos/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Allianz y Junior Achievement lanzan módulo de seguros en escuelas",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Allianz Argentina y Junior Achievement implementaron un módulo de seguros dentro de «Activo mi economía», llegando a 450 estudiantes de 14 años en todo el país. El…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://mercadosyseguros.com/allianz-y-junior-achievement-lanzan-modulo-de-seguros-en-escuelas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Productores de seguros: cobranza, capacitación y riesgos emergentes",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Horacio Rocha y Juan Pablo Rodríguez de Técnica y Servicios analizaron el aumento de rechazos en débitos y tarjetas que afecta la cobranza, sanciones recientes de la…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://mercadosyseguros.com/productores-de-seguros-cobranza-capacitacion-y-riesgos-emergentes/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cumbre Aseguradora: claves del Día del Seguro 2024",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El 22 de octubre en la Bolsa de Comercio se realizó la 3ª Cumbre Aseguradora Argentina. Líderes del sector presentaron cifras: 90 millones de certificados, 15…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://mercadosyseguros.com/cumbre-aseguradora-claves-del-dia-del-seguro-2024/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cooperación Seguros celebró un nuevo año de compromiso y solidaridad",
+      "resumen": "En el marco del Día Internacional del Voluntariado, los equipos de voluntarios de Cooperación Seguros, TC SA y Mutual entre Asociados compartieron un desayuno junto a representantes de las instituciones que fueron parte…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/cooperacion-seguros-celebro-un-nuevo-ano-de-compromiso-y-solidaridad/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Cooperacion-Seguros-Voluntariado-2.jpg"
+    },
+    {
+      "titulo": "Riesgos emergentes y nuevos jugadores: el mercado asegurador frente a otros desafíos",
+      "resumen": "En un nuevo programa de 100% SEGURO, analizamos las transformaciones que enfrenta la industria aseguradora, desde los riesgos emergentes y las tendencias globales hasta las oportunidades que se abren para nuevos…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/riesgos-emergentes-y-nuevos-jugadores-el-mercado-asegurador-frente-a-otros-desafios/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Huracanes y tifones: Munich Re advierte que la calma de 2026 no implica una menor amenaza para el seguro",
+      "resumen": "La temporada de ciclones tropicales de 2026 dejó un nivel de pérdidas muy inferior al de los últimos años. Según las estimaciones preliminares de Munich Re, los daños económicos ocasionados por huracanes y tifones en el…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/huracanes-y-tifones-munich-re-advierte-que-la-calma-de-2026-no-implica-una-menor-amenaza-para-el-seguro/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Huracan-Melissa-en-Cuba-Reuters.jpg"
+    },
+    {
+      "titulo": "Omint Hub: un modelo de inteligencia médica inédito en la región para orientar decisiones de salud",
+      "resumen": "Omint se convierte en la primera compañía de salud de Argentina y Brasil en integrar información de wearables y herramientas de inteligencia artificial para transformar los datos en conocimiento útil para el cuidado…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/omint-hub-un-modelo-de-inteligencia-medica-inedito-en-la-region-para-orientar-decisiones-de-salud/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Omint-Hub.jpeg"
+    },
+    {
+      "titulo": "Allianz se suma al programa de educación financiera de Junior Achievement en Argentina",
+      "resumen": "Allianz Argentina y Junior Achievement impulsaron un programa de educación financiera que alcanzó a 450 estudiantes secundarios de todo el país. La iniciativa incorporó un módulo sobre seguros para promover la…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://nbs.ar/allianz-argentina-educacion-financiera-jovenes/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Longevidad y finanzas: Marsh subraya la necesidad de un enfoque integral y preventivo",
+      "resumen": "Marsh analiza los desafíos de la longevidad y la transformación de las trayectorias laborales. La compañía destaca la importancia de la planificación financiera temprana y el rol de las empresas en la promoción del…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://nbs.ar/marsh-longevidad-bienestar-financiero-laboral/",
+      "imagen": ""
+    },
     {
       "titulo": "La industria de seguros que evita ciertos riesgos",
       "resumen": "Contenido publicado en el sitio mercadosyseguros.com Berkley Argentina Seguros y otras empresas han empezado a excluir o encarecer coberturas para riesgos complejos por falta de datos, lo que deja actividades emergentes…",
@@ -39,6 +129,42 @@
       "imagen": ""
     },
     {
+      "titulo": "AlbaCaución eleva su calificación de riesgo de A+ a AA",
+      "resumen": "Evaluadora Latinoamericana fundamentó la mejora en la elevada solvencia patrimonial de la compañía, sus niveles de cobertura y su favorable generación de resultados. La entrada AlbaCaución eleva su calificación de…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-03",
+      "url": "https://100seguro.com.ar/albacaucion-eleva-su-calificacion-de-riesgo-de-a-a-aa/",
+      "imagen": ""
+    },
+    {
+      "titulo": "CESVI reunió a referentes internacionales para analizar los nuevos desafíos del fraude en el mercado asegurador",
+      "resumen": "El XVI Congreso Internacional sobre Fraude en el Seguro convocó a especialistas del ámbito judicial, asegurador, tecnológico y de la seguridad para debatir las nuevas modalidades delictivas, el impacto de la…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-03",
+      "url": "https://100seguro.com.ar/cesvi-reunio-a-referentes-internacionales-para-analizar-los-nuevos-desafios-del-fraude-en-el-mercado-asegurador/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Congreso-Internacional-sobre-Fraude-en-el-Seguro-HF.jpg"
+    },
+    {
+      "titulo": "Hawk Group amplía su estrategia federal con una capacitación para productores",
+      "resumen": "En el marco del Programa de Capacitación Continuada, Hawk Insurance Broker, junto a FAPASA, convocó especialmente a Gabriel Mysler para ofrecer una capacitación diferencial y motivadora sobre Elevator Pitch. Con un…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-03",
+      "url": "https://100seguro.com.ar/hawk-group-amplia-su-estrategia-federal-con-una-capacitacion-para-productores/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Hawk-Group-amplia-su-estrategia-federal-con-una-capacitacion-para-productores-3.jpg"
+    },
+    {
+      "titulo": "América Latina marca el rumbo: sus startups son las más rentables del mundo y consolidan un modelo propio",
+      "resumen": "El 28,6% de las empresas emergentes latinoamericanas registra un EBITDA positivo, frente al 19% de la media global, el 9,3% de Europa y el 9,8% de Estados Unidos y Canadá. Estos datos surgen del Mapa del Emprendimiento…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-03",
+      "url": "https://100seguro.com.ar/america-latina-marca-el-rumbo-sus-startups-son-las-mas-rentables-del-mundo-y-consolidan-un-modelo-propio/",
+      "imagen": ""
+    },
+    {
       "titulo": "Riesgo digital: las empresas reconocen las amenazas, pero todavía no están preparadas para responder",
       "resumen": "Un informe de Grant Thornton, basado en una encuesta a más de 4.500 directivos de 35 países, revela una brecha entre la percepción de los riesgos digitales y la capacidad de las organizaciones para gestionarlos. Apenas…",
       "fuente": "100% Seguro",
@@ -48,175 +174,49 @@
       "imagen": ""
     },
     {
-      "titulo": "THB Regional renueva certificación Great Place to Work",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com THB Regional volvió a obtener la certificación Great Place to Work en 2026: 94% del personal lo consideró un gran lugar para trabajar; 97% confía en el equipo…",
-      "fuente": "Mercado y Seguros",
+      "titulo": "El bolsillo del cliente manda: cómo ven los productores el mercado asegurador",
+      "resumen": "Horacio Rocha y Juan Pablo Rodriguez (Técnica y Servicios), Matías Padín y Miguel García (Red PAS) y Agustín Izzi (Grupo Abra) analizan, para El Seguro en Acción, cómo impactan la cobranza, la competencia por precio y…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://mercadosyseguros.com/thb-regional-renueva-certificacion-great-place-to-work/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Vulnerabilidades detectadas por IA y la urgencia de parchear",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El informe Global Threat Briefing de CyberCube (23/11/2026) alerta que la IA multiplicó las detecciones de vulnerabilidades: divulgaciones mensuales pasaron a ~1.500…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://mercadosyseguros.com/vulnerabilidades-detectadas-por-ia-y-la-urgencia-de-parchear/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre cumple 40 años en Argentina: celebración y nueva campaña",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Mapfre cumple 40 años en Argentina con la campaña “Lo que hicimos nos respalda, lo que viene nos impulsa”, vigente en 2026 y difundida en vía pública, redes y medios.…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://mercadosyseguros.com/mapfre-cumple-40-anos-en-argentina-celebracion-y-nueva-campana/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Acumulación de catástrofes pone a prueba a las aseguradoras latinoamericanas",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Lucas Castagnino, de MS Reinsurance, advirtió el 12/11/2026 que la acumulación de pérdidas por terremotos y El Niño en América Latina y el Caribe puede erosionar…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://mercadosyseguros.com/acumulacion-de-catastrofes-pone-a-prueba-a-las-aseguradoras-latinoamericanas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Ciberseguridad 2027: Fortinet anticipa 11 amenazas y advierte sobre el nuevo rol de la IA en los ciberataques",
-      "resumen": "Los agentes de inteligencia artificial, la automatización de las operaciones delictivas, la manipulación de datos y la suplantación de identidad mediante IA figuran entre los principales riesgos que podrían marcar el…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/ciberseguridad-2027-fortinet-anticipa-11-amenazas-y-advierte-sobre-el-nuevo-rol-de-la-ia-en-los-ciberataques/",
-      "imagen": ""
-    },
-    {
-      "titulo": "CAFAM celebró sus 25 años con un repaso de su historia y una mirada sobre el futuro de la movilidad",
-      "resumen": "La Cámara de Fabricantes de Motovehiculos reunió a socios y empresas del sector en un año en que las ventas podrían alcanzar las 900 mil unidades. Durante el encuentro se repasaron los orígenes de la actividad en el…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/cafam-celebro-sus-25-anos-con-un-repaso-de-su-historia-y-una-mirada-sobre-el-futuro-de-la-movilidad/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/CAFAM-8500603.jpg"
-    },
-    {
-      "titulo": "Galicia Seguros reabre su sucursal en Rosario y celebra el cierre del año con los PAS de la Región Interior Norte",
-      "resumen": "La aseguradora inauguró su nueva oficina con un cóctel de fin de año que reunió a los Productores Asesores de Seguros y organizadores más relevantes de la región. La entrada Galicia Seguros reabre su sucursal en Rosario…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/galicia-seguros-reabre-su-sucursal-en-rosario-y-celebra-el-cierre-del-ano-con-los-pas-de-la-region-interior-norte/",
+      "fecha": "2026-12-03",
+      "url": "https://elseguroenaccion.com.ar/el-bolsillo-del-cliente-manda-como-ven-los-productores-el-mercado-asegurador/",
       "imagen": ""
     },
     {
       "titulo": "Las claves que dejaron Plate, Decarre y Zottos en la entrega de diplomas en CABA",
       "resumen": "Durante la entrega de diplomas a nuevos Productores Asesores de Seguros, Guillermo Plate, Agustina Decarre y Jorge L. Zottos dejaron definiciones sobre el valor social y económico del seguro, la supervisión, la…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/las-claves-que-dejaron-plate-decarre-y-zottos-en-la-entrega-de-diplomas-en-caba/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/diplomas-APAS-1024x683-1.jpg"
-    },
-    {
-      "titulo": "437 diplomas en una jornada de profesionalización y futuro para el seguro",
-      "resumen": "La Superintendencia de Seguros de la Nación y el Ente Cooperador Ley 22.400 realizaron dos actos de entrega de diplomas en el Palacio San Miguel de la Ciudad de Buenos Aires. Un total de 437 flamantes Productores…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/437-diplomas-en-una-jornada-de-profesionalizacion-y-futuro-para-el-seguro/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/publico-diplomas-APAS-1024x683-1.jpg"
-    },
-    {
-      "titulo": "Plate encabezó la entrega de diplomas a nuevos Productores Asesores de Seguros en un encuentro federal",
-      "resumen": "La ceremonia fue organizada por la Superintendencia de Seguros de la Nación y el Ente Cooperador Ley 22.400. La entrada Plate encabezó la entrega de diplomas a nuevos Productores Asesores de Seguros en un encuentro…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/plate-encabezo-la-entrega-de-diplomas-a-nuevos-productores-asesores-de-seguros-en-un-encuentro-federal/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ssn_entraga_diplomas.jpeg"
-    },
-    {
-      "titulo": "Lorenzetti: “Si lo que logramos es un sistema que incentiva la litigiosidad, no la vamos a disminuir”",
-      "resumen": "El ministro de la Corte Suprema de Justicia de la Nación planteó la necesidad de un diálogo entre el Estado, los poderes judiciales, los sindicatos y el sector empresario para reducir la litigiosidad. En el marco del…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/lorenzetti-si-lo-que-logramos-es-un-sistema-que-incentiva-la-litigiosidad-no-la-vamos-a-disminuir/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/30-anos-del-Sistema-de-Riesgos-del-Trabajo-Conferencia-Ricardo-Lorenzetti-1.jpeg"
-    },
-    {
-      "titulo": "30 años del Sistema de Riesgos del Trabajo: Mendoza, Córdoba y Salta expusieron avances judiciales y anticiparon nuevas medidas",
-      "resumen": "En el evento por los 30 años del Sistema de Riesgos del Trabajo, referentes de las máximas instancias judiciales de las tres provincias compartieron sus experiencias para reducir la litigiosidad, agilizar los procesos y…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/30-anos-del-sistema-de-riesgos-del-trabajo-mendoza-cordoba-y-salta-expusieron-avances-judiciales-y-anticiparon-nuevas-medidas/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Julio-Cordero-secretario-de-Trabajo-Empleo-y-Seguridad-Social.jpeg"
-    },
-    {
-      "titulo": "A 30 años del Sistema de Riesgos del Trabajo, la SRT reunió a la Justicia y al sector productivo para debatir su futuro",
-      "resumen": "Representantes de la Justicia nacional y provincial, empresas y aseguradoras analizaron los desafíos de la litigiosidad laboral y la importancia de fortalecer los criterios periciales. Además, compartieron experiencias…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-02",
-      "url": "https://100seguro.com.ar/a-30-anos-del-sistema-de-riesgos-del-trabajo-la-srt-reunio-a-la-justicia-y-al-sector-productivo-para-debatir-su-futuro/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Julio-Cordero-secretario-de-Trabajo-Empleo-y-Seguridad-Social.jpeg"
-    },
-    {
-      "titulo": "«La emoción decide y la razón justifica: por qué la experiencia de cliente es una diferencia estratégica»",
-      "resumen": "Cristina Miglio, presidente de DEC Argentina, explica en diálogo con El Seguro en Acción por qué la experiencia de cliente (CX) dejó de ser una moda para convertirse en un proceso de transformación cultural que lleva…",
       "fuente": "El Seguro en Acción",
       "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://elseguroenaccion.com.ar/la-emocion-decide-y-la-razon-justifica-por-que-la-experiencia-de-cliente-es-una-diferencia-estrategica/",
+      "fecha": "2026-12-03",
+      "url": "https://elseguroenaccion.com.ar/las-claves-que-dejaron-plate-decarre-y-zottos-en-la-entrega-de-diplomas-en-caba/",
       "imagen": ""
     },
     {
-      "titulo": "Seguros de salud: un negocio que busca su lugar entre las prepagas y las obras sociales",
-      "resumen": "La entrada Seguros de salud: un negocio que busca su lugar entre las prepagas y las obras sociales se publicó primero en Informe Operadores de Mercado .",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://informeoperadores.com.ar/2026/12/02/seguros-de-salud-un-negocio-que-busca-su-lugar-entre-las-prepagas-y-las-obras-sociales/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/01Informe-Seguros-de-salud.jpg"
-    },
-    {
-      "titulo": "“Hoy, más que nunca, el asesoramiento profesional marca la diferencia”",
-      "resumen": "La entrada “Hoy, más que nunca, el asesoramiento profesional marca la diferencia” se publicó primero en Informe Operadores de Mercado .",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-02",
-      "url": "https://informeoperadores.com.ar/2026/12/02/hoy-mas-que-nunca-el-asesoramiento-profesional-marca-la-diferencia/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Mario-Zabaleta-PR.jpg"
-    },
-    {
-      "titulo": "La transmisión eléctrica es clave para atraer inversiones en centros de datos a la Argentina, según Aon",
-      "resumen": "Aon plc (NYSE: AON), firma global líder en servicios profesionales, señaló que, con el crecimiento de la inteligencia artificial (IA), la computación en la nube y los servicios digitales acelerando la demanda global de…",
-      "fuente": "Informe Operadores",
-      "categoria": "Innovación",
-      "fecha": "2026-12-02",
-      "url": "https://informeoperadores.com.ar/2026/12/02/la-transmision-electrica-es-clave-para-atraer-inversiones-en-centros-de-datos-a-la-argentina-segun-aon/",
+      "titulo": "RESOL-2026-510-APN-SSN#MEC – FIDELIS INSURANCE BERMUDA LIMITED – REASEGURADORA ADMITIDA – CAMBIO DE DENOMINACIÓN",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-03",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-510-apn-ssnmec-fidelis-insurance-bermuda-limited-reaseguradora-admitida-cambio-de-denominacion/",
       "imagen": ""
     },
     {
-      "titulo": "La misma plataforma. Otra inteligencia artificial. ¿Y los controles?",
-      "resumen": "La entrada La misma plataforma. Otra inteligencia artificial. ¿Y los controles? se publicó primero en Informe Operadores de Mercado .",
-      "fuente": "Informe Operadores",
-      "categoria": "Innovación",
-      "fecha": "2026-12-02",
-      "url": "https://informeoperadores.com.ar/2026/12/02/la-misma-plataforma-otra-inteligencia-artificial-y-los-controles/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/01La_misma_plataforma_otra_IA-scaled.jpg"
+      "titulo": "RESOL-2026-509-APN-SSN#MEC – SEGUROS COLECTIVOS DE RETIRO CON GARANTIA BASADA EN UN ÍNDICE DE REFERENCIA – APROBACIÓN DE LINEAMIENTOS",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-03",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-509-apn-ssnmec-seguros-colectivos-de-retiro-con-garantia-basada-en-un-indice-de-referencia-aprobacion-de-lineamientos/",
+      "imagen": ""
     },
     {
-      "titulo": "National Brokers celebró el cierre de 2026 con foco en la innovación tecnológica, la expansión reaseguradora y el recambio generacional",
-      "resumen": "National Brokers, una de las principales firmas de brókers de seguros del país con más de 35 años de trayectoria, celebró el cierre de un 2026 de fuerte consolidación y crecimiento, y delineó sus ejes estratégicos de…",
-      "fuente": "Informe Operadores",
-      "categoria": "Innovación",
-      "fecha": "2026-12-02",
-      "url": "https://informeoperadores.com.ar/2026/12/01/national-brokers-celebro-el-cierre-de-2026-con-foco-en-la-innovacion-tecnologica-la-expansion-reaseguradora-y-el-recambio-generacional/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Grupal-600x293.jpg"
+      "titulo": "RESOL-2026-508-APN-SSN#MEC – CASTE BROKER SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS S.R.L. – INSCRIPCIÓN EN EL REGISTRO DE SOCIEDADES DE PRODUCTORES DE SEGUROS",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-03",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-508-apn-ssnmec-caste-broker-sociedad-de-productores-asesores-de-seguros-s-r-l-inscripcion-en-el-registro-de-sociedades-de-productores-de-seguros/",
+      "imagen": ""
     }
   ]
 }
