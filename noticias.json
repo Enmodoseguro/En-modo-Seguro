@@ -1,7 +1,43 @@
 {
-  "actualizado": "2026-12-04T14:36-03:00",
+  "actualizado": "2026-12-05T14:38-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "Aon logra 99% de precisión en datos de propiedades",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Aon anunció que alcanzó un 99% de precisión en atributos clave de propiedades tras migrar a AWS y reducir la tercerización. La mejora se logró con geocodificación,…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-05",
+      "url": "https://mercadosyseguros.com/aon-logra-99-de-precision-en-datos-de-propiedades/",
+      "imagen": ""
+    },
+    {
+      "titulo": "IA y capacitación en seguros: cómo cambian las empresas",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Un estudio de noviembre de 2026 muestra que 68% de las aseguradoras ya automatiza tareas juniors con IA y 54% planea reducir la formación tradicional, reorientando la…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-05",
+      "url": "https://mercadosyseguros.com/ia-y-capacitacion-en-seguros-como-cambian-las-empresas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Riesgo de obsolescencia: agentes de IA podrían reemplazar tecnología heredada",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Agentes de inteligencia artificial más veloces y autónomos podrían acelerar la obsolescencia de tecnologías heredadas en 2026, presionando a proveedores y usuarios a…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-05",
+      "url": "https://mercadosyseguros.com/riesgo-de-obsolescencia-agentes-de-ia-podrian-reemplazar-tecnologia-heredada/",
+      "imagen": ""
+    },
+    {
+      "titulo": "CESVI: ensayo de choque frontal sobre BAIC EU5 eléctrico",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com CESVI ARGENTINA probó el BAIC EU5 en un choque frontal a 15 km/h (40% de solapamiento, 10°) y constató deformación del capot, daño en el parante delantero derecho,…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-05",
+      "url": "https://mercadosyseguros.com/cesvi-ensayo-de-choque-frontal-sobre-baic-eu5-electrico/",
+      "imagen": ""
+    },
     {
       "titulo": "Claude Code: comandos con credenciales expuestas en proyectos",
       "resumen": "Contenido publicado en el sitio mercadosyseguros.com Investigadores de Apiiro detectaron el 5/11/2026 1.122 copias públicas de .claude/settings.local.json con secretos en GitHub, incluyendo 379 contraseñas de bases y…",
@@ -39,13 +75,13 @@
       "imagen": ""
     },
     {
-      "titulo": "Cooperación Seguros celebró un nuevo año de compromiso y solidaridad",
-      "resumen": "En el marco del Día Internacional del Voluntariado, los equipos de voluntarios de Cooperación Seguros, TC SA y Mutual entre Asociados compartieron un desayuno junto a representantes de las instituciones que fueron parte…",
+      "titulo": "La inversión global de venture capital alcanzó los US$ 170.900 millones en el tercer trimestre de 2026",
+      "resumen": "El mercado registró 8.341 operaciones. América concentró la mayor parte de la inversión, mientras la inteligencia artificial, la infraestructura tecnológica, la energía alternativa y las tecnologías de defensa…",
       "fuente": "100% Seguro",
-      "categoria": "Mercado",
+      "categoria": "Innovación",
       "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/cooperacion-seguros-celebro-un-nuevo-ano-de-compromiso-y-solidaridad/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Cooperacion-Seguros-Voluntariado-2.jpg"
+      "url": "https://100seguro.com.ar/la-inversion-global-de-venture-capital-alcanzo-los-us-170-900-millones-en-el-tercer-trimestre-de-2026/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/KPMG.-Foto-Ramiro-Isaac-2026.jpg"
     },
     {
       "titulo": "Riesgos emergentes y nuevos jugadores: el mercado asegurador frente a otros desafíos",
@@ -55,6 +91,51 @@
       "fecha": "2026-12-04",
       "url": "https://100seguro.com.ar/riesgos-emergentes-y-nuevos-jugadores-el-mercado-asegurador-frente-a-otros-desafios/",
       "imagen": ""
+    },
+    {
+      "titulo": "CNP Seguros obtuvo el primer puesto de los Premios Conciencia 2026 en el rubro Seguros",
+      "resumen": "La aseguradora fue reconocida por su iniciativa “Más agua, más oportunidades, más futuro: acceso al agua segura en escuelas rurales”, que promueve el acceso al agua segura a través de infraestructura, educación…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/cnp-seguros-obtuvo-el-primer-puesto-de-los-premios-conciencia-2026-en-el-rubro-seguros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores agropecuarios",
+      "resumen": "Granizo, anegamientos y robos encabezan la lista de amenazas para el campo en una campaña marcada por El Niño en su pico de intensidad. Cuáles son, dónde ya golpearon y cómo anticiparse. La entrada Granizo, agua y…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/granizo-agua-y-robos-el-ranking-de-los-riesgos-que-mas-preocupan-a-los-productores-agropecuarios/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Agro-Tormenta-electrica.jpg"
+    },
+    {
+      "titulo": "Del primer kilómetro al último brindis: la guía para moverse seguro en diciembre",
+      "resumen": "Viajes por el fin de semana largo, compras navideñas, calles más congestionadas, cenas de fin de año y regresos de madrugada. Diciembre cambia la dinámica de circulación y multiplica las situaciones que exigen atención.…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/del-primer-kilometro-al-ultimo-brindis-la-guia-para-moverse-seguro-en-diciembre/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Aon suma una licencia paga para quienes cuidan a familiares con discapacidad",
+      "resumen": "Aon, firma global líder en servicios profesionales, lanza su nueva Política para Cuidadores de Personas con Discapacidad, vigente a partir de diciembre de 2026 para todos los equipos a nivel global, incluida la…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/aon-suma-una-licencia-paga-para-quienes-cuidan-a-familiares-con-discapacidad/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cooperación Seguros celebró un nuevo año de compromiso y solidaridad",
+      "resumen": "En el marco del Día Internacional del Voluntariado, los equipos de voluntarios de Cooperación Seguros, TC SA y Mutual entre Asociados compartieron un desayuno junto a representantes de las instituciones que fueron parte…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-04",
+      "url": "https://100seguro.com.ar/cooperacion-seguros-celebro-un-nuevo-ano-de-compromiso-y-solidaridad/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Cooperacion-Seguros-Voluntariado-2.jpg"
     },
     {
       "titulo": "Huracanes y tifones: Munich Re advierte que la calma de 2026 no implica una menor amenaza para el seguro",
@@ -111,66 +192,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Internxt: nube europea con cifrado de conocimiento cero 90% off",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Internxt, nube europea con sede en Valencia, ofrece cifrado de conocimiento cero y una oferta de Black Friday con hasta 90% de descuento: el plan de por vida queda en…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-03",
-      "url": "https://mercadosyseguros.com/internxt-nube-europea-con-cifrado-de-conocimiento-cero-90-off/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IA en seguros de auto: pagos más rápidos y pólizas a medida",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El 44% de las aseguradoras argentinas ya tiene casos de éxito con IA en siniestros en 2026; empresas como La Caja, La Segunda y Sancor usan inspección digital y…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-03",
-      "url": "https://mercadosyseguros.com/ia-en-seguros-de-auto-pagos-mas-rapidos-y-polizas-a-medida/",
-      "imagen": ""
-    },
-    {
       "titulo": "AlbaCaución eleva su calificación de riesgo de A+ a AA",
       "resumen": "Evaluadora Latinoamericana fundamentó la mejora en la elevada solvencia patrimonial de la compañía, sus niveles de cobertura y su favorable generación de resultados. La entrada AlbaCaución eleva su calificación de…",
       "fuente": "100% Seguro",
       "categoria": "Mercado",
       "fecha": "2026-12-03",
       "url": "https://100seguro.com.ar/albacaucion-eleva-su-calificacion-de-riesgo-de-a-a-aa/",
-      "imagen": ""
-    },
-    {
-      "titulo": "CESVI reunió a referentes internacionales para analizar los nuevos desafíos del fraude en el mercado asegurador",
-      "resumen": "El XVI Congreso Internacional sobre Fraude en el Seguro convocó a especialistas del ámbito judicial, asegurador, tecnológico y de la seguridad para debatir las nuevas modalidades delictivas, el impacto de la…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-03",
-      "url": "https://100seguro.com.ar/cesvi-reunio-a-referentes-internacionales-para-analizar-los-nuevos-desafios-del-fraude-en-el-mercado-asegurador/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Congreso-Internacional-sobre-Fraude-en-el-Seguro-HF.jpg"
-    },
-    {
-      "titulo": "Hawk Group amplía su estrategia federal con una capacitación para productores",
-      "resumen": "En el marco del Programa de Capacitación Continuada, Hawk Insurance Broker, junto a FAPASA, convocó especialmente a Gabriel Mysler para ofrecer una capacitación diferencial y motivadora sobre Elevator Pitch. Con un…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-03",
-      "url": "https://100seguro.com.ar/hawk-group-amplia-su-estrategia-federal-con-una-capacitacion-para-productores/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Hawk-Group-amplia-su-estrategia-federal-con-una-capacitacion-para-productores-3.jpg"
-    },
-    {
-      "titulo": "América Latina marca el rumbo: sus startups son las más rentables del mundo y consolidan un modelo propio",
-      "resumen": "El 28,6% de las empresas emergentes latinoamericanas registra un EBITDA positivo, frente al 19% de la media global, el 9,3% de Europa y el 9,8% de Estados Unidos y Canadá. Estos datos surgen del Mapa del Emprendimiento…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-03",
-      "url": "https://100seguro.com.ar/america-latina-marca-el-rumbo-sus-startups-son-las-mas-rentables-del-mundo-y-consolidan-un-modelo-propio/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Riesgo digital: las empresas reconocen las amenazas, pero todavía no están preparadas para responder",
-      "resumen": "Un informe de Grant Thornton, basado en una encuesta a más de 4.500 directivos de 35 países, revela una brecha entre la percepción de los riesgos digitales y la capacidad de las organizaciones para gestionarlos. Apenas…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-03",
-      "url": "https://100seguro.com.ar/riesgo-digital-las-empresas-reconocen-las-amenazas-pero-todavia-no-estan-preparadas-para-responder/",
       "imagen": ""
     },
     {
@@ -189,33 +216,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-03",
       "url": "https://elseguroenaccion.com.ar/las-claves-que-dejaron-plate-decarre-y-zottos-en-la-entrega-de-diplomas-en-caba/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-510-APN-SSN#MEC – FIDELIS INSURANCE BERMUDA LIMITED – REASEGURADORA ADMITIDA – CAMBIO DE DENOMINACIÓN",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-03",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-510-apn-ssnmec-fidelis-insurance-bermuda-limited-reaseguradora-admitida-cambio-de-denominacion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-509-APN-SSN#MEC – SEGUROS COLECTIVOS DE RETIRO CON GARANTIA BASADA EN UN ÍNDICE DE REFERENCIA – APROBACIÓN DE LINEAMIENTOS",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-03",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-509-apn-ssnmec-seguros-colectivos-de-retiro-con-garantia-basada-en-un-indice-de-referencia-aprobacion-de-lineamientos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-508-APN-SSN#MEC – CASTE BROKER SOCIEDAD DE PRODUCTORES ASESORES DE SEGUROS S.R.L. – INSCRIPCIÓN EN EL REGISTRO DE SOCIEDADES DE PRODUCTORES DE SEGUROS",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-03",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-508-apn-ssnmec-caste-broker-sociedad-de-productores-asesores-de-seguros-s-r-l-inscripcion-en-el-registro-de-sociedades-de-productores-de-seguros/",
       "imagen": ""
     }
   ]
