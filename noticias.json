@@ -1,32 +1,41 @@
 {
-  "actualizado": "2026-12-05T14:38-03:00",
+  "actualizado": "2026-12-06T14:35-03:00",
   "total": 24,
   "noticias": [
     {
-      "titulo": "Aon logra 99% de precisión en datos de propiedades",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Aon anunció que alcanzó un 99% de precisión en atributos clave de propiedades tras migrar a AWS y reducir la tercerización. La mejora se logró con geocodificación,…",
+      "titulo": "FAPASA y COPAPROSE: agenda de profesionalización y cooperación",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Agustina Decarre, presidenta de FAPASA y COPAPROSE, participó el 8 de octubre en el Foro NEA 2026 (Resistencia) con más de 1.400 asistentes y del 12 al 14 de octubre…",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-05",
-      "url": "https://mercadosyseguros.com/aon-logra-99-de-precision-en-datos-de-propiedades/",
+      "fecha": "2026-12-06",
+      "url": "https://mercadosyseguros.com/fapasa-y-copaprose-agenda-de-profesionalizacion-y-cooperacion/",
       "imagen": ""
     },
     {
-      "titulo": "IA y capacitación en seguros: cómo cambian las empresas",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Un estudio de noviembre de 2026 muestra que 68% de las aseguradoras ya automatiza tareas juniors con IA y 54% planea reducir la formación tradicional, reorientando la…",
+      "titulo": "Estudio 2018: seis médicos se tragaron cabezas de LEGO y una no apareció",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Seis médicos se tragaron una cabeza de LEGO el 22 de noviembre de 2018 para medir el tránsito intestinal; la recuperación media fue 1,71 días y una pieza no fue…",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-05",
-      "url": "https://mercadosyseguros.com/ia-y-capacitacion-en-seguros-como-cambian-las-empresas/",
+      "fecha": "2026-12-06",
+      "url": "https://mercadosyseguros.com/estudio-2018-seis-medicos-se-tragaron-cabezas-de-lego-y-una-no-aparecio/",
       "imagen": ""
     },
     {
-      "titulo": "Riesgo de obsolescencia: agentes de IA podrían reemplazar tecnología heredada",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Agentes de inteligencia artificial más veloces y autónomos podrían acelerar la obsolescencia de tecnologías heredadas en 2026, presionando a proveedores y usuarios a…",
+      "titulo": "Retiro de GPT personalizados: qué cambia y cómo migrar",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com OpenAI anunció el retiro de los GPT personalizados el 11/12/2026 (hasta 28/02/2027 para FedRAMP y Enterprise con prórroga). El artículo explica qué se transfiere al…",
       "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-05",
-      "url": "https://mercadosyseguros.com/riesgo-de-obsolescencia-agentes-de-ia-podrian-reemplazar-tecnologia-heredada/",
+      "categoria": "Mercado",
+      "fecha": "2026-12-06",
+      "url": "https://mercadosyseguros.com/retiro-de-gpt-personalizados-que-cambia-y-como-migrar/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Nvidia desplegará 200.000 GPU en Israel hasta 2030",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Nvidia y los socios Crusoe, Highrise AI, Nebius y SDS AI anunciaron más de 200.000 GPU en Israel, con despliegue por fases hasta 2030 y un proyecto estimado en…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-06",
+      "url": "https://mercadosyseguros.com/nvidia-desplegara-200-000-gpu-en-israel-hasta-2030/",
       "imagen": ""
     },
     {
@@ -180,15 +189,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-03",
       "url": "https://mercadosyseguros.com/la-industria-de-seguros-que-evita-ciertos-riesgos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Allianz adhiere a programa de educación financiera de Junior Achievement",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Allianz Argentina y Junior Achievement implementaron en 2026 una edición virtual de \"Activo mi economía\" que llegó a 450 estudiantes. El programa incluyó un módulo…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-03",
-      "url": "https://mercadosyseguros.com/allianz-adhiere-a-programa-de-educacion-financiera-de-junior-achievement/",
       "imagen": ""
     },
     {
