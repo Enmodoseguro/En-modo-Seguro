@@ -1,7 +1,196 @@
 {
-  "actualizado": "2026-12-08T18:02-03:00",
+  "actualizado": "2026-12-09T20:48-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "Productores y el mercado asegurador: cobranza, precios y productos faltantes",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Productores de Técnica y Servicios, Red PAS y Grupo Abra alertan que el aumento de rechazos de débito, la competencia por precio y la falta de ciberseguros, salud a…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://mercadosyseguros.com/productores-y-el-mercado-asegurador-cobranza-precios-y-productos-faltantes/",
+      "imagen": ""
+    },
+    {
+      "titulo": "SRT celebró 30 años y debatió futuro del sistema de riesgos",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La SRT celebró el 30° aniversario del Sistema de Riesgos del Trabajo el 1 de diciembre de 2026 en el Banco Nación, con la participación de autoridades nacionales,…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-09",
+      "url": "https://mercadosyseguros.com/srt-celebro-30-anos-y-debatio-futuro-del-sistema-de-riesgos/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Italia: nuevas reglas sobre IA, litigios y seguros",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Italia aprobó los Decretos Legislativos 160/2026 y 179/2026 (2/12/2026) que amplían el Reglamento (UE) 2024/1689: introducen presunción refutable de causalidad,…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-09",
+      "url": "https://mercadosyseguros.com/italia-nuevas-reglas-sobre-ia-litigios-y-seguros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Ciberataques con IA amenazan a minoristas antes del Black Friday",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com CFC advierte que los ataques de ransomware en retail aumentan 50% en noviembre y que solo el 43% de las pymes minoristas tiene seguro cibernético, lo que eleva la…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://mercadosyseguros.com/ciberataques-con-ia-amenazan-a-minoristas-antes-del-black-friday/",
+      "imagen": ""
+    },
+    {
+      "titulo": "AOSS cerró el año junto al Grupo Sancor Seguros con una mirada al futuro del Productor Asesor",
+      "resumen": "Daniel Herrero, el ejecutivo que condujo Toyota Argentina durante doce años y hoy preside Prestige Auto, fue entrevistado ante los asociados y la conducción de la compañía. La jornada cerró con la plantación de un…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/aoss-cerro-el-ano-junto-al-grupo-sancor-seguros-con-una-mirada-al-futuro-del-productor-asesor/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/DSC02033.jpg"
+    },
+    {
+      "titulo": "De automatizar tareas a transformar la mediación: cómo los agentes de IA pueden cambiar el negocio de los seguros",
+      "resumen": "En su tercer whitepaper, la insurtech portuguesa FRANK analiza el impacto de la inteligencia artificial agéntica en la actividad de productores y corredores de seguros. El documento propone cuatro niveles de integración…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/de-automatizar-tareas-a-transformar-la-mediacion-como-los-agentes-de-ia-pueden-cambiar-el-negocio-de-los-seguros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La Perseverancia Seguros renueva su propuesta del ramo automotor con mayores beneficios y alcance regional",
+      "resumen": "Con vigencia desde el 1 de diciembre, la aseguradora amplía los kilómetros de asistencia mecánica, incorpora traslados programados entre talleres, extiende la cobertura de casco a países limítrofes y suma mayor…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/la-perseverancia-seguros-renueva-su-propuesta-del-ramo-automotor-con-mayores-beneficios-y-alcance-regional/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cooperación Seguros superó las 600 mil pólizas",
+      "resumen": "El nuevo hito refleja el crecimiento sostenido de la compañía, la evolución de su propuesta aseguradora y la confianza de quienes la eligen. La entrada Cooperación Seguros superó las 600 mil pólizas se publicó primero…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/cooperacion-seguros-supero-las-600-mil-polizas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN levantó la inhibición de bienes a una aseguradora tras regularizar su situación patrimonial",
+      "resumen": "RESOLUCIÓN SSN 514/2026.- La Superintendencia de Seguros de la Nación (SSN) resolvió levantar la inhibición general de bienes que pesaba sobre Compagnie Française d’Assurance pour le Commerce Extérieur (Coface Sucursal…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/la-ssn-levanto-la-inhibicion-de-bienes-a-una-aseguradora-tras-regularizar-su-situacion-patrimonial/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguro de auto sin tarjeta de crédito: CompreSeguros suma el débito automático por CBU para contratar 100% online",
+      "resumen": "No tener tarjeta, o no querer usarla, era una de las principales trabas para contratar el seguro del auto por Internet. El comparador incorporó el pago con débito automático desde la cuenta del banco, disponible en…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/seguro-de-auto-sin-tarjeta-de-credito-compreseguros-suma-el-debito-automatico-por-cbu-para-contratar-100-online/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Nuevo temporal en Paraguay deja víctimas fatales y vuelve a poner a prueba al mercado asegurador",
+      "resumen": "A poco más de dos meses de la histórica granizada de octubre, un nuevo temporal azotó Paraguay y dejó al menos nueve fallecidos, importantes daños materiales y cortes masivos de energía eléctrica. En un contexto de…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/nuevo-temporal-en-paraguay-deja-victimas-fatales-y-vuelve-a-poner-a-prueba-al-mercado-asegurador/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Claims Services incorporó IA en su plataforma de Inspecciones Previas",
+      "resumen": "La insurtech sumó agentes expertos de IA a su solución para automatizar la detección de daños, estimar esfuerzos de reparación y prevenir fraudes antes de la emisión de una póliza. La entrada Claims Services incorporó…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/claims-services-incorporo-ia-en-su-plataforma-de-inspecciones-previas/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2023/11/Leonardo-Valseche_3.jpg"
+    },
+    {
+      "titulo": "Enero-noviembre 2026: radiografía del delito automotor en Argentina y las tendencias que quedan del año",
+      "resumen": "Según el Informe de Movilidad de Strix sobre un total de más de 3.200 casos analizados en todo el país correspondientes al período enero-noviembre 2026, los autos representan el 53% de las denuncias, mientras que las…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/enero-noviembre-2026-radiografia-del-delito-automotor-en-argentina-y-las-tendencias-que-quedan-del-ano/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Semana de la Conducción Responsable: cómo identificar hábitos de riesgo antes de que se conviertan en un problema",
+      "resumen": "En la Semana de la Conducción Responsable, Ituran Argentina comparte recomendaciones para reducir riesgos al volante y destaca el aporte de la tecnología para fomentar una movilidad más segura. La entrada Semana de la…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/semana-de-la-conduccion-responsable-como-identificar-habitos-de-riesgo-antes-de-que-se-conviertan-en-un-problema/",
+      "imagen": ""
+    },
+    {
+      "titulo": "AlbaCaución eleva su calificación de riesgo de A+ a AA",
+      "resumen": "Evaluadora Latinoamericana fundamentó la mejora en la elevada solvencia patrimonial de la compañía, sus niveles de cobertura y su favorable generación de resultados. AlbaCaución obtuvo la calificación de riesgo AA,…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://elseguroenaccion.com.ar/albacaucion-eleva-su-calificacion-de-riesgo-de-a-a-aa/",
+      "imagen": ""
+    },
+    {
+      "titulo": "CESVI reunió a referentes internacionales para analizar los nuevos desafíos del fraude en el mercado asegurador",
+      "resumen": "El XVI Congreso Internacional sobre Fraude en el Seguro convocó a especialistas del ámbito judicial, asegurador, tecnológico y de la seguridad para debatir las nuevas modalidades delictivas, el impacto de la…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://elseguroenaccion.com.ar/cesvi-reunio-a-referentes-internacionales-para-analizar-los-nuevos-desafios-del-fraude-en-el-mercado-asegurador/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Prudencia Seguros renovó la certificación ISO 9001 de su sistema de gestión de la calidad",
+      "resumen": "La auditoría externa evaluó cómo la compañía controla sus procesos, mide sus resultados y utiliza esa información para mejorar el servicio. Prudencia Seguros renovó la certificación ISO 9001 de su sistema de gestión de…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://elseguroenaccion.com.ar/prudencia-seguros-renovo-la-certificacion-iso-9001-de-su-sistema-de-gestion-de-la-calidad/",
+      "imagen": ""
+    },
+    {
+      "titulo": "El seguro en octubre: la producción cayó y Automotores arrastró al mercado",
+      "resumen": "Según la estimación de la SSN, el mercado cerró el mes con una baja frente a septiembre. Riesgos del Trabajo creció, pero no alcanzó para compensar las caídas de Automotores, Responsabilidad Civil y Retiro. Según datos…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-09",
+      "url": "https://elseguroenaccion.com.ar/el-seguro-en-octubre-la-produccion-cayo-y-automotores-arrastro-al-mercado/",
+      "imagen": ""
+    },
+    {
+      "titulo": "CNP Seguros se destaca en los Premios Conciencia 2026 por su iniciativa de acceso al agua",
+      "resumen": "CNP Seguros logró el primer puesto en la categoría Seguros de los Premios Conciencia 2023, por su compromiso con el acceso al agua. La entrada CNP Seguros se destaca en los Premios Conciencia 2026 por su iniciativa de…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://nbs.ar/cnp-seguros-premio-conciencia-2026-agua-segura/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguro de motos: qué cobertura elegir y qué tener en cuenta antes de contratar",
+      "resumen": "Alejandro Mena, gerente de Producto Automotor de La Caja, explica las alternativas de cobertura para motos, los factores que conviene evaluar antes de contratar un seguro, las principales exclusiones y cómo actuar ante…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://nbs.ar/seguro-de-motos-coberturas-exclusiones-contratacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguro de hogar: qué cubre y cómo evitar que la póliza no alcance",
+      "resumen": "Gabriel Vago, gerente de Producto No Auto P&C de La Caja, explica qué cubre un seguro de hogar, cómo calcular correctamente la suma asegurada y qué exclusiones y servicios de asistencia conviene evaluar para evitar una…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-09",
+      "url": "https://nbs.ar/seguro-de-hogar-que-cubre-y-como-evitar-que-la-poliza-no-alcance/",
+      "imagen": ""
+    },
     {
       "titulo": "Allianz y Junior Achievement: módulo de seguros para 450 estudiantes",
       "resumen": "Contenido publicado en el sitio mercadosyseguros.com Allianz Argentina y Junior Achievement implementaron en noviembre un módulo exclusivo sobre seguros dentro de \"Activo mi economía\", alcanzando a 450 estudiantes de…",
@@ -27,195 +216,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-08",
       "url": "https://mercadosyseguros.com/entrega-de-diplomas-a-nuevos-pas-mensajes-clave-de-plate-decarre-y-zottos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "CAFAM 25 años: motos, producción y proyecciones 2026",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com CAFAM celebró 25 años y anunció que entre enero y octubre se patentaron 750.000 motos, proyectando 900.000 unidades para 2026. La cámara destacó la modernización de…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-08",
-      "url": "https://mercadosyseguros.com/cafam-25-anos-motos-produccion-y-proyecciones-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Asistencia personal: enfoque y oferta de Full Cober Assist",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Estanislao Margueirat, fundador de Full Cober Assist, dijo que la empresa orienta sus asistencias y coberturas a personas de 18 a 50 años, ofreciendo beneficios como…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-07",
-      "url": "https://mercadosyseguros.com/asistencia-personal-enfoque-y-oferta-de-full-cober-assist/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Tecnología y restructuración en el mercado de seguros",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Pablo Lühning, presidente de VISRED y propietario de DESOL S.A., dijo en El Seguro y la Prevención que el mercado debe reestructurarse urgentemente en personal y…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-07",
-      "url": "https://mercadosyseguros.com/tecnologia-y-restructuracion-en-el-mercado-de-seguros/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Galicia Seguros reabre sucursal en Rosario",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Galicia Seguros reabrió su sucursal en Rosario en 2026, en Santiago 29; el local fue presentado en el cóctel de la Región Interior Norte y forma parte del plan de…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-07",
-      "url": "https://mercadosyseguros.com/galicia-seguros-reabre-sucursal-en-rosario/",
-      "imagen": ""
-    },
-    {
-      "titulo": "437 diplomas entregados a nuevos productores de seguros en CABA",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El 27 de noviembre de 2026, el Ente Cooperador Ley 22.400 y la SSN entregaron 437 diplomas a productores asesores de seguros en el Palacio San Miguel de la Ciudad de…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-07",
-      "url": "https://mercadosyseguros.com/437-diplomas-entregados-a-nuevos-productores-de-seguros-en-caba/",
-      "imagen": ""
-    },
-    {
-      "titulo": "437 diplomas en una jornada de profesionalización y futuro para el seguro",
-      "resumen": "El Ente Cooperador Ley 22.400 y la Superintendencia de Seguros de la Nación realizaron dos actos de entrega de diplomas en el Palacio San Miguel de la Ciudad de Buenos Aires. Un total de 437 flamantes Productores…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-07",
-      "url": "https://elseguroenaccion.com.ar/437-diplomas-en-una-jornada-de-profesionalizacion-y-futuro-para-el-seguro/",
-      "imagen": ""
-    },
-    {
-      "titulo": "FAPASA y COPAPROSE: agenda de profesionalización y cooperación",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Agustina Decarre, presidenta de FAPASA y COPAPROSE, participó el 8 de octubre en el Foro NEA 2026 (Resistencia) con más de 1.400 asistentes y del 12 al 14 de octubre…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-06",
-      "url": "https://mercadosyseguros.com/fapasa-y-copaprose-agenda-de-profesionalizacion-y-cooperacion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Estudio 2018: seis médicos se tragaron cabezas de LEGO y una no apareció",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Seis médicos se tragaron una cabeza de LEGO el 22 de noviembre de 2018 para medir el tránsito intestinal; la recuperación media fue 1,71 días y una pieza no fue…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-06",
-      "url": "https://mercadosyseguros.com/estudio-2018-seis-medicos-se-tragaron-cabezas-de-lego-y-una-no-aparecio/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La inversión global de venture capital alcanzó los US$ 170.900 millones en el tercer trimestre de 2026",
-      "resumen": "El mercado registró 8.341 operaciones. América concentró la mayor parte de la inversión, mientras la inteligencia artificial, la infraestructura tecnológica, la energía alternativa y las tecnologías de defensa…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/la-inversion-global-de-venture-capital-alcanzo-los-us-170-900-millones-en-el-tercer-trimestre-de-2026/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/KPMG.-Foto-Ramiro-Isaac-2026.jpg"
-    },
-    {
-      "titulo": "Riesgos emergentes y nuevos jugadores: el mercado asegurador frente a otros desafíos",
-      "resumen": "En un nuevo programa de 100% SEGURO, analizamos las transformaciones que enfrenta la industria aseguradora, desde los riesgos emergentes y las tendencias globales hasta las oportunidades que se abren para nuevos…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/riesgos-emergentes-y-nuevos-jugadores-el-mercado-asegurador-frente-a-otros-desafios/",
-      "imagen": ""
-    },
-    {
-      "titulo": "CNP Seguros obtuvo el primer puesto de los Premios Conciencia 2026 en el rubro Seguros",
-      "resumen": "La aseguradora fue reconocida por su iniciativa “Más agua, más oportunidades, más futuro: acceso al agua segura en escuelas rurales”, que promueve el acceso al agua segura a través de infraestructura, educación…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/cnp-seguros-obtuvo-el-primer-puesto-de-los-premios-conciencia-2026-en-el-rubro-seguros/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores agropecuarios",
-      "resumen": "Granizo, anegamientos y robos encabezan la lista de amenazas para el campo en una campaña marcada por El Niño en su pico de intensidad. Cuáles son, dónde ya golpearon y cómo anticiparse. La entrada Granizo, agua y…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/granizo-agua-y-robos-el-ranking-de-los-riesgos-que-mas-preocupan-a-los-productores-agropecuarios/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Agro-Tormenta-electrica.jpg"
-    },
-    {
-      "titulo": "Del primer kilómetro al último brindis: la guía para moverse seguro en diciembre",
-      "resumen": "Viajes por el fin de semana largo, compras navideñas, calles más congestionadas, cenas de fin de año y regresos de madrugada. Diciembre cambia la dinámica de circulación y multiplica las situaciones que exigen atención.…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/del-primer-kilometro-al-ultimo-brindis-la-guia-para-moverse-seguro-en-diciembre/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Aon suma una licencia paga para quienes cuidan a familiares con discapacidad",
-      "resumen": "Aon, firma global líder en servicios profesionales, lanza su nueva Política para Cuidadores de Personas con Discapacidad, vigente a partir de diciembre de 2026 para todos los equipos a nivel global, incluida la…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/aon-suma-una-licencia-paga-para-quienes-cuidan-a-familiares-con-discapacidad/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cooperación Seguros celebró un nuevo año de compromiso y solidaridad",
-      "resumen": "En el marco del Día Internacional del Voluntariado, los equipos de voluntarios de Cooperación Seguros, TC SA y Mutual entre Asociados compartieron un desayuno junto a representantes de las instituciones que fueron parte…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/cooperacion-seguros-celebro-un-nuevo-ano-de-compromiso-y-solidaridad/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Cooperacion-Seguros-Voluntariado-2.jpg"
-    },
-    {
-      "titulo": "Huracanes y tifones: Munich Re advierte que la calma de 2026 no implica una menor amenaza para el seguro",
-      "resumen": "La temporada de ciclones tropicales de 2026 dejó un nivel de pérdidas muy inferior al de los últimos años. Según las estimaciones preliminares de Munich Re, los daños económicos ocasionados por huracanes y tifones en el…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/huracanes-y-tifones-munich-re-advierte-que-la-calma-de-2026-no-implica-una-menor-amenaza-para-el-seguro/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Huracan-Melissa-en-Cuba-Reuters.jpg"
-    },
-    {
-      "titulo": "Omint Hub: un modelo de inteligencia médica inédito en la región para orientar decisiones de salud",
-      "resumen": "Omint se convierte en la primera compañía de salud de Argentina y Brasil en integrar información de wearables y herramientas de inteligencia artificial para transformar los datos en conocimiento útil para el cuidado…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-04",
-      "url": "https://100seguro.com.ar/omint-hub-un-modelo-de-inteligencia-medica-inedito-en-la-region-para-orientar-decisiones-de-salud/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Omint-Hub.jpeg"
-    },
-    {
-      "titulo": "Allianz se suma al programa de educación financiera de Junior Achievement en Argentina",
-      "resumen": "Allianz Argentina y Junior Achievement impulsaron un programa de educación financiera que alcanzó a 450 estudiantes secundarios de todo el país. La iniciativa incorporó un módulo sobre seguros para promover la…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://nbs.ar/allianz-argentina-educacion-financiera-jovenes/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Longevidad y finanzas: Marsh subraya la necesidad de un enfoque integral y preventivo",
-      "resumen": "Marsh analiza los desafíos de la longevidad y la transformación de las trayectorias laborales. La compañía destaca la importancia de la planificación financiera temprana y el rol de las empresas en la promoción del…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-04",
-      "url": "https://nbs.ar/marsh-longevidad-bienestar-financiero-laboral/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AlbaCaución eleva su calificación de riesgo de A+ a AA",
-      "resumen": "Evaluadora Latinoamericana fundamentó la mejora en la elevada solvencia patrimonial de la compañía, sus niveles de cobertura y su favorable generación de resultados. La entrada AlbaCaución eleva su calificación de…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-03",
-      "url": "https://100seguro.com.ar/albacaucion-eleva-su-calificacion-de-riesgo-de-a-a-aa/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El bolsillo del cliente manda: cómo ven los productores el mercado asegurador",
-      "resumen": "Horacio Rocha y Juan Pablo Rodriguez (Técnica y Servicios), Matías Padín y Miguel García (Red PAS) y Agustín Izzi (Grupo Abra) analizan, para El Seguro en Acción, cómo impactan la cobranza, la competencia por precio y…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-03",
-      "url": "https://elseguroenaccion.com.ar/el-bolsillo-del-cliente-manda-como-ven-los-productores-el-mercado-asegurador/",
       "imagen": ""
     }
   ]
