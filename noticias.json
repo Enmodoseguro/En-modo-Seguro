@@ -1,7 +1,142 @@
 {
-  "actualizado": "2026-12-09T20:48-03:00",
+  "actualizado": "2026-12-10T23:19-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "SRT aprueba plataforma de notificaciones electrónicas de Serena ART",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La SRT acreditó con la disposición conjunta 3/2026 que la plataforma de Serena ART cumple requisitos de seguridad, integridad e identificación para notificaciones…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-10",
+      "url": "https://mercadosyseguros.com/srt-aprueba-plataforma-de-notificaciones-electronicas-de-serena-art/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cómo protegerse de El Súper Niño: consejos y coberturas",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Fernando Rodríguez, gerente de Siniestros de ATM Seguros, advirtió en noviembre de 2026 sobre El Súper Niño y recomendó prepararse: medidas en vivienda y auto, y…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://mercadosyseguros.com/como-protegerse-de-el-super-nino-consejos-y-coberturas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Distancia de frenado: clave para evitar choques en cadena",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Varios choques en cadena recientes en rutas argentinas evidencian el riesgo de no respetar la distancia de frenado. La distancia de frenado suma el tiempo de reacción…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://mercadosyseguros.com/distancia-de-frenado-clave-para-evitar-choques-en-cadena/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Fraude en seguros: CESVI Argentina reunió a expertos internacionales",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com CESVI Argentina celebró en 2026 el 16º Congreso Internacional sobre Fraude en el Seguro en Buenos Aires, con SOFIA G2 como auspiciante. Se presentaron 164 casos de 30…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://mercadosyseguros.com/fraude-en-seguros-cesvi-argentina-reunio-a-expertos-internacionales/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas de AVIRA-UCA",
+      "resumen": "En sus distintas ediciones, ya pasaron más de 500 profesionales. La entrada Culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas de AVIRA-UCA se publicó primero en 100% SEGURO .",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://100seguro.com.ar/culmino-la-13a-edicion-del-programa-ejecutivo-de-seguros-de-personas-de-avira-uca/",
+      "imagen": ""
+    },
+    {
+      "titulo": "El auto sí, la casa no: en Argentina sólo el 15% de las viviendas está asegurada",
+      "resumen": "Con la llegada del verano y la influencia del fenómeno de El Niño, crece la preocupación por los imprevistos climáticos en viviendas. Especialistas recomiendan combinar medidas preventivas domésticas con coberturas…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://100seguro.com.ar/el-auto-si-la-casa-no-en-argentina-solo-el-15-de-las-viviendas-esta-asegurada/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Galicia Seguros continúa avanzando con su proceso de integración mediante la fusión de sus aseguradoras",
+      "resumen": "Como parte del proceso de integración de las compañías incorporadas a Galicia Seguros, la misma se encuentra avanzando en la unificación de sus sociedades. En este marco, a partir del 1 de enero de 2027 se concretarán…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://100seguro.com.ar/galicia-seguros-continua-avanzando-con-su-proceso-de-integracion-mediante-la-fusion-de-sus-aseguradoras/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Advisor’s cumple 25 años junto al productor",
+      "resumen": "Fundada en diciembre de 2001 por Víctor Di Paolo, la organización celebra un cuarto de siglo de trayectoria con una red de más de 200 productores, 17.000 pólizas administradas y fuerte especialización en riesgos…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://100seguro.com.ar/advisors-cumple-25-anos-junto-al-productor/",
+      "imagen": ""
+    },
+    {
+      "titulo": "60 años de vínculos: Caruso Seguros celebró su trayectoria con dos grandes encuentros federales",
+      "resumen": "Con fiestas en Salta y en Córdoba, la compañía reunió a colaboradores de todas sus provincias para conmemorar seis décadas de historia, reconocer el trabajo de sus equipos y compartir una noche dedicada a sus…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://100seguro.com.ar/60-anos-de-vinculos-caruso-seguros-celebro-su-trayectoria-con-dos-grandes-encuentros-federales/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Caruso-07.jpg"
+    },
+    {
+      "titulo": "Grupo Gaman adquiere Industrias Quilmes al grupo japonés Kuriyama e ingresa al sector industrial",
+      "resumen": "La operación comprende la totalidad de la compañía argentina, incluidos sus activos y pasivos. La fábrica de mangueras industriales y para la lucha contra incendios cuenta con 52 colaboradores, una planta de 11.000 m² y…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://informeoperadores.com.ar/2026/12/10/grupo-gaman-adquiere-industrias-quilmes-al-grupo-japones-kuriyama-e-ingresa-al-sector-industrial/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Grupo-Gaman-600x400.jpg"
+    },
+    {
+      "titulo": "Claims Services incorporó IA en su plataforma de Inspecciones Previas",
+      "resumen": "La insurtech sumó agentes expertos de IA a su solución para automatizar la detección de daños, estimar esfuerzos de reparación y prevenir fraudes antes de la emisión de una póliza. Claims Services, la insurtech líder…",
+      "fuente": "Informe Operadores",
+      "categoria": "Innovación",
+      "fecha": "2026-12-10",
+      "url": "https://informeoperadores.com.ar/2026/12/10/claims-services-incorporo-ia-en-su-plataforma-de-inspecciones-previas/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Leonardo-Valseche_3-600x400.jpg"
+    },
+    {
+      "titulo": "Del primer kilómetro al último brindis: la guía para moverse seguro en diciembre",
+      "resumen": "Viajes por el fin de semana largo, compras navideñas, calles más congestionadas, cenas de fin de año y regresos de madrugada. Diciembre cambia la dinámica de circulación y multiplica las situaciones que exigen atención.…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://informeoperadores.com.ar/2026/12/10/del-primer-kilometro-al-ultimo-brindis-la-guia-para-moverse-seguro-en-diciembre/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/auto-ruta-MDQ-600x400.jpg"
+    },
+    {
+      "titulo": "Aon suma una licencia paga para quienes cuidan a familiares con discapacidad",
+      "resumen": "Aon plc (NYSE: AON), firma global líder en servicios profesionales, lanza su nueva Política para Cuidadores de Personas con Discapacidad, vigente a partir de diciembre de 2026 para todos los equipos a nivel global,…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://informeoperadores.com.ar/2026/12/10/aon-suma-una-licencia-paga-para-quienes-cuidan-a-familiares-con-discapacidad/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2025/06/AON_DESTACADA-600x400.png"
+    },
+    {
+      "titulo": "Hawk Group amplía su estrategia federal con una capacitación para productores",
+      "resumen": "En el marco del Programa de Capacitación Continuada, Hawk Insurance Broker, junto a FAPASA, convocó especialmente a Gabriel Mysler para ofrecer una capacitación diferencial y motivadora sobre Elevator Pitch. Con un…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://informeoperadores.com.ar/2026/12/09/hawk-group-amplia-su-estrategia-federal-con-una-capacitacion-para-productores/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Hawk-Group-amplia-su-estrategia-federal-con-una-capacitacion-para-productores-2-600x338.jpg"
+    },
+    {
+      "titulo": "Fernando Baer: “El desafío es pasar de una economía en transición a una electoralmente competitiva”",
+      "resumen": "Fernando Baer, economista jefe de Quantum Finanzas, analiza los avances del programa económico argentino, las dificultades para consolidar la recuperación y los desafíos que plantean el consumo, la inversión, el empleo…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-10",
+      "url": "https://nbs.ar/fernando-baer-economia-argentina-2027-desafios/",
+      "imagen": ""
+    },
     {
       "titulo": "Productores y el mercado asegurador: cobranza, precios y productos faltantes",
       "resumen": "Contenido publicado en el sitio mercadosyseguros.com Productores de Técnica y Servicios, Red PAS y Grupo Abra alertan que el aumento de rechazos de débito, la competencia por precio y la falta de ciberseguros, salud a…",
@@ -81,141 +216,6 @@
       "categoria": "Regulación",
       "fecha": "2026-12-09",
       "url": "https://100seguro.com.ar/la-ssn-levanto-la-inhibicion-de-bienes-a-una-aseguradora-tras-regularizar-su-situacion-patrimonial/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguro de auto sin tarjeta de crédito: CompreSeguros suma el débito automático por CBU para contratar 100% online",
-      "resumen": "No tener tarjeta, o no querer usarla, era una de las principales trabas para contratar el seguro del auto por Internet. El comparador incorporó el pago con débito automático desde la cuenta del banco, disponible en…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://100seguro.com.ar/seguro-de-auto-sin-tarjeta-de-credito-compreseguros-suma-el-debito-automatico-por-cbu-para-contratar-100-online/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Nuevo temporal en Paraguay deja víctimas fatales y vuelve a poner a prueba al mercado asegurador",
-      "resumen": "A poco más de dos meses de la histórica granizada de octubre, un nuevo temporal azotó Paraguay y dejó al menos nueve fallecidos, importantes daños materiales y cortes masivos de energía eléctrica. En un contexto de…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://100seguro.com.ar/nuevo-temporal-en-paraguay-deja-victimas-fatales-y-vuelve-a-poner-a-prueba-al-mercado-asegurador/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Claims Services incorporó IA en su plataforma de Inspecciones Previas",
-      "resumen": "La insurtech sumó agentes expertos de IA a su solución para automatizar la detección de daños, estimar esfuerzos de reparación y prevenir fraudes antes de la emisión de una póliza. La entrada Claims Services incorporó…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-09",
-      "url": "https://100seguro.com.ar/claims-services-incorporo-ia-en-su-plataforma-de-inspecciones-previas/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2023/11/Leonardo-Valseche_3.jpg"
-    },
-    {
-      "titulo": "Enero-noviembre 2026: radiografía del delito automotor en Argentina y las tendencias que quedan del año",
-      "resumen": "Según el Informe de Movilidad de Strix sobre un total de más de 3.200 casos analizados en todo el país correspondientes al período enero-noviembre 2026, los autos representan el 53% de las denuncias, mientras que las…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://100seguro.com.ar/enero-noviembre-2026-radiografia-del-delito-automotor-en-argentina-y-las-tendencias-que-quedan-del-ano/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Semana de la Conducción Responsable: cómo identificar hábitos de riesgo antes de que se conviertan en un problema",
-      "resumen": "En la Semana de la Conducción Responsable, Ituran Argentina comparte recomendaciones para reducir riesgos al volante y destaca el aporte de la tecnología para fomentar una movilidad más segura. La entrada Semana de la…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-09",
-      "url": "https://100seguro.com.ar/semana-de-la-conduccion-responsable-como-identificar-habitos-de-riesgo-antes-de-que-se-conviertan-en-un-problema/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AlbaCaución eleva su calificación de riesgo de A+ a AA",
-      "resumen": "Evaluadora Latinoamericana fundamentó la mejora en la elevada solvencia patrimonial de la compañía, sus niveles de cobertura y su favorable generación de resultados. AlbaCaución obtuvo la calificación de riesgo AA,…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://elseguroenaccion.com.ar/albacaucion-eleva-su-calificacion-de-riesgo-de-a-a-aa/",
-      "imagen": ""
-    },
-    {
-      "titulo": "CESVI reunió a referentes internacionales para analizar los nuevos desafíos del fraude en el mercado asegurador",
-      "resumen": "El XVI Congreso Internacional sobre Fraude en el Seguro convocó a especialistas del ámbito judicial, asegurador, tecnológico y de la seguridad para debatir las nuevas modalidades delictivas, el impacto de la…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://elseguroenaccion.com.ar/cesvi-reunio-a-referentes-internacionales-para-analizar-los-nuevos-desafios-del-fraude-en-el-mercado-asegurador/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Prudencia Seguros renovó la certificación ISO 9001 de su sistema de gestión de la calidad",
-      "resumen": "La auditoría externa evaluó cómo la compañía controla sus procesos, mide sus resultados y utiliza esa información para mejorar el servicio. Prudencia Seguros renovó la certificación ISO 9001 de su sistema de gestión de…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://elseguroenaccion.com.ar/prudencia-seguros-renovo-la-certificacion-iso-9001-de-su-sistema-de-gestion-de-la-calidad/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El seguro en octubre: la producción cayó y Automotores arrastró al mercado",
-      "resumen": "Según la estimación de la SSN, el mercado cerró el mes con una baja frente a septiembre. Riesgos del Trabajo creció, pero no alcanzó para compensar las caídas de Automotores, Responsabilidad Civil y Retiro. Según datos…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-09",
-      "url": "https://elseguroenaccion.com.ar/el-seguro-en-octubre-la-produccion-cayo-y-automotores-arrastro-al-mercado/",
-      "imagen": ""
-    },
-    {
-      "titulo": "CNP Seguros se destaca en los Premios Conciencia 2026 por su iniciativa de acceso al agua",
-      "resumen": "CNP Seguros logró el primer puesto en la categoría Seguros de los Premios Conciencia 2023, por su compromiso con el acceso al agua. La entrada CNP Seguros se destaca en los Premios Conciencia 2026 por su iniciativa de…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://nbs.ar/cnp-seguros-premio-conciencia-2026-agua-segura/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguro de motos: qué cobertura elegir y qué tener en cuenta antes de contratar",
-      "resumen": "Alejandro Mena, gerente de Producto Automotor de La Caja, explica las alternativas de cobertura para motos, los factores que conviene evaluar antes de contratar un seguro, las principales exclusiones y cómo actuar ante…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://nbs.ar/seguro-de-motos-coberturas-exclusiones-contratacion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguro de hogar: qué cubre y cómo evitar que la póliza no alcance",
-      "resumen": "Gabriel Vago, gerente de Producto No Auto P&C de La Caja, explica qué cubre un seguro de hogar, cómo calcular correctamente la suma asegurada y qué exclusiones y servicios de asistencia conviene evaluar para evitar una…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-09",
-      "url": "https://nbs.ar/seguro-de-hogar-que-cubre-y-como-evitar-que-la-poliza-no-alcance/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Allianz y Junior Achievement: módulo de seguros para 450 estudiantes",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Allianz Argentina y Junior Achievement implementaron en noviembre un módulo exclusivo sobre seguros dentro de \"Activo mi economía\", alcanzando a 450 estudiantes de…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-08",
-      "url": "https://mercadosyseguros.com/allianz-y-junior-achievement-modulo-de-seguros-para-450-estudiantes/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Nombran a Alejandro Demes Country Manager de Coface Argentina",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Alejandro Demes asumirá como Country Manager de Coface Argentina el 9 de diciembre de 2026, liderando la operación local desde Buenos Aires e integrándose al equipo…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-08",
-      "url": "https://mercadosyseguros.com/nombran-a-alejandro-demes-country-manager-de-coface-argentina/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Entrega de diplomas a nuevos PAS: mensajes clave de Plate, Decarre y Zottos",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com El 27 de noviembre en CABA se entregaron diplomas a nuevos Productores Asesores de Seguros. Guillermo Plate, Agustina Decarre y Jorge L. Zottos destacaron la…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-08",
-      "url": "https://mercadosyseguros.com/entrega-de-diplomas-a-nuevos-pas-mensajes-clave-de-plate-decarre-y-zottos/",
       "imagen": ""
     }
   ]
