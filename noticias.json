@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-12T21:47-03:00",
+  "actualizado": "2026-12-13T21:22-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "Romina Marcovecchio y Jorge Tarling: autos eléctricos, baterías y nuevos riesgos asegurables",
+      "resumen": "Romina Marcovecchio y Jorge Tarling, productores asesores de seguros e integrantes del grupo Alumni de AAPAS, dialogan con Aníbal Cejas sobre la segunda edición de su investigación acerca de la electromovilidad en…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-13",
+      "url": "https://elseguroenaccion.com.ar/romina-marcovecchio-y-jorge-tarling-autos-electricos-baterias-y-nuevos-riesgos-asegurables/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN prohibió a Libra Seguros celebrar nuevos contratos por un déficit de cobertura de casi $9.523 millones",
+      "resumen": "Mediante la Resolución 522/2026, el organismo de control intensificó las medidas cautelares sobre la aseguradora, que ya tenía una inhibición general de bienes, y le dio 15 días corridos para presentar un Plan de…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-13",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-prohibio-a-libra-seguros-celebrar-nuevos-contratos-por-un-deficit-de-cobertura-de-casi-9-523-millones/",
+      "imagen": ""
+    },
     {
       "titulo": "Radar de Litigiosidad de la SRT: datos por provincia y costo del juicio",
       "resumen": "Contenido publicado en el sitio mercadosyseguros.com La SRT lanzó el Radar de Riesgo de la Litigiosidad, una plataforma pública con datos por provincia sobre juicios por accidentes de trabajo y enfermedades…",
@@ -198,24 +216,6 @@
       "categoria": "Regulación",
       "fecha": "2026-12-10",
       "url": "https://elseguroenaccion.com.ar/resol-2026-519-apn-ssnmec-n-s-a-seguros-generales-s-a-cambio-de-denominacion-y-reforma-de-estatuto-social/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AOSS cerró el año junto al Grupo Sancor Seguros con una mirada al futuro del productor asesor",
-      "resumen": "Daniel Herrero, el ejecutivo que condujo Toyota Argentina durante doce años y hoy preside Prestige Auto, fue entrevistado ante los asociados y la conducción de la compañía. La jornada cerró con la plantación de un…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-10",
-      "url": "https://elseguroenaccion.com.ar/aoss-cerro-el-ano-junto-al-grupo-sancor-seguros-con-una-mirada-al-futuro-del-productor-asesor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Del aula a la conciencia aseguradora: los ganadores de «El Arte de Cuidarnos» 2026",
-      "resumen": "FAPASA dio a conocer a los ganadores de la edición 2026 de “El Arte de Cuidarnos”, el concurso nacional que lleva la cultura de la prevención y el seguro a las escuelas. La convocatoria reunió producciones de…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-10",
-      "url": "https://elseguroenaccion.com.ar/del-aula-a-la-conciencia-aseguradora-los-ganadores-de-el-arte-de-cuidarnos-2026/",
       "imagen": ""
     }
   ]
