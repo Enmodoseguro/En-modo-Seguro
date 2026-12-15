@@ -1,7 +1,160 @@
 {
-  "actualizado": "2026-12-13T21:22-03:00",
+  "actualizado": "2026-12-15T02:57-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "Préstamos online: cómo funcionan y por qué cada vez más personas los eligen",
+      "resumen": "En pocos años, la forma de pedir un préstamo cambió por completo. Lo que antes implicaba sacar turno en una sucursal, reunir papeles y esperar varios días hoy se resuelve desde el celular en pocos minutos. Esta…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-15",
+      "url": "https://elseguroenaccion.com.ar/prestamos-online-como-funcionan-y-por-que-cada-vez-mas-personas-los-eligen/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Resultados generales por Grupo Asegurador",
+      "resumen": "La estadística interactiva de resultados generales por grupo, con datos a septiembre de 2026, muestra cómo se componen prima, siniestros, gastos y resultado final Facturar más no siempre significa ganar más. Esa es una…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-15",
+      "url": "https://elseguroenaccion.com.ar/resultados-generales-por-grupo-asegurador-2/",
+      "imagen": ""
+    },
+    {
+      "titulo": "«Queremos estar entre los cinco principales grupos aseguradores de la Argentina»",
+      "resumen": "Paz López Aramburu, Gerente Comercial Sr de Experta ART y Experta Seguros, repasa el balance de un ejercicio que superó los objetivos, detalla cómo el cross-selling con la ART impulsa Seguros Generales y anticipa el…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-15",
+      "url": "https://elseguroenaccion.com.ar/queremos-estar-entre-los-cinco-principales-grupos-aseguradores-de-la-argentina/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Movilidad eléctrica en Argentina: los desafíos de la recarga en hogares y edificios",
+      "resumen": "El crecimiento del parque automotor sustentable traslada la recarga de baterías a casas y edificios, donde el uso de conexiones domésticas inadecuadas genera riesgos eléctricos, conflictos consorciales y posibles…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://100seguro.com.ar/movilidad-electrica-en-argentina-los-desafios-de-la-recarga-en-hogares-y-edificios/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Electromovilidad: AAPAS puso bajo la lupa los nuevos riesgos y las brechas de cobertura que enfrenta el seguro",
+      "resumen": "Se presentó el Informe Anual de Electromovilidad 2026, elaborado por el ALUMNI Think Tank de AAPAS, que analiza los desafíos que plantean los vehículos eléctricos, las baterías de litio, la micromovilidad y la…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://100seguro.com.ar/electromovilidad-aapas-puso-bajo-la-lupa-los-nuevos-riesgos-y-las-brechas-de-cobertura-que-enfrenta-el-seguro/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Informe-Anual-de-Electromovilidad-2026-Poner-al-asegurado-en-el-centro.jpeg"
+    },
+    {
+      "titulo": "Asume nuevo director de COO en Allianz Argentina",
+      "resumen": "Leonardo Fernández, que cuenta con más de 22 años de trayectoria en el área de Siniestros y forma parte de la compañía desde 2007, amplía sus responsabilidades y estará al frente de una nueva dirección que integra las…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://100seguro.com.ar/asume-nuevo-director-de-coo-en-allianz-argentina/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Sancor Seguros celebra una Triple Corona histórica: La Natividad La Dolfina conquista Palermo y Adolfito alcanza un récord sin precedentes",
+      "resumen": "El equipo campeón volvió a hacer historia en el prestigioso torneo al vencer por 20-8 a La Zeta-Kazak. Adolfito Cambiaso sumó la sexta Triple Corona de su trayectoria, un hecho icónico en este deporte, y alcanzó su 20º…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://100seguro.com.ar/sancor-seguros-celebra-una-triple-corona-historica-la-natividad-la-dolfina-conquista-palermo-y-adolfito-alcanza-un-record-sin-precedentes/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/3_DSC3655-2.jpg"
+    },
+    {
+      "titulo": "“La figura del buen suscriptor no está en peligro”: intermediarios, IA y el futuro de la distribución de seguros",
+      "resumen": "Weecover nació vinculada a los seguros embebidos, aunque su evolución la llevó a desarrollar una plataforma que hoy alcanza buena parte del ciclo de vida asegurador. Rafael Gallardo, cofundador de la insurtech española,…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-14",
+      "url": "https://100seguro.com.ar/la-figura-del-buen-suscriptor-no-esta-en-peligro-intermediarios-ia-y-el-futuro-de-la-distribucion-de-seguros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "El robo domina las pérdidas, pero el riesgo que viene es digital: por qué Marine Cargo necesita inteligencia de riesgo",
+      "resumen": "Las pérdidas que hoy dominan la agenda no son las que definirán el riesgo de mañana. Para Samuel Markov, de ARM Services, fraude con IA, cyber y acumulaciones obligan al seguro de cargas a anticiparse. Por Lic. Samuel…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Innovación",
+      "fecha": "2026-12-14",
+      "url": "https://elseguroenaccion.com.ar/el-robo-domina-las-perdidas-pero-el-riesgo-que-viene-es-digital-por-que-marine-cargo-necesita-inteligencia-de-riesgo/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mapfre, reconocida por sus 25 años de voluntariado corporativo",
+      "resumen": "La compañía obtuvo el segundo puesto en la categoría Seguros del Premio Conciencia 2026. Mapfre fue distinguida en la 15.ª edición del Premio Conciencia por su programa “Cuidamos lo que importa: 25 años de Voluntariado…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/mapfre-reconocida-por-sus-25-anos-de-voluntariado-corporativo/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/11-1-600x400.jpg"
+    },
+    {
+      "titulo": "Culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas de AVIRA-UCA",
+      "resumen": "En sus distintas ediciones, ya pasaron más de 500 profesionales En un encuentro de celebración y reconocimiento, culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas (PESP), una iniciativa de AVIRA,…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/culmino-la-13a-edicion-del-programa-ejecutivo-de-seguros-de-personas-de-avira-uca/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/AVIRA-UCA-600x400.png"
+    },
+    {
+      "titulo": "60 años de vínculos: Caruso seguros celebró su trayectoria con dos grandes encuentros federales",
+      "resumen": "Con fiestas en Salta y en Córdoba, la Compañía reunió a colaboradores de todas sus provincias para conmemorar seis décadas de historia, reconocer el trabajo de sus equipos y compartir una noche dedicada a sus…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/60-anos-de-vinculos-caruso-seguros-celebro-su-trayectoria-con-dos-grandes-encuentros-federales/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Caruso-06-600x400.jpg"
+    },
+    {
+      "titulo": "Sancor Seguros reconoció a sus continuadores de cartera con experiencias de intercambio internacional",
+      "resumen": "En el marco del programa DALE Continuadores, el Grupo Sancor Seguros llevó adelante una nueva edición de Embajadores, una iniciativa que reconoce a aquellos participantes que se destacan por la calidad, innovación y…",
+      "fuente": "Informe Operadores",
+      "categoria": "Innovación",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/sancor-seguros-reconocio-a-sus-continuadores-de-cartera-con-experiencias-de-intercambio-internacional/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Equipo-Embajadores-en-Brasil-600x400.jpeg"
+    },
+    {
+      "titulo": "Grupo Sancor Seguros acompañó el 20° aniversario de Bróker del Puerto y la inauguración de su espacio renovado en Benavídez",
+      "resumen": "La aseguradora participó de la celebración por las dos décadas de trayectoria de Bróker del Puerto, un encuentro que reunió a clientes, compañías aseguradoras y referentes del mercado para compartir un nuevo hito en la…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/grupo-sancor-seguros-acompano-el-20-aniversario-de-broker-del-puerto-y-la-inauguracion-de-su-espacio-renovado-en-benavidez/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/22-600x400.jpg"
+    },
+    {
+      "titulo": "Noviembre 2026: Radiografía del delito automotor en Argentina y las tendencias que quedan del año",
+      "resumen": "Según el Informe de Movilidad de Strix sobre un total de más de 3.200 casos analizados en todo el país correspondientes al período enero-noviembre 2026, los autos representan el 53% de las denuncias, mientras que las…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/noviembre-2026-radiografia-del-delito-automotor-en-argentina-y-las-tendencias-que-quedan-del-ano/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/11/Donde-va-lo-que-te-importa-va-Strix-004-scaled-1-600x335.jpg"
+    },
+    {
+      "titulo": "Paula Cristi: “Viajar ocupa un lugar central en los proyectos personales de la generación silver”",
+      "resumen": "Paula Cristi, gerente general de Despegar para Argentina y Uruguay, analiza las preferencias turísticas de la generación silver, sus hábitos de planificación y el papel de la tecnología y las experiencias personalizadas…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-14",
+      "url": "https://nbs.ar/despegar-generacion-silver-preferencias-habitos-viaje/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Fernando Samela: “El desafío para las marcas es dejar atrás los estereotipos”",
+      "resumen": "Fernando Samela, gerente de Nuevos Negocios Funcionales de Grupo Arcor, analiza cómo la generación silver está transformando las estrategias de las marcas y generando nuevas oportunidades de negocio en el mercado del…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://nbs.ar/arcor-generacion-silver-mercado-bienestar-longevidad/",
+      "imagen": ""
+    },
     {
       "titulo": "Romina Marcovecchio y Jorge Tarling: autos eléctricos, baterías y nuevos riesgos asegurables",
       "resumen": "Romina Marcovecchio y Jorge Tarling, productores asesores de seguros e integrantes del grupo Alumni de AAPAS, dialogan con Aníbal Cejas sobre la segunda edición de su investigación acerca de la electromovilidad en…",
@@ -39,24 +192,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Seguridad vial en diciembre: guía práctica para conductores",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com ATM Seguros ofrece una guía para conducir en diciembre tras un informe de la ANSV que registra 2.811 muertes viales entre enero y septiembre de 2026. Recomendaciones…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://mercadosyseguros.com/seguridad-vial-en-diciembre-guia-practica-para-conductores/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AlbaCaución elevó su calificación a AA",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Evaluadora Latinoamericana elevó la calificación de AlbaCaución de A+ a AA el 30/11/2026, basándose en estados contables al 30/09/2026. La suba se apoya en alta…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://mercadosyseguros.com/albacaucion-elevo-su-calificacion-a-aa/",
-      "imagen": ""
-    },
-    {
       "titulo": "Insurtech y nuevos negocios: el futuro del seguro con más tecnología y más asesoramiento",
       "resumen": "En un nuevo programa de 100% SEGURO, analizamos el avance del ecosistema insurtech argentino y la transformación de la intermediación aseguradora, en un mercado donde la inteligencia artificial y las nuevas tecnologías…",
       "fuente": "100% Seguro",
@@ -81,141 +216,6 @@
       "categoria": "Regulación",
       "fecha": "2026-12-11",
       "url": "https://100seguro.com.ar/prevencion-4-0-la-srt-puso-a-prueba-un-casco-inteligente-en-vaca-muerta/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Chubb identifica la planificación estratégica y la eficiencia operativa como los motores de crecimiento de las pymes argentinas",
-      "resumen": "Chubb, compañía global líder en seguros, presenta nuevos resultados de su Barómetro de Pymes en Argentina, centrados en los ejes que las pequeñas y medianas empresas están activando para crecer de manera sostenible:…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://100seguro.com.ar/chubb-identifica-la-planificacion-estrategica-y-la-eficiencia-operativa-como-los-motores-de-crecimiento-de-las-pymes-argentinas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La Caja consolidó el crecimiento de su canal PAS y registró un alza del 29% en Mar del Plata",
-      "resumen": "Con una red de más de 1.200 Productores Asesores de Seguros y 45 sucursales en todo el país, la compañía continúa impulsando el crecimiento de su operación en las economías regionales. La entrada La Caja consolidó el…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://100seguro.com.ar/la-caja-consolido-el-crecimiento-de-su-canal-pas-y-registro-un-alza-del-29-en-mar-del-plata/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/LA-CAJA-FIESTA-86.jpg"
-    },
-    {
-      "titulo": "La SSN volvió a prohibirle a aseguradora emitir nuevas pólizas por un déficit de cobertura de $9.522 millones",
-      "resumen": "La medida cautelar alcanza a Libra Seguros y se suma a la inhibición general de bienes que pesa sobre la compañía desde febrero. El organismo detectó un déficit de cobertura de $9.522.705.000 en sus estados contables al…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-11",
-      "url": "https://100seguro.com.ar/la-ssn-volvio-a-prohibirle-a-aseguradora-emitir-nuevas-polizas-por-un-deficit-de-cobertura-de-9-522-millones/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La SSN concedió la apelación de una aseguradora contra una multa de $41 millones",
-      "resumen": "Se trata de Agrosalta, que había sido sancionada por ejercicio irregular de la actividad. El organismo admitió formalmente el recurso presentado por la compañía, pero rechazó la prueba ofrecida por extemporánea. Ahora,…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-11",
-      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-multa-de-41-millones/",
-      "imagen": ""
-    },
-    {
-      "titulo": "¿Qué esperan los trabajadores del empleo en 2027? Las tendencias que marcarán la agenda laboral",
-      "resumen": "De cara a 2027, la flexibilidad híbrida, el bienestar integral y la capacitación en IA se consolidan como las principales prioridades del talento argentino. La entrada ¿Qué esperan los trabajadores del empleo en 2027?…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://100seguro.com.ar/que-esperan-los-trabajadores-del-empleo-en-2027-las-tendencias-que-marcaran-la-agenda-laboral/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre, reconocida por sus 25 años de voluntariado corporativo",
-      "resumen": "La compañía obtuvo el segundo puesto en la categoría Seguros del Premio Conciencia 2026. La entrada Mapfre, reconocida por sus 25 años de voluntariado corporativo se publicó primero en 100% SEGURO .",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://100seguro.com.ar/mapfre-reconocida-por-sus-25-anos-de-voluntariado-corporativo/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Mapfre-reconocida-por-sus-25-anos-de-voluntariado-corporativo-4.jpg"
-    },
-    {
-      "titulo": "Grupo Sancor Seguros acompañó el 20° aniversario de Bróker del Puerto y la inauguración de su espacio renovado en Benavídez",
-      "resumen": "La aseguradora participó de la celebración por las dos décadas de trayectoria de Bróker del Puerto, un encuentro que reunió a clientes, compañías aseguradoras y referentes del mercado para compartir un nuevo hito en la…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://100seguro.com.ar/grupo-sancor-seguros-acompano-el-20-aniversario-de-broker-del-puerto-y-la-inauguracion-de-su-espacio-renovado-en-benavidez/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Broker-del-Puerto-2.jpg"
-    },
-    {
-      "titulo": "Marcelo de Elizalde: “Las marcas ven en los silver a un grupo que no está siendo interpelado por la realidad, sino más bien que busca y compra lo que le gusta”",
-      "resumen": "Marcelo de Elizalde, director de Unit Consulting, analiza el poder adquisitivo, los hábitos de consumo y las preferencias de la generación silver, un segmento que presenta nuevas oportunidades de negocio para las marcas…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://nbs.ar/generacion-silver-habitos-consumo-oportunidades-marcas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Jimena Gutiérrez: “El desafío para la industria es dejar de pensar al viajero silver como un segmento homogéneo”",
-      "resumen": "Jimena Gutiérrez, gerente general de Booking.com para Argentina, analiza las preferencias de los viajeros mayores de 50 años y las oportunidades que representa la generación silver para una industria turística cada vez…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-11",
-      "url": "https://nbs.ar/generacion-silver-turismo-tendencias-viajes-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "SRT aprueba plataforma de notificaciones electrónicas de Serena ART",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La SRT acreditó con la disposición conjunta 3/2026 que la plataforma de Serena ART cumple requisitos de seguridad, integridad e identificación para notificaciones…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-10",
-      "url": "https://mercadosyseguros.com/srt-aprueba-plataforma-de-notificaciones-electronicas-de-serena-art/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-1174656451-APN-GEYE#SSN – Información Estadística de Seguros de Retiro al 30 de septiembre de 2026. Contiene información del total del mercado y por aseguradora de las reservas matemáticas, cantidad de pólizas y certificados, cantidad de asegurados y rentistas.",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-10",
-      "url": "https://elseguroenaccion.com.ar/if-2026-1174656451-apn-geyessn-informacion-estadistica-de-seguros-de-retiro-al-30-de-septiembre-de-2026-contiene-informacion-del-total-del-mercado-y-por-aseguradora-de-las-reservas-matematicas-ca/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-117358618-APN-GEYE#SSN – ESTIMACIÓN DE LA PRODUCCIÓN MENSUAL – OCTUBRE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-10",
-      "url": "https://elseguroenaccion.com.ar/if-2026-117358618-apn-geyessn-estimacion-de-la-produccion-mensual-octubre-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-521-APN-SSN#MEC – AGROSALTA COOPERATIVA DE SEGUROS LIMITADA – CONCEDE RECURSO DE APELACIÓN ARTÍCULO 83 DE LA LEY N° 20.091",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-10",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-521-apn-ssnmec-agrosalta-cooperativa-de-seguros-limitada-concede-recurso-de-apelacion-articulo-83-de-la-ley-n-20-091/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-520-APN-SSN#MEC- GALICIA SEGUROS DE RETIRO S.A.U. (SOCIEDAD ABSORBENTE) y GALICIA RETIRO COMPAÑÍA DE SEGUROS S.A.U. (SOCIEDAD ABSORBIDA) – FUSIÓN POR ABSORCIÓN, AUMENTO DE CAPITAL Y REFORMA DEL ESTATUTO SOCIAL",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-10",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-520-apn-ssnmec-galicia-seguros-de-retiro-s-a-u-sociedad-absorbente-y-galicia-retiro-compania-de-seguros-s-a-u-sociedad-absorbida-fusion-por-absorcion-aumento-de-capital-y-reforma/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-519-APN-SSN#MEC – N.S.A. SEGUROS GENERALES S.A. – CAMBIO DE DENOMINACIÓN Y REFORMA DE ESTATUTO SOCIAL",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-10",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-519-apn-ssnmec-n-s-a-seguros-generales-s-a-cambio-de-denominacion-y-reforma-de-estatuto-social/",
       "imagen": ""
     }
   ]
