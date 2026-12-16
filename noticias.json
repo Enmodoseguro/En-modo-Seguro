@@ -1,12 +1,102 @@
 {
-  "actualizado": "2026-12-16T01:01-03:00",
+  "actualizado": "2026-12-16T16:13-03:00",
   "total": 24,
   "noticias": [
     {
-      "titulo": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
-      "resumen": "El organismo estableció fechas obligatorias para la presentación de estados contables mediante el nuevo Régimen de Información (RI), el envío de datos sobre siniestros a través del SINIAS y la incorporación de nuevas…",
+      "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros impulsan la innovación abierta en el mercado asegurador",
+      "resumen": "Con 38 empresas postuladas, 6 finalistas y 3 ganadoras, la última edición del año de LinkUp, una iniciativa de la Cámara Insurtech Argentina, culminó con un Demo Day en Rosario, donde se presentaron soluciones…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-16",
+      "url": "https://100seguro.com.ar/la-camara-insurtech-argentina-y-la-segunda-seguros-impulsan-la-innovacion-abierta-en-el-mercado-asegurador/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/La-Camara-Insurtech-Argentina-y-La-Segunda-Seguros-impulsan-la-innovacion-abierta-en-el-mercado-asegurador-Klimber.jpeg"
+    },
+    {
+      "titulo": "Profesionales de tecnología reportan la mayor tasa de impactos laborales negativos derivados de la IA",
+      "resumen": "Un nuevo estudio de Marsh, firma líder mundial de servicios profesionales, reveló una desconexión crítica entre la rápida implementación de la inteligencia artificial (IA) y la transformación organizacional. El informe…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-16",
+      "url": "https://100seguro.com.ar/profesionales-de-tecnologia-reportan-la-mayor-tasa-de-impactos-laborales-negativos-derivados-de-la-ia/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Beneficio Seguros eleva su calificación de riesgo a AA+",
+      "resumen": "Evaluadora Latinoamericana, agente de calificación de riesgo registrado ante la CNV, elevó la calificación de Beneficio S.A. Compañía de Seguros de AA a AA+, sobre los estados contables al 30 de septiembre de 2026. La…",
       "fuente": "100% Seguro",
       "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://100seguro.com.ar/beneficio-seguros-eleva-su-calificacion-de-riesgo-a-aa/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Bajan con fuerza los robos en el ramo automotor, pero crecen las pérdidas totales",
+      "resumen": "El presidente de la Asociación Argentina de Compañías de Seguros (AACS) analiza la evolución reciente de los siniestros en el ramo automotor y pone el foco en dos tendencias contrapuestas: la fuerte caída de los robos…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://100seguro.com.ar/bajan-con-fuerza-los-robos-en-el-ramo-automotor-pero-crecen-las-perdidas-totales/",
+      "imagen": ""
+    },
+    {
+      "titulo": "De costo operativo a activo estratégico: los pilares que redefinirán la ciberseguridad corporativa hacia 2027",
+      "resumen": "Gobernanza de IA, criptoagilidad, blindaje de identidad y era post-cuántica: adelantos clave en confianza digital según CertiSur. La entrada De costo operativo a activo estratégico: los pilares que redefinirán la…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-16",
+      "url": "https://100seguro.com.ar/de-costo-operativo-a-activo-estrategico-los-pilares-que-redefiniran-la-ciberseguridad-corporativa-hacia-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Plate llamó a impulsar el crecimiento del mercado asegurador en el encuentro de fin de año de ADEAA",
+      "resumen": "El Superintendente de Seguros de la Nación compartió un balance de la actividad aseguradora y planteó los principales desafíos para el desarrollo de la industria. La entrada Plate llamó a impulsar el crecimiento del…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://100seguro.com.ar/plate-llamo-a-impulsar-el-crecimiento-del-mercado-asegurador-en-el-encuentro-de-fin-de-ano-de-adeaa/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ssn_adea_familia.jpeg"
+    },
+    {
+      "titulo": "Beneficio S.A. eleva su calificación de riesgo a AA+",
+      "resumen": "Evaluadora Latinoamericana S.A., agente de calificación de riesgo registrado ante la CNV, elevó la calificación de Beneficio S.A. Compañía de Seguros de AA a AA+, sobre los estados contables al 30 de septiembre de 2026.…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://elseguroenaccion.com.ar/beneficio-s-a-eleva-su-calificacion-de-riesgo-a-aa/",
+      "imagen": ""
+    },
+    {
+      "titulo": "“Estar siempre presentes genera mucho estrés”",
+      "resumen": "La entrada “Estar siempre presentes genera mucho estrés” se publicó primero en Informe Operadores de Mercado .",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://informeoperadores.com.ar/2026/12/16/estar-siempre-presentes-genera-mucho-estres/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/01-foto-apertura.jpg"
+    },
+    {
+      "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
+      "resumen": "La economía argentina enfrenta un 2027 marcado por desafíos políticos, financieros y productivos. La recuperación del crecimiento, la acumulación de reservas y el acceso al financiamiento serán determinantes para…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Los desafíos del 2027, entre las elecciones y el consumo apagado",
+      "resumen": "Bancos y aseguradoras enfrentarán un 2027 marcado por la incertidumbre electoral y la debilidad del consumo. La expansión del crédito, la penetración de los seguros y la transformación tecnológica serán ejes…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://nbs.ar/los-desafios-del-2027-entre-las-elecciones-y-el-consumo-apagado/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
+      "resumen": "La SSN estableció fechas obligatorias para la presentación de estados contables mediante el nuevo Régimen de Información (RI), el envío de datos sobre siniestros a través del SINIAS y la incorporación de nuevas ramas al…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
       "fecha": "2026-12-15",
       "url": "https://100seguro.com.ar/este-es-el-cronograma-para-que-las-aseguradoras-implementen-los-nuevos-sistemas-de-informacion/",
       "imagen": ""
@@ -37,51 +127,6 @@
       "fecha": "2026-12-15",
       "url": "https://100seguro.com.ar/cierre-de-ano-de-fapasa-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/coctel-01-1024x768-1.jpeg"
-    },
-    {
-      "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
-      "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Infografia-OMA_-fechas-clave-SSN.png"
-    },
-    {
-      "titulo": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
-      "resumen": "RESOLUCIÓN SSN 527/2026.- La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
-      "resumen": "RESOLUCIÓN SSN 526/2026.- La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Niño: lanzan un sistema gratuito para que los municipios envíen alertas de urgencia por WhatsApp",
-      "resumen": "El fenómeno podría ubicarse entre los más intensos desde 1950. Ante el riesgo de inundaciones y emergencias climáticas, una empresa argentina desarrolló una herramienta que permite a los gobiernos locales enviar alertas…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/el-nino-lanzan-un-sistema-gratuito-para-que-los-municipios-envien-alertas-de-urgencia-por-whatsapp/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Grupo Sancor Seguros y Pacto Global Argentina convocaron a empresas santafesinas a debatir sobre sustentabilidad y competitividad en los negocios",
-      "resumen": "La cooperativa recibió en Sunchales a referentes empresariales de la provincia para compartir experiencias vinculadas con sostenibilidad, competitividad, economía circular y los desafíos que plantea el escenario…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/grupo-sancor-seguros-y-pacto-global-argentina-convocaron-a-empresas-santafesinas-a-debatir-sobre-sustentabilidad-y-competitividad-en-los-negocios/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Panel-con-Cooperativa-Tau.jpg"
     },
     {
       "titulo": "Antes de salir a la ruta: por qué diciembre es un buen momento para revisar el seguro del auto",
@@ -165,15 +210,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Movilidad eléctrica en Argentina: los desafíos de la recarga en hogares y edificios",
-      "resumen": "El crecimiento del parque automotor sustentable traslada la recarga de baterías a casas y edificios, donde el uso de conexiones domésticas inadecuadas genera riesgos eléctricos, conflictos consorciales y posibles…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://100seguro.com.ar/movilidad-electrica-en-argentina-los-desafios-de-la-recarga-en-hogares-y-edificios/",
-      "imagen": ""
-    },
-    {
       "titulo": "El robo domina las pérdidas, pero el riesgo que viene es digital: por qué Marine Cargo necesita inteligencia de riesgo",
       "resumen": "Las pérdidas que hoy dominan la agenda no son las que definirán el riesgo de mañana. Para Samuel Markov, de ARM Services, fraude con IA, cyber y acumulaciones obligan al seguro de cargas a anticiparse. Por Lic. Samuel…",
       "fuente": "El Seguro en Acción",
@@ -181,42 +217,6 @@
       "fecha": "2026-12-14",
       "url": "https://elseguroenaccion.com.ar/el-robo-domina-las-perdidas-pero-el-riesgo-que-viene-es-digital-por-que-marine-cargo-necesita-inteligencia-de-riesgo/",
       "imagen": ""
-    },
-    {
-      "titulo": "SANCOR SEGUROS celebra una Triple Corona histórica: La Natividad La Dolfina conquista Palermo y Adolfito alcanza un récord sin precedentes",
-      "resumen": "El equipo campeón volvió a hacer historia en el prestigioso torneo al vencer por 20-8 a La Zeta-Kazak. Adolfito Cambiaso sumó la sexta Triple Corona de su trayectoria, un hecho icónico en este deporte, y alcanzó su 20º…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/sancor-seguros-celebra-una-triple-corona-historica-la-natividad-la-dolfina-conquista-palermo-y-adolfito-alcanza-un-record-sin-precedentes/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/SANCOR-SEGUROS-celebra-una-Triple-Corona-historica-5-600x337.jpg"
-    },
-    {
-      "titulo": "La Caja consolidó el crecimiento de su canal PAS y registró un alza del 29% en Mar del Plata",
-      "resumen": "Con una red de más de 1.200 Productores Asesores de Seguros y 45 sucursales en todo el país, la compañía continúa impulsando el crecimiento de su operación en las economías regionales. El pasado 10 de diciembre, La Caja…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/la-caja-consolido-el-crecimiento-de-su-canal-pas-y-registro-un-alza-del-29-en-mar-del-plata/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/La-Caja-Evento-fin-de-ano-PAS-@-MDQ-600x400.jpg"
-    },
-    {
-      "titulo": "Mapfre, reconocida por sus 25 años de voluntariado corporativo",
-      "resumen": "La compañía obtuvo el segundo puesto en la categoría Seguros del Premio Conciencia 2026. Mapfre fue distinguida en la 15.ª edición del Premio Conciencia por su programa “Cuidamos lo que importa: 25 años de Voluntariado…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/mapfre-reconocida-por-sus-25-anos-de-voluntariado-corporativo/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/11-1-600x400.jpg"
-    },
-    {
-      "titulo": "Culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas de AVIRA-UCA",
-      "resumen": "En sus distintas ediciones, ya pasaron más de 500 profesionales En un encuentro de celebración y reconocimiento, culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas (PESP), una iniciativa de AVIRA,…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/culmino-la-13a-edicion-del-programa-ejecutivo-de-seguros-de-personas-de-avira-uca/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/AVIRA-UCA-600x400.png"
     }
   ]
 }
