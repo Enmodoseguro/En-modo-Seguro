@@ -2,7 +2,8 @@ name: Actualizar noticias
 
 on:
   schedule:
-    - cron: '0 9 * * *'
+    - cron: '17 4 * * *'
+    - cron: '23 8 * * *'
   workflow_dispatch:
 
 permissions:
