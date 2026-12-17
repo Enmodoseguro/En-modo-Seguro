@@ -1,37 +1,45 @@
 {
-  "actualizado": "2026-12-17T12:37-03:00",
+  "actualizado": "2026-12-17T13:31-03:00",
   "total": 24,
   "destacadas": [
     {
-      "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
-      "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
+      "titulo": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
+      "resumen": "La SSN estableció fechas obligatorias para la presentación de estados contables mediante el nuevo Régimen de Información (RI), el envío de datos sobre siniestros a través del SINIAS y la incorporación de nuevas ramas al…",
       "fuente": "100% Seguro",
       "categoria": "Regulación",
       "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Infografia-OMA_-fechas-clave-SSN.png"
-    },
-    {
-      "titulo": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
-      "resumen": "RESOLUCIÓN SSN 527/2026.- La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
+      "url": "https://100seguro.com.ar/este-es-el-cronograma-para-que-las-aseguradoras-implementen-los-nuevos-sistemas-de-informacion/",
       "imagen": ""
     },
     {
-      "titulo": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
-      "resumen": "RESOLUCIÓN SSN 526/2026.- La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
-      "fuente": "100% Seguro",
+      "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
+      "resumen": "El organismo regulador rechazó la propuesta presentada por una compañía tras detectar excesos en los límites de retención de riesgos y le otorgó un plazo perentorio de 30 días para solucionar sus inconsistencias…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cierre de año con un cóctel que reunió a dirigentes y referentes del mercado",
+      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/cierre-de-ano-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
       "imagen": ""
     }
   ],
   "normas": [
     {
+      "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
+      "resumen": "El organismo regulador rechazó la propuesta presentada por una compañía tras detectar excesos en los límites de retención de riesgos y le otorgó un plazo perentorio de 30 días para solucionar sus inconsistencias…",
+      "fuente": "El Seguro en Acción",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
+      "organismo": "ssn"
+    },
+    {
       "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
       "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
       "fuente": "100% Seguro",
@@ -45,14 +53,6 @@
       "fuente": "100% Seguro",
       "fecha": "2026-12-15",
       "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
-      "organismo": "ssn"
-    },
-    {
-      "titulo": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
-      "resumen": "RESOLUCIÓN SSN 526/2026.- La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
-      "fuente": "100% Seguro",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/",
       "organismo": "ssn"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "titulo": "Radar de Litigiosidad de la SRT: datos por provincia y costo del juicio",
-      "resumen": "La SRT lanzó el Radar de Riesgo de la Litigiosidad, una plataforma pública con datos por provincia sobre juicios por accidentes de trabajo y enfermedades…",
+      "resumen": "La SRT lanzó el Radar de Riesgo de la Litigiosidad, una plataforma pública con datos por provincia sobre juicios por accidentes de trabajo y enfermedades profesionales, indicadores como la brecha pericial y estimaciones…",
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-11",
       "url": "https://mercadosyseguros.com/radar-de-litigiosidad-de-la-srt-datos-por-provincia-y-costo-del-juicio/",
@@ -130,6 +130,33 @@
   ],
   "noticias": [
     {
+      "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
+      "resumen": "El organismo regulador rechazó la propuesta presentada por una compañía tras detectar excesos en los límites de retención de riesgos y le otorgó un plazo perentorio de 30 días para solucionar sus inconsistencias…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cierre de año con un cóctel que reunió a dirigentes y referentes del mercado",
+      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/cierre-de-ano-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
+      "imagen": ""
+    },
+    {
+      "titulo": "IA agéntica: seis de cada diez aseguradoras ya la utilizan, pero la supervisión humana sigue siendo clave",
+      "resumen": "Un informe de la Asociación de Ginebra, basado en una encuesta a 53 compañías de seguros y reaseguros de distintas regiones, revela que el 60% ya tiene sistemas de IA agéntica en producción o está escalando su…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://100seguro.com.ar/ia-agentica-seis-de-cada-diez-aseguradoras-ya-la-utilizan-pero-la-supervision-humana-sigue-siendo-clave/",
+      "imagen": ""
+    },
+    {
       "titulo": "IAIS alerta sobre el impacto de la computación cuántica y la inteligencia artificial en los riesgos del sector asegurador",
       "resumen": "El 85% de los supervisores de seguros considera que la computación cuántica incrementará el riesgo cibernético de la industria, según el último informe Global Insurance Market Report (GIMAR) de la Asociación…",
       "fuente": "100% Seguro",
@@ -148,12 +175,57 @@
       "imagen": ""
     },
     {
+      "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
+      "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "SANCOR SEGUROS celebra una Triple Corona histórica: La Natividad La Dolfina conquista Palermo y Adolfito alcanza un récord sin precedentes",
+      "resumen": "El equipo campeón volvió a hacer historia en el prestigioso torneo al vencer por 20-8 a La Zeta-Kazak. Adolfito Cambiaso sumó la sexta Triple Corona de su trayectoria, un hecho icónico en este deporte, y alcanzó su 20º…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/sancor-seguros-celebra-una-triple-corona-historica-la-natividad-la-dolfina-conquista-palermo-y-adolfito-alcanza-un-record-sin-precedentes/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Sancor Seguros reconoció a sus continuadores de cartera con experiencias de intercambio internacional",
+      "resumen": "En el marco del programa DALE Continuadores, el Grupo Sancor Seguros llevó adelante una nueva edición de Embajadores, una iniciativa que reconoce a aquellos participantes que se destacan por la calidad, innovación y…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Innovación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/sancor-seguros-reconocio-a-sus-continuadores-de-cartera-con-experiencias-de-intercambio-internacional/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Radiografía de las carteras: autos, camionetas, motos y otros vehículos asegurados por cada compañía",
+      "resumen": "Una nueva estadística interactiva de El Seguro en Acción muestra más de 15 millones de vehículos expuestos a riesgo y revela cómo cada compañía construye su cartera, más allá de las primas. El mercado asegurador…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/radiografia-de-las-carteras-autos-camionetas-motos-y-otros-vehiculos-asegurados-por-cada-compania/",
+      "imagen": ""
+    },
+    {
       "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
       "resumen": "Un informe de PyME Protegida identifica al granizo, los anegamientos y los robos como los principales riesgos que preocupan a los productores agropecuarios, en una campaña marcada por El Niño y la necesidad de…",
       "fuente": "NBS",
       "categoria": "Mercado",
       "fecha": "2026-12-17",
       "url": "https://nbs.ar/riesgos-agropecuarios-granizo-anegamientos-robos/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Patentamiento de 0km en Noviembre 2026",
+      "resumen": "Nos acercamos al cierre del año y con eso, al balance del período completo. Como hemos observado a lo largo de todo el año, la tendencia a la baja del mercado automotor continuó en noviembre, esta vez tanto en el…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/patentamiento-de-0km-en-noviembre-2026/",
       "imagen": ""
     },
     {
@@ -194,21 +266,12 @@
     },
     {
       "titulo": "Plate llamó a impulsar el crecimiento del mercado asegurador en el encuentro de fin de año de ADEAA",
-      "resumen": "El Superintendente de Seguros de la Nación compartió un balance de la actividad aseguradora y planteó los principales desafíos para el desarrollo de la industria. La entrada Plate llamó a impulsar el crecimiento del…",
+      "resumen": "El Superintendente de Seguros de la Nación compartió un balance de la actividad aseguradora y planteó los principales desafíos para el desarrollo de la industria.",
       "fuente": "100% Seguro",
       "categoria": "Mercado",
       "fecha": "2026-12-16",
       "url": "https://100seguro.com.ar/plate-llamo-a-impulsar-el-crecimiento-del-mercado-asegurador-en-el-encuentro-de-fin-de-ano-de-adeaa/",
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ssn_adea_familia.jpeg"
-    },
-    {
-      "titulo": "Beneficio S.A. eleva su calificación de riesgo a AA+",
-      "resumen": "Evaluadora Latinoamericana S.A., agente de calificación de riesgo registrado ante la CNV, elevó la calificación de Beneficio S.A. Compañía de Seguros de AA a AA+, sobre los estados contables al 30 de septiembre de 2026.…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://elseguroenaccion.com.ar/beneficio-s-a-eleva-su-calificacion-de-riesgo-a-aa/",
-      "imagen": ""
     },
     {
       "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
@@ -238,102 +301,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
-      "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Infografia-OMA_-fechas-clave-SSN.png"
-    },
-    {
-      "titulo": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
-      "resumen": "RESOLUCIÓN SSN 527/2026.- La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
-      "imagen": ""
-    },
-    {
       "titulo": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
       "resumen": "La SSN estableció fechas obligatorias para la presentación de estados contables mediante el nuevo Régimen de Información (RI), el envío de datos sobre siniestros a través del SINIAS y la incorporación de nuevas ramas al…",
       "fuente": "100% Seguro",
       "categoria": "Regulación",
       "fecha": "2026-12-15",
       "url": "https://100seguro.com.ar/este-es-el-cronograma-para-que-las-aseguradoras-implementen-los-nuevos-sistemas-de-informacion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
-      "resumen": "RESOLUCIÓN SSN 526/2026.- La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cierre de año de FAPASA con un cóctel que reunió a dirigentes y referentes del mercado",
-      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/cierre-de-ano-de-fapasa-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/coctel-01-1024x768-1.jpeg"
-    },
-    {
-      "titulo": "Resultados generales por Grupo Asegurador",
-      "resumen": "La estadística interactiva de resultados generales por grupo, con datos a septiembre de 2026, muestra cómo se componen prima, siniestros, gastos y resultado final Facturar más no siempre significa ganar más. Esa es una…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/resultados-generales-por-grupo-asegurador-2/",
-      "imagen": ""
-    },
-    {
-      "titulo": "«Queremos estar entre los cinco principales grupos aseguradores de la Argentina»",
-      "resumen": "Paz López Aramburu, Gerente Comercial Sr de Experta ART y Experta Seguros, repasa el balance de un ejercicio que superó los objetivos, detalla cómo el cross-selling con la ART impulsa Seguros Generales y anticipa el…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/queremos-estar-entre-los-cinco-principales-grupos-aseguradores-de-la-argentina/",
-      "imagen": ""
-    },
-    {
-      "titulo": "ADEAA realizó su tradicional brindis de fin de año",
-      "resumen": "La convocatoria reunió a más de 130 invitados, entre autoridades nacionales, representantes del mercado asegurador, destacados integrantes del Poder Judicial, referentes del ámbito político, económico e institucional y…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/adeaa-realizo-su-tradicional-brindis-de-fin-de-ano/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ADEAA-realizo-su-tradicional-brindis-de-fin-de-ano-Plate-y-Conte-Grand.jpg"
-    },
-    {
-      "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
-      "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/asamblea-mujeres.jpg"
-    },
-    {
-      "titulo": "Grupo Sancor Seguros y Pacto Global Argentina convocaron a empresas santafesinas a debatir sobre sustentabilidad y competitividad en los negocios",
-      "resumen": "La cooperativa recibió en Sunchales a referentes empresariales de la provincia para compartir experiencias vinculadas con sostenibilidad, competitividad, economía circular y los desafíos que plantea el escenario…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/grupo-sancor-seguros-y-pacto-global-argentina-convocaron-a-empresas-santafesinas-a-debatir-sobre-sustentabilidad-y-competitividad-en-los-negocios/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Panel-con-Cooperativa-Tau.jpg"
-    },
-    {
-      "titulo": "Antes de salir a la ruta: por qué diciembre es un buen momento para revisar el seguro del auto",
-      "resumen": "Diciembre tiene un ritmo propio. Entre reuniones de fin de año, compras y preparativos para las vacaciones, el auto se vuelve protagonista de muchos planes. Es el vehículo que lleva a la familia a la costa, a las…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/antes-de-salir-a-la-ruta-por-que-diciembre-es-un-buen-momento-para-revisar-el-seguro-del-auto/",
       "imagen": ""
     },
     {
@@ -344,6 +317,33 @@
       "fecha": "2026-12-15",
       "url": "https://informeoperadores.com.ar/2026/12/15/leonardo-fernandez-asume-la-direccion-de-coo-de-allianz-argentina/",
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Leonardo-Fernandez-1-copia-600x400.jpg"
+    },
+    {
+      "titulo": "La Caja consolidó el crecimiento de su canal PAS y registró un alza del 29% en Mar del Plata",
+      "resumen": "Con una red de más de 1.200 Productores Asesores de Seguros y 45 sucursales en todo el país, la compañía continúa impulsando el crecimiento de su operación en las economías regionales. El pasado 10 de diciembre, La Caja…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/la-caja-consolido-el-crecimiento-de-su-canal-pas-y-registro-un-alza-del-29-en-mar-del-plata/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/La-Caja-Evento-fin-de-ano-PAS-@-MDQ-600x400.jpg"
+    },
+    {
+      "titulo": "Mapfre, reconocida por sus 25 años de voluntariado corporativo",
+      "resumen": "La compañía obtuvo el segundo puesto en la categoría Seguros del Premio Conciencia 2026. Mapfre fue distinguida en la 15.ª edición del Premio Conciencia por su programa “Cuidamos lo que importa: 25 años de Voluntariado…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/mapfre-reconocida-por-sus-25-anos-de-voluntariado-corporativo/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/11-1-600x400.jpg"
+    },
+    {
+      "titulo": "Culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas de AVIRA-UCA",
+      "resumen": "En sus distintas ediciones, ya pasaron más de 500 profesionales En un encuentro de celebración y reconocimiento, culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas (PESP), una iniciativa de AVIRA,…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/culmino-la-13a-edicion-del-programa-ejecutivo-de-seguros-de-personas-de-avira-uca/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/AVIRA-UCA-600x400.png"
     }
   ]
 }
