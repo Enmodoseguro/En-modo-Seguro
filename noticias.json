@@ -1,7 +1,88 @@
 {
-  "actualizado": "2026-12-16T16:13-03:00",
+  "actualizado": "2026-12-17T12:37-03:00",
   "total": 24,
   "noticias": [
+    {
+      "titulo": "Google defiende que la IA impulsa la búsqueda online",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Nick Fox defendió que la IA impulsa el uso del buscador de Google, con el mayor crecimiento de consultas en cinco años, mientras los ingresos de Search y otros se…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://mercadosyseguros.com/google-defiende-que-la-ia-impulsa-la-busqueda-online/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguridad digital: tres claves para proteger tu vida online",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Internxt, NordPass y Surfshark permiten combinar nube cifrada, gestor de contraseñas y VPN para proteger datos personales y financieros, con planes desde 1,39 euros…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-17",
+      "url": "https://mercadosyseguros.com/seguridad-digital-tres-claves-para-proteger-tu-vida-online/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Satya Nadella: la ventaja en IA no es usar más, sino mejor",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Satya Nadella, CEO de Microsoft, afirmó que la ventaja en IA no depende de usar más modelos, sino de optimizar el coste por resultado de cada tarea, con ejemplos de…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://mercadosyseguros.com/satya-nadella-la-ventaja-en-ia-no-es-usar-mas-sino-mejor/",
+      "imagen": ""
+    },
+    {
+      "titulo": "NSA frena investigación de IA en criptografía y alerta global",
+      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La NSA presionó a Google, OpenAI y Anthropic para frenar investigaciones de IA aplicadas a romper cifrados y pidió acelerar la migración a criptografía poscuántica,…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://mercadosyseguros.com/nsa-frena-investigacion-de-ia-en-criptografia-y-alerta-global/",
+      "imagen": ""
+    },
+    {
+      "titulo": "IAIS alerta sobre el impacto de la computación cuántica y la inteligencia artificial en los riesgos del sector asegurador",
+      "resumen": "El 85% de los supervisores de seguros considera que la computación cuántica incrementará el riesgo cibernético de la industria, según el último informe Global Insurance Market Report (GIMAR) de la Asociación…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-17",
+      "url": "https://100seguro.com.ar/iais-alerta-sobre-el-impacto-de-la-computacion-cuantica-y-la-inteligencia-artificial-en-los-riesgos-del-sector-asegurador/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Prevención ART presenta los nuevos simuladores de Realidad Mixta para la capacitación en riesgos laborales",
+      "resumen": "La ART líder del mercado desarrolló una innovadora herramienta de capacitación inmersiva que combina el entorno físico con elementos digitales interactivos, permitiendo entrenar a los trabajadores los principales…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-17",
+      "url": "https://100seguro.com.ar/prevencion-art-presenta-los-nuevos-simuladores-de-realidad-mixta-para-la-capacitacion-en-riesgos-laborales/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Los seguros que protegen a las pymes agroindustriales",
+      "resumen": "La entrada Los seguros que protegen a las pymes agroindustriales se publicó primero en Informe Operadores de Mercado .",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://informeoperadores.com.ar/2026/12/17/los-seguros-que-protegen-a-las-pymes-agroindustriales/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
+    },
+    {
+      "titulo": "Alejandro Butti: “El sistema financiero argentino está sólido y tiene un enorme potencial de expansión”",
+      "resumen": "Alejandro Butti, CEO de Santander Argentina, analiza las perspectivas del sistema financiero para 2027, las oportunidades de expansión del crédito y los planes de inversión en tecnología e inteligencia artificial para…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-17",
+      "url": "https://nbs.ar/alejandro-butti-santander-perspectivas-expansion-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
+      "resumen": "Un informe de PyME Protegida identifica al granizo, los anegamientos y los robos como los principales riesgos que preocupan a los productores agropecuarios, en una campaña marcada por El Niño y la necesidad de…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://nbs.ar/riesgos-agropecuarios-granizo-anegamientos-robos/",
+      "imagen": ""
+    },
     {
       "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros impulsan la innovación abierta en el mercado asegurador",
       "resumen": "Con 38 empresas postuladas, 6 finalistas y 3 ganadoras, la última edición del año de LinkUp, una iniciativa de la Cámara Insurtech Argentina, culminó con un Demo Day en Rosario, donde se presentaron soluciones…",
@@ -57,15 +138,6 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ssn_adea_familia.jpeg"
     },
     {
-      "titulo": "Beneficio S.A. eleva su calificación de riesgo a AA+",
-      "resumen": "Evaluadora Latinoamericana S.A., agente de calificación de riesgo registrado ante la CNV, elevó la calificación de Beneficio S.A. Compañía de Seguros de AA a AA+, sobre los estados contables al 30 de septiembre de 2026.…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://elseguroenaccion.com.ar/beneficio-s-a-eleva-su-calificacion-de-riesgo-a-aa/",
-      "imagen": ""
-    },
-    {
       "titulo": "“Estar siempre presentes genera mucho estrés”",
       "resumen": "La entrada “Estar siempre presentes genera mucho estrés” se publicó primero en Informe Operadores de Mercado .",
       "fuente": "Informe Operadores",
@@ -111,69 +183,6 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ADEAA-realizo-su-tradicional-brindis-de-fin-de-ano-Plate-y-Conte-Grand.jpg"
     },
     {
-      "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
-      "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/asamblea-mujeres.jpg"
-    },
-    {
-      "titulo": "Cierre de año de FAPASA con un cóctel que reunió a dirigentes y referentes del mercado",
-      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/cierre-de-ano-de-fapasa-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/coctel-01-1024x768-1.jpeg"
-    },
-    {
-      "titulo": "Antes de salir a la ruta: por qué diciembre es un buen momento para revisar el seguro del auto",
-      "resumen": "Diciembre tiene un ritmo propio. Entre reuniones de fin de año, compras y preparativos para las vacaciones, el auto se vuelve protagonista de muchos planes. Es el vehículo que lleva a la familia a la costa, a las…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/antes-de-salir-a-la-ruta-por-que-diciembre-es-un-buen-momento-para-revisar-el-seguro-del-auto/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Casas de fin de semana y quintas: cómo cuidar el lugar de veraneo cuando no estás",
-      "resumen": "Para muchas familias argentinas, el verano significa volver a la casa de fin de semana, la quinta o la cabaña en la costa o las sierras. Son lugares que se disfrutan mucho durante la temporada, pero que pasan buena…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/casas-de-fin-de-semana-y-quintas-como-cuidar-el-lugar-de-veraneo-cuando-no-estas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Préstamos online: cómo funcionan y por qué cada vez más personas los eligen",
-      "resumen": "En pocos años, la forma de pedir un préstamo cambió por completo. Lo que antes implicaba sacar turno en una sucursal, reunir papeles y esperar varios días hoy se resuelve desde el celular en pocos minutos. Esta…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/prestamos-online-como-funcionan-y-por-que-cada-vez-mas-personas-los-eligen/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Resultados generales por Grupo Asegurador",
-      "resumen": "La estadística interactiva de resultados generales por grupo, con datos a septiembre de 2026, muestra cómo se componen prima, siniestros, gastos y resultado final Facturar más no siempre significa ganar más. Esa es una…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/resultados-generales-por-grupo-asegurador-2/",
-      "imagen": ""
-    },
-    {
-      "titulo": "«Queremos estar entre los cinco principales grupos aseguradores de la Argentina»",
-      "resumen": "Paz López Aramburu, Gerente Comercial Sr de Experta ART y Experta Seguros, repasa el balance de un ejercicio que superó los objetivos, detalla cómo el cross-selling con la ART impulsa Seguros Generales y anticipa el…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://elseguroenaccion.com.ar/queremos-estar-entre-los-cinco-principales-grupos-aseguradores-de-la-argentina/",
-      "imagen": ""
-    },
-    {
       "titulo": "824",
       "resumen": "La entrada 824 se publicó primero en Informe Operadores de Mercado .",
       "fuente": "Informe Operadores",
@@ -207,15 +216,6 @@
       "categoria": "Innovación",
       "fecha": "2026-12-15",
       "url": "https://nbs.ar/omint-hub-inteligencia-medica-salud-digital/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El robo domina las pérdidas, pero el riesgo que viene es digital: por qué Marine Cargo necesita inteligencia de riesgo",
-      "resumen": "Las pérdidas que hoy dominan la agenda no son las que definirán el riesgo de mañana. Para Samuel Markov, de ARM Services, fraude con IA, cyber y acumulaciones obligan al seguro de cargas a anticiparse. Por Lic. Samuel…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Innovación",
-      "fecha": "2026-12-14",
-      "url": "https://elseguroenaccion.com.ar/el-robo-domina-las-perdidas-pero-el-riesgo-que-viene-es-digital-por-que-marine-cargo-necesita-inteligencia-de-riesgo/",
       "imagen": ""
     }
   ]
