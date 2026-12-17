@@ -95,6 +95,156 @@ CATEGORIAS = [
 ]
 
 
+# --- Filtro por tema: solo notas del mundo del seguro --------------
+# Si una nota no menciona ninguno de estos términos, no se publica.
+TEMA_SEGURO = re.compile(
+    r"\bseguros?\b|asegurad|aseguramiento|reasegur|insurtech|insurance"
+    r"|\bart\b|\barts\b|\bssn\b|\bsrt\b|\buart\b|\badeaa\b|\baacs\b|\bavira\b"
+    r"|\bfapasa\b|\baapas\b|\bcesvi\b|\bsiep\b|superintendencia"
+    r"|p[oó]liza|siniestr|cobertura|cauci[oó]n|solvencia|litigiosidad|granizo"
+    r"|\bbrokers?\b|\bpas\b|productor(es)? asesor|\bprimas?\b|fraude|\briesgos?\b"
+    r"|accidentes? (laboral|de trabajo)|enfermedad(es)? profesional|automotor"
+    r"|\ballianz\b|\bmapfre\b|\bzurich\b|\bsancor\b|san crist[oó]bal|\bcoface\b"
+    r"|\bmarsh\b|\baon\b|\bthb\b",
+    re.I)
+
+# Textos de relleno que algunos portales agregan al resumen
+RELLENO = [
+    re.compile(r"^Contenido publicado en el sitio \S+\s*", re.I),
+    re.compile(r"La entrada .*? se public[oó] primero en .*$", re.I | re.S),
+]
+
+# --- "Lo más importante hoy" y "Cambios y normas" ------------------
+MAX_DESTACADAS = 3                # tarjetas de "Lo más importante hoy"
+DIAS_DESTACADAS = 4               # solo notas de los últimos N días
+MAX_NORMAS = 6                    # novedades a guardar de CADA organismo
+ORGANISMOS = [
+    ("srt", re.compile(r"\bSRT\b|superintendencia de riesgos del trabajo", re.I)),
+    ("ssn", re.compile(r"\bSSN\b|superintendencia de seguros", re.I)),
+]
+# Títulos en formato de expediente (RESOL-2026-…, IF-2026-…): no se destacan
+EXPEDIENTE = re.compile(r"^\s*(RESOL|IF|DI|CIRCULAR)\s*-", re.I)
+ACCION_NORMATIVA = re.compile(
+    r"resoluci[oó]n|normativa|reglament|r[eé]gimen|derog|aprueb|aprob|actualiz|modific"
+    r"|habilit|elimin|simplific|pr[oó]rrog|prorrog|extiend|l[ií]mites|lineamientos"
+    r"|proh[ií]b|revoc|inhib|mult[aó]|sancion|d[eé]ficit|cronograma|obligatori", re.I)
+
+
+def es_del_seguro(item: dict) -> bool:
+    """True si la nota habla de seguros y tiene un título de verdad (no '824')."""
+    titulo = item["titulo"]
+    if len(re.sub(r"[^A-Za-zÁÉÍÓÚÑáéíóúñ]", "", titulo)) < 8:
+        return False
+    return bool(TEMA_SEGURO.search(titulo + " " + item["resumen"]))
+
+
+def organismo_de(item: dict) -> str:
+    """Devuelve 'ssn', 'srt' o '' según de quién habla el título."""
+    if EXPEDIENTE.search(item["titulo"]):
+        return ""
+    for org, patron in ORGANISMOS:
+        if patron.search(item["titulo"]):
+            return org
+    return ""
+
+
+def puntaje(item: dict) -> int:
+    """Qué tan importante es una nota para la agenda del sector."""
+    if EXPEDIENTE.search(item["titulo"]):
+        return 0
+    p = 0
+    if organismo_de(item):
+        p += 4
+    elif any(patron.search(item["resumen"]) for _, patron in ORGANISMOS):
+        p += 2
+    if ACCION_NORMATIVA.search(item["titulo"]):
+        p += 3
+    if TEMA_SEGURO.search(item["titulo"]):
+        p += 1
+    if item["resumen"]:
+        p += 1
+    return p
+
+
+# Raíces tan comunes en el rubro que no sirven para comparar dos notas
+COMUNES = {"segur", "asegu", "super", "nacio", "resol", "argen", "merca", "organ",
+           "nueva", "nuevo", "sobre", "entre", "riesg", "traba", "siste", "compa"}
+
+
+def _raices(texto: str) -> set:
+    palabras = re.findall(r"[a-záéíóúñ0-9]+", texto.lower())
+    return {w[:5] for w in palabras if len(w) > 4} - COMUNES
+
+
+def parecidas(a: dict, b: dict) -> bool:
+    """True si dos notas cuentan la misma noticia (publicada por dos medios).
+    Ante la duda devuelve False: es preferible repetir una norma que perderla."""
+    try:
+        dias = abs((datetime.date.fromisoformat(a["fecha"])
+                    - datetime.date.fromisoformat(b["fecha"])).days)
+    except (KeyError, ValueError):
+        dias = 99
+    if dias > 7:
+        return False
+    txt_a = a["titulo"] + " " + a.get("resumen", "")
+    txt_b = b["titulo"] + " " + b.get("resumen", "")
+    # Si ambas citan número de norma, manda el número
+    num_a = set(re.findall(r"\b\d{1,5}/20\d\d\b", txt_a))
+    num_b = set(re.findall(r"\b\d{1,5}/20\d\d\b", txt_b))
+    if num_a and num_b:
+        return bool(num_a & num_b)
+
+    def similitud(x, y):
+        comunes = len(x & y)
+        return comunes / min(len(x), len(y)) if comunes >= 3 else 0
+    return (similitud(_raices(a["titulo"]), _raices(b["titulo"])) >= 0.6
+            or similitud(_raices(txt_a), _raices(txt_b)) >= 0.4)
+
+
+def elegir_destacadas(noticias: list) -> list:
+    fechas = [n["fecha"] for n in noticias if n["fecha"]]
+    if not fechas:
+        return []
+    desde = (datetime.date.fromisoformat(max(fechas))
+             - datetime.timedelta(days=DIAS_DESTACADAS - 1)).isoformat()
+    candidatas = [n for n in noticias if n["fecha"] >= desde and n["resumen"]]
+    candidatas.sort(key=lambda n: (puntaje(n), n["fecha"]), reverse=True)
+    elegidas = []
+    for n in candidatas:
+        if not any(parecidas(n, e) for e in elegidas):
+            elegidas.append(n)
+        if len(elegidas) == MAX_DESTACADAS:
+            break
+    return elegidas
+
+
+def juntar_normas(noticias: list, anteriores: list) -> list:
+    """Suma las novedades de SSN y SRT a las que ya estaban guardadas."""
+    salida = []
+    todas = [dict(n, organismo=organismo_de(n)) for n in noticias] + list(anteriores)
+    todas.sort(key=lambda n: n.get("fecha") or "", reverse=True)
+    for org in ("ssn", "srt"):
+        propias = []
+        for n in todas:
+            if n.get("organismo") != org or any(parecidas(n, x) for x in propias):
+                continue
+            propias.append({k: n.get(k, "") for k in
+                            ("titulo", "resumen", "fuente", "fecha", "url", "organismo")})
+            if len(propias) == MAX_NORMAS:
+                break
+        salida += propias
+    salida.sort(key=lambda n: n["fecha"], reverse=True)
+    return salida
+
+
+def leer_anterior() -> dict:
+    try:
+        with open(SALIDA, encoding="utf-8") as fp:
+            return json.load(fp)
+    except Exception:
+        return {}
+
+
 def categorizar(texto: str) -> str:
     t = (texto or "").lower()
     for categoria, claves in CATEGORIAS:
@@ -109,6 +259,8 @@ def limpiar(texto: str, n: int = 220) -> str:
         return ""
     txt = BeautifulSoup(texto, "html.parser").get_text(" ")
     txt = re.sub(r"\s+", " ", html.unescape(txt)).strip()
+    for patron in RELLENO:
+        txt = patron.sub("", txt).strip()
     if len(txt) > n:
         txt = txt[:n].rsplit(" ", 1)[0] + "…"
     return txt
@@ -270,8 +422,20 @@ def main():
         vistas.add(clave)
         unicas.append(it)
 
-    # Ordenar por fecha (más nuevas primero; las sin fecha al final)
-    unicas.sort(key=lambda x: x["fecha"] or "0000-00-00", reverse=True)
+    # Dejar solo las notas de seguros
+    total = len(unicas)
+    unicas = [it for it in unicas if es_del_seguro(it)]
+    print(f"Filtro por tema: quedan {len(unicas)} de {total} notas")
+
+    # Si no se pudo leer ninguna fuente, no pisar lo que ya está publicado
+    if not unicas:
+        print("Sin resultados: se conserva el archivo anterior. Revisá conexión o las URLs.")
+        return
+
+    # Ordenar por fecha y, dentro del mismo día, por importancia
+    unicas.sort(key=lambda x: (x["fecha"] or "0000-00-00", puntaje(x)), reverse=True)
+    destacadas = elegir_destacadas(unicas)
+    normas = juntar_normas(unicas, leer_anterior().get("normas", []))
     unicas = unicas[:MAX_NOTICIAS]
 
     # Hora de Argentina (UTC-3), aunque el robot corra en un servidor de otra zona
@@ -279,14 +443,15 @@ def main():
     salida = {
         "actualizado": datetime.datetime.now(ar).isoformat(timespec="minutes"),
         "total": len(unicas),
+        "destacadas": destacadas,
+        "normas": normas,
         "noticias": unicas,
     }
     with open(SALIDA, "w", encoding="utf-8") as fp:
         json.dump(salida, fp, ensure_ascii=False, indent=2)
 
-    print(f"\n✓ {len(unicas)} noticias guardadas en '{SALIDA}'")
-    if not unicas:
-        print("  (Sin resultados: revisá conexión o las URLs de las fuentes.)")
+    print(f"\n✓ {len(unicas)} noticias, {len(destacadas)} destacadas y "
+          f"{len(normas)} novedades de SSN/SRT guardadas en '{SALIDA}'")
 
 
 if __name__ == "__main__":

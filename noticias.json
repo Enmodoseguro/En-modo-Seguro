@@ -1,43 +1,134 @@
 {
   "actualizado": "2026-12-17T12:37-03:00",
   "total": 24,
+  "destacadas": [
+    {
+      "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
+      "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Infografia-OMA_-fechas-clave-SSN.png"
+    },
+    {
+      "titulo": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
+      "resumen": "RESOLUCIÓN SSN 527/2026.- La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
+      "resumen": "RESOLUCIÓN SSN 526/2026.- La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/",
+      "imagen": ""
+    }
+  ],
+  "normas": [
+    {
+      "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
+      "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
+      "resumen": "RESOLUCIÓN SSN 527/2026.- La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
+      "resumen": "RESOLUCIÓN SSN 526/2026.- La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "La SSN prohibió a Libra Seguros celebrar nuevos contratos por un déficit de cobertura de casi $9.523 millones",
+      "resumen": "Mediante la Resolución 522/2026, el organismo de control intensificó las medidas cautelares sobre la aseguradora, que ya tenía una inhibición general de bienes, y le dio 15 días corridos para presentar un Plan de…",
+      "fuente": "El Seguro en Acción",
+      "fecha": "2026-12-13",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-prohibio-a-libra-seguros-celebrar-nuevos-contratos-por-un-deficit-de-cobertura-de-casi-9-523-millones/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "Radar de Litigiosidad de la SRT: datos por provincia y costo del juicio",
+      "resumen": "La SRT lanzó el Radar de Riesgo de la Litigiosidad, una plataforma pública con datos por provincia sobre juicios por accidentes de trabajo y enfermedades…",
+      "fuente": "Mercado y Seguros",
+      "fecha": "2026-12-11",
+      "url": "https://mercadosyseguros.com/radar-de-litigiosidad-de-la-srt-datos-por-provincia-y-costo-del-juicio/",
+      "organismo": "srt"
+    },
+    {
+      "titulo": "Prevención 4.0: la SRT puso a prueba un casco inteligente en Vaca Muerta",
+      "resumen": "La Superintendencia de Riesgos del Trabajo (SRT) y la Mutual de Empleadores y Obreros Petroleros Privados (MEOPP) realizaron, junto con empresas del sector de petróleo y gas, una prueba piloto en Vaca Muerta para…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-12-11",
+      "url": "https://100seguro.com.ar/prevencion-4-0-la-srt-puso-a-prueba-un-casco-inteligente-en-vaca-muerta/",
+      "organismo": "srt"
+    },
+    {
+      "titulo": "SRT aprueba plataforma de notificaciones electrónicas de Serena ART",
+      "resumen": "La SRT acreditó con la disposición conjunta 3/2026 que la plataforma de Serena ART cumple requisitos de seguridad, integridad e identificación para notificaciones…",
+      "fuente": "Mercado y Seguros",
+      "fecha": "2026-12-10",
+      "url": "https://mercadosyseguros.com/srt-aprueba-plataforma-de-notificaciones-electronicas-de-serena-art/",
+      "organismo": "srt"
+    },
+    {
+      "titulo": "La SSN levantó la inhibición de bienes a una aseguradora tras regularizar su situación patrimonial",
+      "resumen": "RESOLUCIÓN SSN 514/2026.- La Superintendencia de Seguros de la Nación (SSN) resolvió levantar la inhibición general de bienes que pesaba sobre Compagnie Française d’Assurance pour le Commerce Extérieur (Coface Sucursal…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-12-09",
+      "url": "https://100seguro.com.ar/la-ssn-levanto-la-inhibicion-de-bienes-a-una-aseguradora-tras-regularizar-su-situacion-patrimonial/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "SRT celebró 30 años y debatió futuro del sistema de riesgos",
+      "resumen": "La SRT celebró el 30° aniversario del Sistema de Riesgos del Trabajo el 1 de diciembre de 2026 en el Banco Nación, con la participación de autoridades nacionales,…",
+      "fuente": "Mercado y Seguros",
+      "fecha": "2026-12-09",
+      "url": "https://mercadosyseguros.com/srt-celebro-30-anos-y-debatio-futuro-del-sistema-de-riesgos/",
+      "organismo": "srt"
+    },
+    {
+      "titulo": "A 30 años del Sistema de Riesgos del Trabajo, la SRT reunió a la Justicia y al sector productivo para debatir su futuro",
+      "resumen": "Representantes de la Justicia nacional y provincial, empresas y aseguradoras analizaron los desafíos de la litigiosidad laboral y la importancia de fortalecer los criterios periciales. Además, compartieron experiencias…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-12-02",
+      "url": "https://100seguro.com.ar/a-30-anos-del-sistema-de-riesgos-del-trabajo-la-srt-reunio-a-la-justicia-y-al-sector-productivo-para-debatir-su-futuro/",
+      "organismo": "srt"
+    },
+    {
+      "titulo": "SSN multa a Providencia por $30,36 M por enviar estados fuera de plazo",
+      "resumen": "La SSN sancionó a Providencia Compañía Argentina de Seguros S.A. con $30.360.170,07 por presentar fuera de plazo los estados contables al 30/06/2026; la resolución,…",
+      "fuente": "Mercado y Seguros",
+      "fecha": "2026-11-30",
+      "url": "https://mercadosyseguros.com/ssn-multa-a-providencia-por-3036-m-por-enviar-estados-fuera-de-plazo/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "La SRT pone en marcha un radar nacional para medir la litigiosidad laboral y comparar la situación en las 24 jurisdicciones",
+      "resumen": "Una nueva plataforma digital permite conocer la evolución de los juicios por accidentes de trabajo y enfermedades profesionales, identificar las provincias con mayores niveles de litigiosidad y analizar el impacto…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-11-25",
+      "url": "https://100seguro.com.ar/la-srt-pone-en-marcha-un-radar-nacional-para-medir-la-litigiosidad-laboral-y-comparar-la-situacion-en-las-24-jurisdicciones/",
+      "organismo": "srt"
+    }
+  ],
   "noticias": [
-    {
-      "titulo": "Google defiende que la IA impulsa la búsqueda online",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Nick Fox defendió que la IA impulsa el uso del buscador de Google, con el mayor crecimiento de consultas en cinco años, mientras los ingresos de Search y otros se…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://mercadosyseguros.com/google-defiende-que-la-ia-impulsa-la-busqueda-online/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguridad digital: tres claves para proteger tu vida online",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Internxt, NordPass y Surfshark permiten combinar nube cifrada, gestor de contraseñas y VPN para proteger datos personales y financieros, con planes desde 1,39 euros…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-17",
-      "url": "https://mercadosyseguros.com/seguridad-digital-tres-claves-para-proteger-tu-vida-online/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Satya Nadella: la ventaja en IA no es usar más, sino mejor",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com Satya Nadella, CEO de Microsoft, afirmó que la ventaja en IA no depende de usar más modelos, sino de optimizar el coste por resultado de cada tarea, con ejemplos de…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://mercadosyseguros.com/satya-nadella-la-ventaja-en-ia-no-es-usar-mas-sino-mejor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "NSA frena investigación de IA en criptografía y alerta global",
-      "resumen": "Contenido publicado en el sitio mercadosyseguros.com La NSA presionó a Google, OpenAI y Anthropic para frenar investigaciones de IA aplicadas a romper cifrados y pidió acelerar la migración a criptografía poscuántica,…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://mercadosyseguros.com/nsa-frena-investigacion-de-ia-en-criptografia-y-alerta-global/",
-      "imagen": ""
-    },
     {
       "titulo": "IAIS alerta sobre el impacto de la computación cuántica y la inteligencia artificial en los riesgos del sector asegurador",
       "resumen": "El 85% de los supervisores de seguros considera que la computación cuántica incrementará el riesgo cibernético de la industria, según el último informe Global Insurance Market Report (GIMAR) de la Asociación…",
@@ -57,24 +148,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Los seguros que protegen a las pymes agroindustriales",
-      "resumen": "La entrada Los seguros que protegen a las pymes agroindustriales se publicó primero en Informe Operadores de Mercado .",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://informeoperadores.com.ar/2026/12/17/los-seguros-que-protegen-a-las-pymes-agroindustriales/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
-    },
-    {
-      "titulo": "Alejandro Butti: “El sistema financiero argentino está sólido y tiene un enorme potencial de expansión”",
-      "resumen": "Alejandro Butti, CEO de Santander Argentina, analiza las perspectivas del sistema financiero para 2027, las oportunidades de expansión del crédito y los planes de inversión en tecnología e inteligencia artificial para…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-17",
-      "url": "https://nbs.ar/alejandro-butti-santander-perspectivas-expansion-2027/",
-      "imagen": ""
-    },
-    {
       "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
       "resumen": "Un informe de PyME Protegida identifica al granizo, los anegamientos y los robos como los principales riesgos que preocupan a los productores agropecuarios, en una campaña marcada por El Niño y la necesidad de…",
       "fuente": "NBS",
@@ -84,6 +157,15 @@
       "imagen": ""
     },
     {
+      "titulo": "Los seguros que protegen a las pymes agroindustriales",
+      "resumen": "",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://informeoperadores.com.ar/2026/12/17/los-seguros-que-protegen-a-las-pymes-agroindustriales/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
+    },
+    {
       "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros impulsan la innovación abierta en el mercado asegurador",
       "resumen": "Con 38 empresas postuladas, 6 finalistas y 3 ganadoras, la última edición del año de LinkUp, una iniciativa de la Cámara Insurtech Argentina, culminó con un Demo Day en Rosario, donde se presentaron soluciones…",
       "fuente": "100% Seguro",
@@ -91,15 +173,6 @@
       "fecha": "2026-12-16",
       "url": "https://100seguro.com.ar/la-camara-insurtech-argentina-y-la-segunda-seguros-impulsan-la-innovacion-abierta-en-el-mercado-asegurador/",
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/La-Camara-Insurtech-Argentina-y-La-Segunda-Seguros-impulsan-la-innovacion-abierta-en-el-mercado-asegurador-Klimber.jpeg"
-    },
-    {
-      "titulo": "Profesionales de tecnología reportan la mayor tasa de impactos laborales negativos derivados de la IA",
-      "resumen": "Un nuevo estudio de Marsh, firma líder mundial de servicios profesionales, reveló una desconexión crítica entre la rápida implementación de la inteligencia artificial (IA) y la transformación organizacional. El informe…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-16",
-      "url": "https://100seguro.com.ar/profesionales-de-tecnologia-reportan-la-mayor-tasa-de-impactos-laborales-negativos-derivados-de-la-ia/",
-      "imagen": ""
     },
     {
       "titulo": "Beneficio Seguros eleva su calificación de riesgo a AA+",
@@ -120,15 +193,6 @@
       "imagen": ""
     },
     {
-      "titulo": "De costo operativo a activo estratégico: los pilares que redefinirán la ciberseguridad corporativa hacia 2027",
-      "resumen": "Gobernanza de IA, criptoagilidad, blindaje de identidad y era post-cuántica: adelantos clave en confianza digital según CertiSur. La entrada De costo operativo a activo estratégico: los pilares que redefinirán la…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-16",
-      "url": "https://100seguro.com.ar/de-costo-operativo-a-activo-estrategico-los-pilares-que-redefiniran-la-ciberseguridad-corporativa-hacia-2027/",
-      "imagen": ""
-    },
-    {
       "titulo": "Plate llamó a impulsar el crecimiento del mercado asegurador en el encuentro de fin de año de ADEAA",
       "resumen": "El Superintendente de Seguros de la Nación compartió un balance de la actividad aseguradora y planteó los principales desafíos para el desarrollo de la industria. La entrada Plate llamó a impulsar el crecimiento del…",
       "fuente": "100% Seguro",
@@ -138,13 +202,13 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ssn_adea_familia.jpeg"
     },
     {
-      "titulo": "“Estar siempre presentes genera mucho estrés”",
-      "resumen": "La entrada “Estar siempre presentes genera mucho estrés” se publicó primero en Informe Operadores de Mercado .",
-      "fuente": "Informe Operadores",
+      "titulo": "Beneficio S.A. eleva su calificación de riesgo a AA+",
+      "resumen": "Evaluadora Latinoamericana S.A., agente de calificación de riesgo registrado ante la CNV, elevó la calificación de Beneficio S.A. Compañía de Seguros de AA a AA+, sobre los estados contables al 30 de septiembre de 2026.…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Mercado",
       "fecha": "2026-12-16",
-      "url": "https://informeoperadores.com.ar/2026/12/16/estar-siempre-presentes-genera-mucho-estres/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/01-foto-apertura.jpg"
+      "url": "https://elseguroenaccion.com.ar/beneficio-s-a-eleva-su-calificacion-de-riesgo-a-aa/",
+      "imagen": ""
     },
     {
       "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
@@ -153,6 +217,15 @@
       "categoria": "Mercado",
       "fecha": "2026-12-16",
       "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Profesionales de tecnología reportan la mayor tasa de impactos laborales negativos derivados de la IA",
+      "resumen": "Un nuevo estudio de Marsh, firma líder mundial de servicios profesionales, reveló una desconexión crítica entre la rápida implementación de la inteligencia artificial (IA) y la transformación organizacional. El informe…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-16",
+      "url": "https://100seguro.com.ar/profesionales-de-tecnologia-reportan-la-mayor-tasa-de-impactos-laborales-negativos-derivados-de-la-ia/",
       "imagen": ""
     },
     {
@@ -165,12 +238,66 @@
       "imagen": ""
     },
     {
+      "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
+      "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Infografia-OMA_-fechas-clave-SSN.png"
+    },
+    {
+      "titulo": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
+      "resumen": "RESOLUCIÓN SSN 527/2026.- La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
+      "imagen": ""
+    },
+    {
       "titulo": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
       "resumen": "La SSN estableció fechas obligatorias para la presentación de estados contables mediante el nuevo Régimen de Información (RI), el envío de datos sobre siniestros a través del SINIAS y la incorporación de nuevas ramas al…",
       "fuente": "100% Seguro",
       "categoria": "Regulación",
       "fecha": "2026-12-15",
       "url": "https://100seguro.com.ar/este-es-el-cronograma-para-que-las-aseguradoras-implementen-los-nuevos-sistemas-de-informacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
+      "resumen": "RESOLUCIÓN SSN 526/2026.- La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cierre de año de FAPASA con un cóctel que reunió a dirigentes y referentes del mercado",
+      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/cierre-de-ano-de-fapasa-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/coctel-01-1024x768-1.jpeg"
+    },
+    {
+      "titulo": "Resultados generales por Grupo Asegurador",
+      "resumen": "La estadística interactiva de resultados generales por grupo, con datos a septiembre de 2026, muestra cómo se componen prima, siniestros, gastos y resultado final Facturar más no siempre significa ganar más. Esa es una…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-15",
+      "url": "https://elseguroenaccion.com.ar/resultados-generales-por-grupo-asegurador-2/",
+      "imagen": ""
+    },
+    {
+      "titulo": "«Queremos estar entre los cinco principales grupos aseguradores de la Argentina»",
+      "resumen": "Paz López Aramburu, Gerente Comercial Sr de Experta ART y Experta Seguros, repasa el balance de un ejercicio que superó los objetivos, detalla cómo el cross-selling con la ART impulsa Seguros Generales y anticipa el…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-15",
+      "url": "https://elseguroenaccion.com.ar/queremos-estar-entre-los-cinco-principales-grupos-aseguradores-de-la-argentina/",
       "imagen": ""
     },
     {
@@ -183,13 +310,31 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ADEAA-realizo-su-tradicional-brindis-de-fin-de-ano-Plate-y-Conte-Grand.jpg"
     },
     {
-      "titulo": "824",
-      "resumen": "La entrada 824 se publicó primero en Informe Operadores de Mercado .",
-      "fuente": "Informe Operadores",
+      "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
+      "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
+      "fuente": "100% Seguro",
       "categoria": "Mercado",
       "fecha": "2026-12-15",
-      "url": "https://informeoperadores.com.ar/2026/12/15/63859/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Tapa-824-R90.jpg"
+      "url": "https://100seguro.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/asamblea-mujeres.jpg"
+    },
+    {
+      "titulo": "Grupo Sancor Seguros y Pacto Global Argentina convocaron a empresas santafesinas a debatir sobre sustentabilidad y competitividad en los negocios",
+      "resumen": "La cooperativa recibió en Sunchales a referentes empresariales de la provincia para compartir experiencias vinculadas con sostenibilidad, competitividad, economía circular y los desafíos que plantea el escenario…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-15",
+      "url": "https://100seguro.com.ar/grupo-sancor-seguros-y-pacto-global-argentina-convocaron-a-empresas-santafesinas-a-debatir-sobre-sustentabilidad-y-competitividad-en-los-negocios/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Panel-con-Cooperativa-Tau.jpg"
+    },
+    {
+      "titulo": "Antes de salir a la ruta: por qué diciembre es un buen momento para revisar el seguro del auto",
+      "resumen": "Diciembre tiene un ritmo propio. Entre reuniones de fin de año, compras y preparativos para las vacaciones, el auto se vuelve protagonista de muchos planes. Es el vehículo que lleva a la familia a la costa, a las…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-15",
+      "url": "https://elseguroenaccion.com.ar/antes-de-salir-a-la-ruta-por-que-diciembre-es-un-buen-momento-para-revisar-el-seguro-del-auto/",
+      "imagen": ""
     },
     {
       "titulo": "Leonardo Fernández asume la Dirección de COO de Allianz Argentina",
@@ -199,24 +344,6 @@
       "fecha": "2026-12-15",
       "url": "https://informeoperadores.com.ar/2026/12/15/leonardo-fernandez-asume-la-direccion-de-coo-de-allianz-argentina/",
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Leonardo-Fernandez-1-copia-600x400.jpg"
-    },
-    {
-      "titulo": "La empleabilidad y la innovación como motor de desarrollo: convertir conocimiento en industria",
-      "resumen": "Prestige Auto presentó el balance 2026 de la Academia Mercedes-Benz, destacando sus iniciativas de formación técnica y profesional, la articulación con instituciones educativas y el desarrollo de talento para afrontar…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-15",
-      "url": "https://nbs.ar/prestige-auto-academia-mercedes-benz-balance-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Inteligencia médica en la Argentina: un modelo inédito en la región para orientar decisiones de salud",
-      "resumen": "Omint presentó Omint Hub, una plataforma de inteligencia médica que integra datos de salud, dispositivos wearables e inteligencia artificial para fortalecer la prevención, personalizar el cuidado y facilitar la toma de…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-15",
-      "url": "https://nbs.ar/omint-hub-inteligencia-medica-salud-digital/",
-      "imagen": ""
     }
   ]
 }

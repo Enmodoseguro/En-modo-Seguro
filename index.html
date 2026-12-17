@@ -220,6 +220,8 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .rpct{font-size:13px;font-weight:700;color:var(--text);width:46px;text-align:right;flex:none;font-family:var(--display);}
 .rank-note{text-align:center;font-size:12.5px;color:var(--muted);margin-top:22px;}
 
+.reso-h{font-size:16px;font-weight:800;margin:22px 0 12px;}
+.feat-card h3 a{color:inherit;text-decoration:none;}.feat-card h3 a:hover{text-decoration:underline;}
 /* NEWSLETTER */
 .nl{background:linear-gradient(135deg,#0B214A,#060F26);color:#fff;border-radius:var(--radius-lg);padding:54px 40px;text-align:center;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.08);}
 .nl::after{content:'';position:absolute;top:-80px;left:50%;transform:translateX(-50%);width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(255,140,0,.18),transparent 70%);filter:blur(10px);}
@@ -345,14 +347,10 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 </section>
 
 <!-- 2) LO MÁS IMPORTANTE HOY -->
-<section class="section reveal" id="destacado">
+<section class="section reveal" id="destacado" hidden>
   <div class="wrap">
     <div class="sec-bar"><div><span class="lbl">Para no perderte</span><h2 class="disp">Lo más importante hoy</h2><p>Las noticias que marcan la agenda del sector.</p></div></div>
-    <div class="feat-grid">
-      <article class="feat-card"><span class="kick k-reg">Regulación</span><h3>Nueva etapa de desregulación: la SSN deroga dos reservas técnicas</h3><p>Por la Resolución 269/2026 se eliminan la reserva de caución ambiental y la de desvíos de siniestralidad, exigencias sin justificación técnica actual.</p><div class="nm">SSN · Junio 2026</div></article>
-      <article class="feat-card"><span class="kick k-mer">Mercado</span><h3>La SSN le revocó la autorización a Galeno ART por un déficit de capital</h3><p>El organismo detectó un faltante de capital y dispuso el cese de operaciones, lo que implica la disolución y liquidación de la aseguradora.</p><div class="nm">SSN · Boletín Oficial</div></article>
-      <article class="feat-card"><span class="kick k-srt">Riesgos del trabajo</span><h3>Salud mental obligatoria en las ART: el nuevo protocolo de la SRT</h3><p>La Resolución 8/2026 aprueba el Protocolo de Prestaciones en Salud Mental, obligatorio para las ART y los empleadores autoasegurados.</p><div class="nm">SRT · Enero 2026</div></article>
-    </div>
+    <div class="feat-grid" id="featGrid"></div>
   </div>
 </section>
 
@@ -386,7 +384,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
         <div class="vid-body"><span class="kick k-reg">Corredores</span><h3>Riesgos corporativos, IA y nuevas generaciones</h3><p>Raúl Bessone (S&amp;C Brokers) habla de los riesgos corporativos, el impacto de la IA y el recambio generacional en el sector. — Canal El Seguro en Acción.</p></div>
       </article>
     </div>
-    <p class="vid-note">Los videos se reproducen desde YouTube, así el canal original conserva las vistas y el crédito. Son entrevistas reales del canal El Seguro en Acción; si querés sumar o cambiar alguna, pasame el link y la actualizo.</p>
+    <p class="vid-note">Los videos se reproducen desde YouTube, así el canal original conserva las vistas y el crédito. Son entrevistas del canal El Seguro en Acción. Selección de julio de 2026.</p>
   </div>
 </section>
 
@@ -399,6 +397,9 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
       <div class="org-card"><span class="org-badge srt">● SRT</span><h3 class="disp">Superintendencia de Riesgos del Trabajo</h3><p>Entidad autárquica que supervisa a las ART y a los empleadores autoasegurados, administra las comisiones médicas e impulsa la prevención. Marco: leyes 24.557, 26.773 y 27.348.</p><div class="org-meta"><span>Ley 24.557</span><a href="https://www.argentina.gob.ar/srt" target="_blank" rel="noopener">Sitio oficial ↗</a></div></div>
     </div>
     <div class="reso-filters"><button class="rfilter active" data-org="all">Todas</button><button class="rfilter" data-org="ssn">SSN</button><button class="rfilter" data-org="srt">SRT</button></div>
+    <h3 class="reso-h" id="resoAutoH" hidden>Últimas novedades</h3>
+    <div class="reso" id="resoAuto"></div>
+    <h3 class="reso-h">Resoluciones clave, explicadas</h3>
     <div class="reso" id="resoList">
       <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 269/2026</b><p>Deroga reservas técnicas (caución ambiental y desvíos de siniestralidad).</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-avanza-en-la-desregulacion-del-marco-normativo-asegurador" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
       <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 258/2026</b><p>Habilita los seguros de salud con cobertura prestacional.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-habilita-la-comercializacion-de-seguros-de-salud-con-cobertura-prestacional" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
@@ -434,7 +435,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
         <div class="rrow b"><span class="rnum">5</span><span class="rname">La Segunda ART</span><span class="rbar"><i style="width:39%"></i></span><span class="rpct">5º</span></div>
       </div>
     </div>
-    <p class="rank-note">Elaborado sobre datos de la SSN (producción 2025). Se actualiza con cada publicación oficial.</p>
+    <p class="rank-note">Elaborado sobre datos de la SSN (producción 2025). Última revisión: julio de 2026.</p>
   </div>
 </section>
 
@@ -442,7 +443,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 <section class="section ev-sec reveal" id="eventos">
   <div class="glow c"></div>
   <div class="wrap">
-    <div class="sec-bar"><div><span class="lbl">Cobertura</span><h2 class="disp">Eventos del sector</h2><p>Congresos, foros y encuentros que marcan la agenda del seguro.</p></div></div>
+    <div class="sec-bar"><div><span class="lbl">Cobertura</span><h2 class="disp">Eventos del sector</h2><p>Congresos, foros y encuentros que marcan la agenda del seguro. Última revisión: julio de 2026.</p></div></div>
     <div class="ev-grid">
       <article class="ev"><div class="ev-top"><div class="ev-date">28<br>MAY</div><span class="ev-tag">Congreso</span></div><div class="ev-body"><h3>11º Congreso Regional de Seguros</h3><span class="ev-place">◆ Paraná, Entre Ríos</span><p>El superintendente Guillermo Plate cerró el encuentro hablando de “supervisión en tiempos de cambio y desregulación” ante todo el sector.</p><a class="ev-link" href="https://www.argentina.gob.ar/noticias/la-ssn-en-el-11deg-congreso-regional-de-seguros-2026-2" target="_blank" rel="noopener">Ver cobertura →</a></div></article>
       <article class="ev"><div class="ev-top"><div class="ev-date">2026</div><span class="ev-tag">Foro</span></div><div class="ev-body"><h3>Foro Nacional del Seguro</h3><span class="ev-place">◆ Córdoba</span><p>Bajo la premisa “desregular no es desproteger”, el mercado debatió el futuro de la actividad y su rol en la economía.</p><a class="ev-link" href="https://www.youtube.com/watch?v=evrLoLxGm7A" target="_blank" rel="noopener">Ver cobertura →</a></div></article>
@@ -497,7 +498,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;',
 /* Filtro de resoluciones */
 document.querySelectorAll('.rfilter').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.rfilter').forEach(x=>x.classList.remove('active'));b.classList.add('active');
-  const o=b.dataset.org;document.querySelectorAll('#resoList .reso-item').forEach(it=>{it.style.display=(o==='all'||it.dataset.org===o)?'':'none';});
+  const o=b.dataset.org;document.querySelectorAll('#resoAuto .reso-item,#resoList .reso-item').forEach(it=>{it.style.display=(o==='all'||it.dataset.org===o)?'':'none';});
 }));
 /* Newsletter → MailerLite (envío real) */
 (function(){
@@ -508,11 +509,19 @@ document.querySelectorAll('.rfilter').forEach(b=>b.addEventListener('click',()=>
     e.preventDefault();
     if(!email.value||(email.checkValidity&&!email.checkValidity())){if(email.reportValidity)email.reportValidity();return;}
     var original=btn.textContent;btn.disabled=true;btn.textContent='Enviando…';
-    var fd=new FormData();fd.append('fields[email]',email.value);fd.append('ml-submit','1');fd.append('anticsrf','true');
-    fetch(ENDPOINT,{method:'POST',body:fd,mode:'no-cors'}).then(function(){
-      ok.textContent='¡Listo! Te mandamos un mail para confirmar tu suscripción. 📬';ok.classList.remove('err');ok.classList.add('show');form.reset();
+    function aviso(txt,mal){ok.textContent=txt;ok.classList.toggle('err',!!mal);ok.classList.add('show');}
+    ok.classList.remove('show');
+    /* Lee la respuesta de MailerLite: solo dice "Listo" si la suscripción fue aceptada. */
+    var q=new URLSearchParams({'fields[email]':email.value.trim(),'ml-submit':'1','anticsrf':'true'});
+    fetch(ENDPOINT+'?'+q.toString()).then(function(r){
+      return r.json().catch(function(){return{success:false,message:'código '+r.status};});
+    }).then(function(d){
+      if(d&&d.success){aviso('¡Listo! Te mandamos un mail para confirmar tu suscripción. Si no lo ves, revisá spam o promociones. 📬');form.reset();return;}
+      var campo=d&&d.errors&&d.errors.fields&&d.errors.fields.email;
+      var motivo=campo?[].concat(campo).join(' '):((d&&d.message)||'sin detalle');
+      aviso('No pudimos registrar tu suscripción. Motivo: '+motivo,true);
     }).catch(function(){
-      ok.textContent='Uy, hubo un problema. Probá de nuevo en un momento.';ok.classList.add('err');ok.classList.add('show');
+      aviso('No pudimos conectarnos con el servicio de suscripción. Probá de nuevo en un momento.',true);
     }).finally(function(){btn.disabled=false;btn.textContent=original;});
   });
 })();
@@ -571,6 +580,24 @@ function renderNews(list){
   window.__tickSpeed();setTimeout(window.__tickSpeed,400);
   if(!window.__tickR){window.__tickR=1;window.addEventListener('resize',()=>window.__tickSpeed&&window.__tickSpeed());}
 }
+/* "Lo más importante hoy": lo elige el motor cada día */
+function renderDestacadas(list){
+  const sec=document.getElementById('destacado');if(!list||!list.length){sec.hidden=true;return;}
+  document.getElementById('featGrid').innerHTML=list.slice(0,3).map(n=>{
+    const t=n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.titulo)+'</a>':esc(n.titulo);
+    return '<article class="feat-card"><span class="kick '+cc(n.categoria)+'">'+esc(n.categoria||'Mercado')+'</span><h3>'+t+'</h3><p>'+esc(n.resumen||'')+'</p><div class="nm">'+esc(n.fuente||'')+(n.fecha?' · '+esc(fmt(n.fecha)):'')+'</div></article>';
+  }).join('');sec.hidden=false;
+}
+/* "Cambios y normas": novedades de la SSN y la SRT que junta el motor */
+function renderNormas(list){
+  if(!list||!list.length)return;
+  document.getElementById('resoAutoH').hidden=false;
+  document.getElementById('resoAuto').innerHTML=list.map(n=>{
+    const o=n.organismo==='srt'?'srt':'ssn';
+    return '<div class="reso-item" data-org="'+o+'"><span class="reso-badge '+o+'">'+o.toUpperCase()+'</span><div class="reso-txt"><b>'+esc(n.titulo)+'</b><p>'+esc(n.fuente||'')+(n.fecha?' · '+esc(fmt(n.fecha)):'')+'</p>'+(n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">Leer la nota ↗</a>':'')+'</div></div>';
+  }).join('');
+  const act=document.querySelector('.rfilter.active');if(act&&act.dataset.org!=='all')act.click();
+}
 function setStatus(s,cuando){const el=document.getElementById('newsStatus');if(s==='loading')el.innerHTML='<span class="nspin"></span> Buscando novedades…';else if(s==='live')el.innerHTML='<span class="ndot live"></span> Actualizado'+(cuando?(' · '+cuando):'');else el.innerHTML='<span class="ndot amber"></span> Últimas novedades';}
 async function loadNews(){
   setStatus('loading');
@@ -580,7 +607,7 @@ async function loadNews(){
     const items=(data.noticias||[]).filter(x=>x.titulo);if(!items.length)throw 0;
     let cuando='';
     if(data.actualizado){const d=new Date(data.actualizado);if(!isNaN(d.getTime())){const z={timeZone:'America/Argentina/Buenos_Aires'};cuando=d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'short'},z))+' '+d.toLocaleTimeString('es-AR',Object.assign({hour:'2-digit',minute:'2-digit'},z));}}
-    renderNews(items);setStatus('live',cuando);
+    renderNews(items);renderDestacadas(data.destacadas);renderNormas(data.normas);setStatus('live',cuando);
   }catch(e){renderNews(SEED);setStatus('seed');}
 }
 renderNews(SEED);loadNews();
