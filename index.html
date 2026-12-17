@@ -6,7 +6,7 @@
 <title>En modo seguro · Noticias del mercado asegurador</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzBCM0Q5MSIvPjxwYXRoIGQ9Ik0xNiA0LjVsOCAzdjYuOGMwIDUuMS0zLjQgOC44LTggMTAuMi00LjYtMS40LTgtNS4xLTgtMTAuMlY3LjVsOC0zeiIgZmlsbD0iIzJFNkJENiIvPjxwYXRoIGQ9Ik04LjUgMTYuMmgzLjJsMS43LTQgMi43IDYuNiAxLjUtMy4xSDIzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIyLjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPgo=">
 <meta name="theme-color" content="#0B3D91">
-<meta name="description" content="El portal de noticias del mercado asegurador argentino: noticias, seguros explicados en simple, videos, cambios y normas, rankings y eventos.">
+<meta name="description" content="El portal de noticias del mercado asegurador argentino: noticias del día, novedades de la SSN y la SRT, entrevistas y rankings.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px;}
 .disp{font-family:var(--display);font-weight:700;letter-spacing:-0.02em;line-height:1.1;}
 .grad-text{background:linear-gradient(120deg,#FF8C00,#FFB24D);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.kick{display:inline-block;font-weight:700;font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:4px 9px;border-radius:6px;line-height:1.2;}
+.kick{display:inline-block;font-weight:700;font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:4px 9px;border-radius:6px;line-height:1.2;align-self:flex-start;}
 .k-reg{color:#0B3D91;background:rgba(11,61,145,.10);}
 .k-mer{color:#C2410C;background:rgba(255,140,0,.14);}
 .k-inn{color:#0A7080;background:rgba(15,140,160,.14);}
@@ -72,7 +72,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 @keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 
 /* HERO */
-.hero{position:relative;overflow:hidden;color:#fff;padding:116px 0 96px;background:linear-gradient(90deg,rgba(6,15,38,.93) 0%,rgba(6,15,38,.68) 58%,rgba(6,15,38,.50) 100%),url('hero.jpg');background-size:cover;background-position:center;}
+.hero{position:relative;overflow:hidden;color:#fff;padding:50px 0 46px;background:linear-gradient(90deg,rgba(6,15,38,.93) 0%,rgba(6,15,38,.68) 58%,rgba(6,15,38,.50) 100%),url('hero.jpg');background-size:cover;background-position:center 16%;}
 .glow{position:absolute;border-radius:50%;filter:blur(12px);pointer-events:none;}
 .glow.a{top:-120px;right:6%;width:400px;height:400px;background:radial-gradient(circle,rgba(122,91,255,.34),transparent 66%);animation:breathe 10s ease-in-out infinite;}
 .glow.b{bottom:-160px;left:-60px;width:400px;height:400px;background:radial-gradient(circle,rgba(15,198,222,.26),transparent 66%);animation:breathe 11s ease-in-out infinite reverse;}
@@ -80,17 +80,17 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .hero-dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(to bottom,#000,transparent 80%);pointer-events:none;}
 .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);background:rgba(255,140,0,.12);border:1px solid rgba(255,140,0,.36);padding:7px 14px;border-radius:100px;}
-.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(46px,8vw,90px);line-height:1.0;letter-spacing:-0.035em;margin:20px 0 0;}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.4vw,64px);line-height:1.12;letter-spacing:-0.03em;margin:14px 0 0;}
 .hero h1 .l2{display:block;}
-.hero-sub{font-size:18px;color:rgba(255,255,255,.82);margin-top:20px;max-width:46ch;line-height:1.6;}
-.hero-cta{display:flex;align-items:center;gap:14px;margin-top:30px;flex-wrap:wrap;}
+.hero-sub{font-size:17px;color:rgba(255,255,255,.86);margin-top:10px;max-width:56ch;line-height:1.6;}
+.hero-cta{display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap;}
 .hero-meta{display:flex;align-items:center;gap:9px;margin-top:22px;font-size:13px;color:rgba(255,255,255,.6);font-weight:600;}
 .hero-vis{position:relative;width:100%;max-width:470px;margin:0 auto;}
 .hero-content{position:relative;z-index:1;max-width:640px;}
 
 /* SECTION */
-.section{padding:76px 0;}
-.sec-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:36px;flex-wrap:wrap;}
+.section{padding:54px 0;}
+.sec-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:26px;flex-wrap:wrap;}
 .sec-bar h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.2vw,38px);letter-spacing:-0.02em;line-height:1.1;}
 .sec-bar .lbl{font-weight:800;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--brand-ink);margin-bottom:9px;display:block;}
 .sec-bar p{font-size:15.5px;color:var(--muted);margin-top:6px;max-width:58ch;}
@@ -102,35 +102,28 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 @keyframes pulse2{0%{box-shadow:0 0 0 0 rgba(255,140,0,.5);}70%{box-shadow:0 0 0 6px rgba(255,140,0,0);}100%{box-shadow:0 0 0 0 rgba(255,140,0,0);}}
 .nspin{width:11px;height:11px;border:2px solid var(--line);border-top-color:var(--brand);border-radius:50%;animation:spin .7s linear infinite;}
 @keyframes spin{to{transform:rotate(360deg);}}
-.ngrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
-.ncard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s,border-color .18s;}
-.ncard:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:var(--brand-line);}
-.ncard-img{height:144px;background-size:cover;background-position:center;background-color:#0B1C44;position:relative;flex:none;}
-.ncard-img.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;}
-.ncard-img.ph::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1.2px,transparent 1.2px);background-size:15px 15px;}
-.ph-reg{background:linear-gradient(135deg,#0B3D91,#0B2A66);}
-.ph-srt{background:linear-gradient(135deg,#B23A28,#8A2A1C);}
-.ph-inn{background:linear-gradient(135deg,#0E7D8F,#0A5A66);}
-.ph-mer{background:linear-gradient(135deg,#C2410C,#9A3410);}
-.ph-ic{width:36px;height:36px;color:#fff;opacity:.95;position:relative;z-index:1;}
-.ph-src{position:relative;z-index:1;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.03em;color:#fff;text-align:center;max-width:88%;line-height:1.2;}
-.ncard-img.logo{display:flex;align-items:center;justify-content:center;padding:20px 26px;}
-.ncard-img.logo.light{background:#FFFFFF;box-shadow:inset 0 -1px 0 var(--line);}
-.ncard-img.logo.dark{background:linear-gradient(135deg,#0B2E70,#08152E);}
-.ncard-img.logo img{max-width:100%;max-height:60px;width:auto;height:auto;object-fit:contain;}
-.ncard-body{padding:17px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1;}
-.ncard-body h4{font-family:var(--display);font-weight:700;font-size:16.5px;line-height:1.24;letter-spacing:-0.01em;}
-.ncard-body h4 a:hover{color:var(--brand-ink);}
-.ncard-body .nm{font-size:12.5px;color:var(--muted);font-weight:600;margin-top:auto;padding-top:11px;border-top:1px solid var(--line);}
+.nlist{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;border-top:1px solid var(--line);}
+.nitem{padding:18px 0 17px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:7px;}
+.nitem h3{font-family:var(--display);font-weight:700;font-size:17.5px;line-height:1.32;letter-spacing:-0.01em;color:var(--ink);}
+.nitem h3 a:hover{color:var(--brand-ink);text-decoration:underline;text-underline-offset:3px;}
+.nmeta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:600;color:var(--muted);}
+.mas{margin-top:20px;text-align:center;}
+.btn-mas{background:#fff;color:var(--brand-ink);border:1.5px solid var(--brand-line);}
+.btn-mas:hover{border-color:var(--brand);}
+[hidden]{display:none!important;}
 
 /* LO MÁS IMPORTANTE HOY */
-.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
-.feat-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px 26px 26px;display:flex;flex-direction:column;gap:12px;overflow:hidden;box-shadow:var(--sh-sm);transition:transform .18s,box-shadow .18s,border-color .18s;}
-.feat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--grad2);}
-.feat-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:var(--brand-line);}
-.feat-card h3{font-family:var(--display);font-weight:700;font-size:21px;line-height:1.22;letter-spacing:-0.015em;}
-.feat-card p{font-size:15px;color:var(--muted);line-height:1.55;}
-.feat-card .nm{font-size:12.5px;color:var(--muted);font-weight:600;margin-top:auto;padding-top:13px;border-top:1px solid var(--line);}
+.feat-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;min-height:300px;}
+.feat-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px 20px;display:flex;flex-direction:column;gap:10px;transition:border-color .18s,box-shadow .18s;}
+.feat-card:hover{box-shadow:var(--sh-sm);border-color:var(--brand-line);}
+.feat-card h3{font-family:var(--display);font-weight:700;font-size:19px;line-height:1.28;letter-spacing:-0.015em;color:var(--ink);}
+.feat-card p{font-size:15px;color:var(--muted);line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.feat-card .nm{font-size:13px;color:var(--muted);font-weight:600;margin-top:auto;padding-top:6px;}
+.feat-card:first-child{grid-row:span 2;background:linear-gradient(150deg,#0B3D91,#08152E);border-color:transparent;padding:32px;gap:14px;}
+.feat-card:first-child h3{font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:#fff;}
+.feat-card:first-child p{color:rgba(255,255,255,.86);font-size:16.5px;-webkit-line-clamp:5;}
+.feat-card:first-child .nm{color:rgba(255,255,255,.78);}
+.feat-card:first-child .kick{background:var(--cyan);color:var(--ink);}
 
 /* SEGUROS EN SIMPLE (acordeón) */
 .simple-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;}
@@ -173,7 +166,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .ev-link{font-size:13.5px;font-weight:700;color:#fff;border-bottom:2px solid var(--cyan);padding-bottom:2px;align-self:flex-start;min-height:30px;display:inline-flex;align-items:center;}
 
 /* CAMBIOS Y NORMAS */
-.org{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:34px;}
+.org{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:34px 0 0;}
 .org-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--sh-sm);}
 .org-badge{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;color:var(--brand-ink);background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:100px;padding:6px 12px;margin-bottom:13px;letter-spacing:.03em;}
 .org-badge.srt{color:var(--violet-ink);background:#F0ECFF;border-color:#DCD3FF;}
@@ -257,8 +250,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 @media (max-width:960px){
   .hero-grid{grid-template-columns:1fr;gap:28px;}
   .hero-vis{max-width:380px;order:-1;}
-  .ngrid{grid-template-columns:repeat(2,1fr);}
-  .feat-grid,.vid-grid,.ev-grid,.rank-grid,.org,.reso{grid-template-columns:1fr;}
+  .feat-grid,.nlist,.vid-grid,.ev-grid,.rank-grid,.org,.reso{grid-template-columns:1fr;}
   .foot-grid{grid-template-columns:1fr 1fr;gap:30px;}
   .menu-toggle{display:inline-flex;}
   .mnav{position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:#0A1838;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.10);padding:6px 0;margin-left:0;display:none;box-shadow:0 20px 44px rgba(0,0,0,.45);}
@@ -273,11 +265,12 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 @media (max-width:560px){
   .wrap{padding:0 16px;}
   body{font-size:17px;}
-  .ngrid{grid-template-columns:1fr;}
-  .section{padding:54px 0;}
+  .section{padding:38px 0;}
   .nl{padding:32px 22px;}
-  .hero{padding:78px 0 58px;background:linear-gradient(180deg,rgba(6,15,38,.86),rgba(6,15,38,.74)),url('hero.jpg');background-size:cover;background-position:center;}
-  .hero h1{font-size:52px;}
+  .hero{padding:30px 0 32px;background:linear-gradient(180deg,rgba(6,15,38,.86),rgba(6,15,38,.74)),url('hero.jpg');background-size:cover;background-position:center 16%;}
+  .hero h1{font-size:38px;margin-top:0;}.hero-eyebrow{display:none;}.hero-sub{font-size:16px;}.hero-cta{margin-top:18px;gap:10px;}.hero .btn-lg{padding:11px 18px;min-height:46px;font-size:14.5px;}
+  .logo-tx{font-size:16px;white-space:nowrap;}.logo-tx small{font-size:8.5px;letter-spacing:.1em;}.mast-bar{gap:10px;}
+  .feat-card{padding:22px 20px 18px;}.feat-card:not(:first-child) p{display:none;}.feat-card:first-child h3{font-size:23px;}
 }
 @media (max-width:420px){
   .mast-cta .btn-grad{padding:10px 14px;min-height:44px;font-size:13px;}
@@ -298,10 +291,10 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
     </a>
     <nav class="mnav" id="mainNav" aria-label="Navegación principal">
       <a href="#noticias">Noticias</a>
-      <a href="#videos">Videos</a>
       <a href="#cambios">Cambios y normas</a>
+      <a href="#videos">Videos</a>
       <a href="#rankings">Rankings</a>
-      <a href="#eventos">Eventos</a>
+      <a href="#eventos" data-ev hidden>Eventos</a>
     </nav>
     <div class="mast-cta">
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
@@ -326,32 +319,57 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   <div class="wrap">
     <div class="hero-content">
       <span class="hero-eyebrow">◆ Noticias del mercado asegurador argentino</span>
-      <h1 class="disp">En modo<span class="l2 grad-text">seguro</span></h1>
-      <p class="hero-sub">Todo el seguro argentino en un solo lugar: noticias, seguros explicados en simple, videos y datos del mercado. Claro, moderno y siempre actualizado.</p>
+      <h1 class="disp">En modo <span class="grad-text">seguro</span></h1>
+      <p class="hero-sub">Las noticias del día, las novedades de la SSN y la SRT, entrevistas y datos del mercado, en un solo lugar.</p>
       <div class="hero-cta">
-        <button class="btn btn-grad btn-lg" onclick="document.getElementById('noticias').scrollIntoView()">Ver noticias →</button>
+        <button class="btn btn-grad btn-lg" onclick="document.getElementById('destacado').scrollIntoView()">Ver noticias →</button>
         <a href="#newsletter" class="btn btn-ghost-d btn-lg">Suscribirme</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 1) ÚLTIMAS NOTICIAS -->
+<!-- 1) LO MÁS IMPORTANTE HOY -->
+<section class="section" id="destacado">
+  <div class="wrap">
+    <div class="sec-bar"><div><span class="lbl">Para no perderte</span><h2 class="disp">Lo más importante hoy</h2><p>Las noticias que marcan la agenda del sector.</p></div></div>
+    <div class="feat-grid" id="featGrid"></div>
+  </div>
+</section>
+
+<!-- 2) ÚLTIMAS NOTICIAS -->
 <section class="section reveal" id="noticias">
   <div class="wrap">
     <div class="sec-bar">
       <div><span class="lbl">El portal</span><h2 class="disp">Últimas noticias</h2><p>De los organismos de control y de todo el mercado, actualizado solo.</p></div>
       <div class="news-status" id="newsStatus"><span class="nspin"></span> Buscando novedades…</div>
     </div>
-    <div class="ngrid" id="newsGrid"></div>
+    <div class="nlist" id="newsGrid" data-max="8"></div>
   </div>
 </section>
 
-<!-- 2) LO MÁS IMPORTANTE HOY -->
-<section class="section reveal" id="destacado" hidden>
+<!-- 3) CAMBIOS Y NORMAS -->
+<section class="section reveal" id="cambios">
   <div class="wrap">
-    <div class="sec-bar"><div><span class="lbl">Para no perderte</span><h2 class="disp">Lo más importante hoy</h2><p>Las noticias que marcan la agenda del sector.</p></div></div>
-    <div class="feat-grid" id="featGrid"></div>
+    <div class="sec-bar"><div><span class="lbl">Qué cambia en seguros</span><h2 class="disp">Cambios y normas</h2><p>Lo último de la SSN y la SRT, y las resoluciones clave explicadas.</p></div></div>
+    <div class="reso-filters"><button class="rfilter active" data-org="all">Todas</button><button class="rfilter" data-org="ssn">SSN</button><button class="rfilter" data-org="srt">SRT</button></div>
+    <h3 class="reso-h" id="resoAutoH" hidden>Últimas novedades</h3>
+    <div class="reso" id="resoAuto" data-max="4"></div>
+    <h3 class="reso-h">Resoluciones clave, explicadas</h3>
+    <div class="reso" id="resoList" data-max="2">
+      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 269/2026</b><p>Deroga reservas técnicas (caución ambiental y desvíos de siniestralidad).</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-avanza-en-la-desregulacion-del-marco-normativo-asegurador" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
+      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 258/2026</b><p>Habilita los seguros de salud con cobertura prestacional.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-habilita-la-comercializacion-de-seguros-de-salud-con-cobertura-prestacional" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
+      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 8/2026</b><p>Protocolo de Prestaciones en Salud Mental, obligatorio para las ART.</p><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/338015/20260130" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
+      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 7/2026</b><p>Nuevo protocolo para valorar el daño corporal y la incapacidad.</p><a href="https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-7-2026-422829/texto" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
+      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 464/2025</b><p>Reforma del SIEP: pólizas informadas dentro de las 24 horas.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-moderniza-el-sistema-informativo-de-emision-de-polizas" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
+      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 26/2026</b><p>Actualiza el importe vinculado al Haber Mínimo Garantizado.</p><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/342727/20260603" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
+    </div>
+    <div class="org">
+      <div class="org-card"><span class="org-badge">● SSN</span><h3 class="disp">Superintendencia de Seguros de la Nación</h3><p>Autoriza y controla a las compañías de seguros y reaseguros, vela por su solvencia y protege a los asegurados. Marco: Ley 20.091.</p><div class="org-meta"><span>Ley 20.091</span><a href="https://www.argentina.gob.ar/superintendencia-de-seguros" target="_blank" rel="noopener">Sitio oficial ↗</a><span>0800-666-8400</span></div></div>
+      <div class="org-card"><span class="org-badge srt">● SRT</span><h3 class="disp">Superintendencia de Riesgos del Trabajo</h3><p>Entidad autárquica que supervisa a las ART y a los empleadores autoasegurados, administra las comisiones médicas e impulsa la prevención. Marco: leyes 24.557, 26.773 y 27.348.</p><div class="org-meta"><span>Ley 24.557</span><a href="https://www.argentina.gob.ar/srt" target="_blank" rel="noopener">Sitio oficial ↗</a></div></div>
+    </div>
+    <div class="quick"><h4>Accesos oficiales</h4><div class="quick-links"><a href="https://www.argentina.gob.ar/superintendencia-de-seguros" target="_blank" rel="noopener">SSN ↗</a><a href="https://www.argentina.gob.ar/srt" target="_blank" rel="noopener">SRT ↗</a><a href="https://tramitesadistancia.gob.ar" target="_blank" rel="noopener">Trámites a Distancia ↗</a><a href="https://www.boletinoficial.gob.ar" target="_blank" rel="noopener">Boletín Oficial ↗</a></div></div>
+    <p class="pro-note">¿Sos productor? Acá tenés la normativa que necesitás para la matrícula y la capacitación continuada. <a href="#cambios">Ver resoluciones →</a></p>
   </div>
 </section>
 
@@ -371,58 +389,33 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
       </article>
     </div>
     <h3 class="reso-h vid-h">Entrevistas seleccionadas</h3>
-    <div class="vid-grid">
+    <div class="vid-grid" id="entrevistas" data-max="2">
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/Zp8PhRxMJ38" title="Entrevista — Superintendente de Seguros de la Nación" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-reg">Regulación</span><h3>Habló el Superintendente de Seguros: reformas, solvencia y control</h3><p>El Dr. Guillermo Plate (SSN) analiza las reformas que vienen, las revocaciones de autorización, la solvencia del sistema y la lucha contra el fraude. — Canal El Seguro en Acción.</p></div>
+        <div class="vid-body"><span class="kick k-reg">Regulación</span><h3>Habló el Superintendente de Seguros: reformas, solvencia y control</h3><p>El Dr. Guillermo Plate (SSN) analiza las reformas que vienen, las revocaciones de autorización, la solvencia del sistema y la lucha contra el fraude. — Canal El Seguro y la Prevención.</p></div>
       </article>
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/u08tTfBRVko" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-inn">Innovación</span><h3>Innovación e inteligencia artificial en las aseguradoras</h3><p>Gustavo Bresba (DC Sistemas) analiza el grado real de innovación en el seguro argentino. — Canal El Seguro en Acción.</p></div>
+        <div class="vid-body"><span class="kick k-inn">Innovación</span><h3>Innovación e inteligencia artificial en las aseguradoras</h3><p>Gustavo Bresba (DC Sistemas) analiza el grado real de innovación en el seguro argentino. — Canal El Seguro y la Prevención.</p></div>
       </article>
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/evrLoLxGm7A" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-mer">Intermediación</span><h3>El nuevo rumbo de la intermediación y la asistencia</h3><p>Pablo Lühning (VisRed) y Mariano Buxdorf (Vaitty), con un repaso del Foro Nacional de Seguros de Córdoba. — Canal El Seguro en Acción.</p></div>
+        <div class="vid-body"><span class="kick k-mer">Intermediación</span><h3>El nuevo rumbo de la intermediación y la asistencia</h3><p>Pablo Lühning (VisRed) y Mariano Buxdorf (Vaitty), con un repaso del Foro Nacional de Seguros de Córdoba.</p></div>
       </article>
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/K-cDDxwAoVI" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-mer">Reaseguros</span><h3>Reaseguros, IA y los desafíos de la región</h3><p>María Sol Vélez (CEO de THB Regional) analiza el presente y futuro del reaseguro en Latinoamérica y el rol de la IA. — Canal El Seguro en Acción.</p></div>
+        <div class="vid-body"><span class="kick k-mer">Reaseguros</span><h3>Reaseguros, IA y los desafíos de la región</h3><p>María Sol Vélez (CEO de THB Regional) analiza el presente y futuro del reaseguro en Latinoamérica y el rol de la IA.</p></div>
       </article>
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/Hfw_L8mFUpY" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-inn">Tendencias</span><h3>Las cuatro fuerzas globales que están cambiando el riesgo</h3><p>Fabio Sarrico (Celent) explica las fuerzas que están modelando los riesgos y cómo el seguro se adapta a un entorno volátil. — Canal El Seguro en Acción.</p></div>
+        <div class="vid-body"><span class="kick k-inn">Tendencias</span><h3>Las cuatro fuerzas globales que están cambiando el riesgo</h3><p>Fabio Sarrico (Celent) explica las fuerzas que están modelando los riesgos y cómo el seguro se adapta a un entorno volátil.</p></div>
       </article>
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/_Uxwz4ZF1ow" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-reg">Corredores</span><h3>Riesgos corporativos, IA y nuevas generaciones</h3><p>Raúl Bessone (S&amp;C Brokers) habla de los riesgos corporativos, el impacto de la IA y el recambio generacional en el sector. — Canal El Seguro en Acción.</p></div>
+        <div class="vid-body"><span class="kick k-reg">Corredores</span><h3>Riesgos corporativos, IA y nuevas generaciones</h3><p>Raúl Bessone (S&amp;C Brokers) habla de los riesgos corporativos, el impacto de la IA y el recambio generacional en el sector.</p></div>
       </article>
     </div>
-    <p class="vid-note">Los videos se reproducen desde YouTube, así cada canal conserva las vistas y el crédito. Las entrevistas seleccionadas son del canal El Seguro en Acción (julio de 2026).</p>
-  </div>
-</section>
-
-<!-- 5) CAMBIOS Y NORMAS -->
-<section class="section reveal" id="cambios">
-  <div class="wrap">
-    <div class="sec-bar"><div><span class="lbl">Qué cambia en seguros</span><h2 class="disp">Cambios y normas</h2><p>Las resoluciones de la SSN y la SRT, explicadas en simple.</p></div></div>
-    <div class="org">
-      <div class="org-card"><span class="org-badge">● SSN</span><h3 class="disp">Superintendencia de Seguros de la Nación</h3><p>Autoriza y controla a las compañías de seguros y reaseguros, vela por su solvencia y protege a los asegurados. Marco: Ley 20.091.</p><div class="org-meta"><span>Ley 20.091</span><a href="https://www.argentina.gob.ar/superintendencia-de-seguros" target="_blank" rel="noopener">Sitio oficial ↗</a><span>0800-666-8400</span></div></div>
-      <div class="org-card"><span class="org-badge srt">● SRT</span><h3 class="disp">Superintendencia de Riesgos del Trabajo</h3><p>Entidad autárquica que supervisa a las ART y a los empleadores autoasegurados, administra las comisiones médicas e impulsa la prevención. Marco: leyes 24.557, 26.773 y 27.348.</p><div class="org-meta"><span>Ley 24.557</span><a href="https://www.argentina.gob.ar/srt" target="_blank" rel="noopener">Sitio oficial ↗</a></div></div>
-    </div>
-    <div class="reso-filters"><button class="rfilter active" data-org="all">Todas</button><button class="rfilter" data-org="ssn">SSN</button><button class="rfilter" data-org="srt">SRT</button></div>
-    <h3 class="reso-h" id="resoAutoH" hidden>Últimas novedades</h3>
-    <div class="reso" id="resoAuto"></div>
-    <h3 class="reso-h">Resoluciones clave, explicadas</h3>
-    <div class="reso" id="resoList">
-      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 269/2026</b><p>Deroga reservas técnicas (caución ambiental y desvíos de siniestralidad).</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-avanza-en-la-desregulacion-del-marco-normativo-asegurador" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 258/2026</b><p>Habilita los seguros de salud con cobertura prestacional.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-habilita-la-comercializacion-de-seguros-de-salud-con-cobertura-prestacional" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 8/2026</b><p>Protocolo de Prestaciones en Salud Mental, obligatorio para las ART.</p><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/338015/20260130" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 7/2026</b><p>Nuevo protocolo para valorar el daño corporal y la incapacidad.</p><a href="https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-7-2026-422829/texto" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 464/2025</b><p>Reforma del SIEP: pólizas informadas dentro de las 24 horas.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-moderniza-el-sistema-informativo-de-emision-de-polizas" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 26/2026</b><p>Actualiza el importe vinculado al Haber Mínimo Garantizado.</p><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/342727/20260603" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-    </div>
-    <div class="quick"><h4>Accesos oficiales</h4><div class="quick-links"><a href="https://www.argentina.gob.ar/superintendencia-de-seguros" target="_blank" rel="noopener">SSN ↗</a><a href="https://www.argentina.gob.ar/srt" target="_blank" rel="noopener">SRT ↗</a><a href="https://tramitesadistancia.gob.ar" target="_blank" rel="noopener">Trámites a Distancia ↗</a><a href="https://www.boletinoficial.gob.ar" target="_blank" rel="noopener">Boletín Oficial ↗</a></div></div>
-    <p class="pro-note">¿Sos productor? Acá tenés la normativa que necesitás para la matrícula y la capacitación continuada. <a href="#cambios">Ver resoluciones →</a></p>
+    <p class="vid-note">Los videos se reproducen desde YouTube, así cada canal conserva las vistas y el crédito. El nombre del canal figura arriba de cada video.</p>
   </div>
 </section>
 
@@ -440,25 +433,29 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
         <div class="rrow"><span class="rnum">5</span><span class="rname">San Cristóbal</span><span class="rbar"><i style="width:51%"></i></span><span class="rpct">6,1%</span></div>
       </div>
       <div class="rank-card">
-        <div class="rh"><div class="ric b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5.5 6.2V11c0 4.3 2.8 7.2 6.5 8.5 3.7-1.3 6.5-4.2 6.5-8.5V6.2z"/><path d="m9.4 11.6 1.8 1.8 3.4-3.6"/></svg></div><div><h3 class="disp">ART</h3><small>Riesgos del trabajo · por primaje</small></div></div>
-        <div class="rrow b"><span class="rnum">1</span><span class="rname">Prevención ART</span><span class="rbar"><i style="width:100%"></i></span><span class="rpct">1º</span></div>
-        <div class="rrow b"><span class="rnum">2</span><span class="rname">Provincia ART</span><span class="rbar"><i style="width:82%"></i></span><span class="rpct">2º</span></div>
-        <div class="rrow b"><span class="rnum">3</span><span class="rname">Experta ART</span><span class="rbar"><i style="width:46%"></i></span><span class="rpct">3º</span></div>
-        <div class="rrow b"><span class="rnum">4</span><span class="rname">Asociart ART</span><span class="rbar"><i style="width:42%"></i></span><span class="rpct">4º</span></div>
-        <div class="rrow b"><span class="rnum">5</span><span class="rname">La Segunda ART</span><span class="rbar"><i style="width:39%"></i></span><span class="rpct">5º</span></div>
+        <div class="rh"><div class="ric b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5.5 6.2V11c0 4.3 2.8 7.2 6.5 8.5 3.7-1.3 6.5-4.2 6.5-8.5V6.2z"/><path d="m9.4 11.6 1.8 1.8 3.4-3.6"/></svg></div><div><h3 class="disp">ART</h3><small>Riesgos del trabajo · posición por primaje</small></div></div>
+        <div class="rrow b"><span class="rnum">1</span><span class="rname">Prevención ART</span></div>
+        <div class="rrow b"><span class="rnum">2</span><span class="rname">Provincia ART</span></div>
+        <div class="rrow b"><span class="rnum">3</span><span class="rname">Experta ART</span></div>
+        <div class="rrow b"><span class="rnum">4</span><span class="rname">Asociart ART</span></div>
+        <div class="rrow b"><span class="rnum">5</span><span class="rname">La Segunda ART</span></div>
       </div>
     </div>
     <p class="rank-note">Elaborado sobre datos de la SSN (producción 2025). Última revisión: julio de 2026.</p>
   </div>
 </section>
 
-<!-- 7) EVENTOS -->
-<section class="section ev-sec reveal" id="eventos">
+<!-- 7) EVENTOS
+     Esta sección se muestra sola cuando hay al menos un evento próximo.
+     Para sumar uno: copiá un <article class="ev" …> completo, cambiá los textos
+     y poné la fecha en data-fecha con el formato AAAA-MM-DD.
+     Cuando la fecha pasa, el evento deja de verse. -->
+<section class="section ev-sec reveal" id="eventos" hidden>
   <div class="glow c"></div>
   <div class="wrap">
-    <div class="sec-bar"><div><span class="lbl">Cobertura</span><h2 class="disp">Eventos del sector</h2><p>Congresos, foros y encuentros que marcan la agenda del seguro. Última revisión: julio de 2026.</p></div></div>
+    <div class="sec-bar"><div><span class="lbl">Agenda</span><h2 class="disp">Eventos del sector</h2><p>Congresos, foros y encuentros que marcan la agenda del seguro.</p></div></div>
     <div class="ev-grid">
-      <article class="ev"><div class="ev-top"><div class="ev-date">28<br>MAY</div><span class="ev-tag">Congreso</span></div><div class="ev-body"><h3>11º Congreso Regional de Seguros</h3><span class="ev-place">◆ Paraná, Entre Ríos</span><p>El superintendente Guillermo Plate cerró el encuentro hablando de “supervisión en tiempos de cambio y desregulación” ante todo el sector.</p><a class="ev-link" href="https://www.argentina.gob.ar/noticias/la-ssn-en-el-11deg-congreso-regional-de-seguros-2026-2" target="_blank" rel="noopener">Ver cobertura →</a></div></article>
+      <article class="ev" data-fecha="2026-05-28"><div class="ev-top"><div class="ev-date">28<br>MAY</div><span class="ev-tag">Congreso</span></div><div class="ev-body"><h3>11º Congreso Regional de Seguros</h3><span class="ev-place">◆ Paraná, Entre Ríos</span><p>El superintendente Guillermo Plate cerró el encuentro hablando de “supervisión en tiempos de cambio y desregulación” ante todo el sector.</p><a class="ev-link" href="https://www.argentina.gob.ar/noticias/la-ssn-en-el-11deg-congreso-regional-de-seguros-2026-2" target="_blank" rel="noopener">Ver cobertura →</a></div></article>
       <article class="ev"><div class="ev-top"><div class="ev-date">2026</div><span class="ev-tag">Foro</span></div><div class="ev-body"><h3>Foro Nacional del Seguro</h3><span class="ev-place">◆ Córdoba</span><p>Bajo la premisa “desregular no es desproteger”, el mercado debatió el futuro de la actividad y su rol en la economía.</p><a class="ev-link" href="https://www.youtube.com/watch?v=evrLoLxGm7A" target="_blank" rel="noopener">Ver cobertura →</a></div></article>
       <article class="ev"><div class="ev-top"><div class="ev-date">2025</div><span class="ev-tag">Encuentro</span></div><div class="ev-body"><h3>Descubriendo pólizas y oportunidades</h3><span class="ev-place">◆ Organiza Todo Riesgo</span><p>Un encuentro para productores y compañías enfocado en nuevas coberturas y oportunidades, que concluyó con gran convocatoria.</p><a class="ev-link" href="https://todoriesgo.com.ar/" target="_blank" rel="noopener">Ver cobertura →</a></div></article>
     </div>
@@ -487,13 +484,13 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
           <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lgF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D91"/><stop offset="0.55" stop-color="#1E5AB8"/><stop offset="1" stop-color="#2E6BD6"/></linearGradient></defs><rect x="2" y="2" width="36" height="36" rx="11" fill="url(#lgF)"/><path d="M20 8.5 L29.5 12 V19.5 c0 6.2-4.2 9.8-9.5 11.8 c-5.3-2-9.5-5.6-9.5-11.8 V12 Z" fill="none" stroke="#fff" stroke-width="2.1" stroke-linejoin="round" opacity="0.95"/><path d="M14 19.5 h2.6 l1.5-3.4 2.4 6 1.4-2.6 h2.6" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span class="logo-tx">En modo seguro<small>Mercado asegurador</small></span>
         </div>
-        <p class="f-desc">El portal de noticias del mercado asegurador argentino. Noticias, seguros en simple, videos, cambios y datos.</p>
+        <p class="f-desc">El portal de noticias del mercado asegurador argentino. Noticias, normas, entrevistas y datos.</p>
       </div>
-      <div><h5>Secciones</h5><ul><li><a href="#noticias">Noticias</a></li><li><a href="#cambios">Cambios y normas</a></li><li><a href="#eventos">Eventos</a></li></ul></div>
+      <div><h5>Secciones</h5><ul><li><a href="#noticias">Noticias</a></li><li><a href="#cambios">Cambios y normas</a></li><li data-ev hidden><a href="#eventos">Eventos</a></li></ul></div>
       <div><h5>Organismos</h5><ul><li><a href="https://www.argentina.gob.ar/superintendencia-de-seguros" target="_blank" rel="noopener">SSN</a></li><li><a href="https://www.argentina.gob.ar/srt" target="_blank" rel="noopener">SRT</a></li><li><a href="https://www.boletinoficial.gob.ar" target="_blank" rel="noopener">Boletín Oficial</a></li></ul></div>
       <div><h5>Más</h5><ul><li><a href="#videos">Videos</a></li><li><a href="#rankings">Rankings</a></li><li><a href="#newsletter">Newsletter</a></li></ul></div>
     </div>
-    <div class="foot-bottom"><span>© 2026 En modo seguro. Portal demostrativo.</span><span>Noticias y datos de fuentes públicas del mercado; pueden requerir verificación.</span></div>
+    <div class="foot-bottom"><span>© 2026 En modo seguro.</span><span>Noticias y datos de fuentes públicas del mercado; pueden requerir verificación.</span></div>
   </div>
 </footer>
 
@@ -511,8 +508,31 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;',
 /* Filtro de resoluciones */
 document.querySelectorAll('.rfilter').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.rfilter').forEach(x=>x.classList.remove('active'));b.classList.add('active');
-  const o=b.dataset.org;document.querySelectorAll('#resoAuto .reso-item,#resoList .reso-item').forEach(it=>{it.style.display=(o==='all'||it.dataset.org===o)?'':'none';});
+  limitar('resoAuto');limitar('resoList');
 }));
+/* "Ver más": cada lista muestra los primeros data-max elementos y un botón para abrir el resto */
+function limitar(id){
+  const cont=document.getElementById(id);if(!cont)return;
+  const max=+cont.dataset.max,abierta=cont.dataset.abierta==='1';
+  const act=document.querySelector('.rfilter.active'),org=cont.classList.contains('reso')&&act?act.dataset.org:'all';
+  const van=[...cont.children].filter(it=>{const ok=org==='all'||it.dataset.org===org;it.hidden=!ok;return ok;});
+  van.forEach((it,i)=>{it.hidden=!abierta&&i>=max;});
+  let caja=cont.nextElementSibling;
+  if(!caja||!caja.classList.contains('mas')){
+    caja=document.createElement('div');caja.className='mas';caja.innerHTML='<button type="button" class="btn btn-mas"></button>';cont.after(caja);
+    caja.firstChild.addEventListener('click',()=>{const cerrar=cont.dataset.abierta==='1';cont.dataset.abierta=cerrar?'':'1';limitar(id);if(cerrar)cont.scrollIntoView({block:'center'});});
+  }
+  caja.hidden=van.length<=max;
+  caja.firstChild.textContent=abierta?'Ver menos':'Ver más ('+(van.length-max)+')';
+  caja.firstChild.setAttribute('aria-expanded',abierta);
+}
+limitar('resoList');limitar('entrevistas');
+/* Eventos: muestra solo los que todavía no pasaron; sin próximos, la sección no aparece */
+(function(){
+  const hoy=new Date().toLocaleDateString('en-CA',{timeZone:'America/Argentina/Buenos_Aires'});let hay=false;
+  document.querySelectorAll('#eventos .ev').forEach(ev=>{const ok=(ev.dataset.fecha||'')>=hoy;ev.hidden=!ok;hay=hay||ok;});
+  document.getElementById('eventos').hidden=!hay;document.querySelectorAll('[data-ev]').forEach(x=>{x.hidden=!hay;});
+})();
 /* Newsletter → MailerLite (envío real) */
 (function(){
   var form=document.getElementById('nlForm');if(!form)return;
@@ -556,37 +576,13 @@ const SEED=[
 const M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 function fmt(d){if(!d)return'';const p=d.split('-');if(p.length<3)return d;return parseInt(p[2],10)+' '+(M[parseInt(p[1],10)-1]||'');}
 function cc(c){return c==='Regulación'?'k-reg':c==='Innovación'?'k-inn':'k-mer';}
-const PHIC={
-  reg:'<svg class="ph-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5 12 4l8 5.5"/><path d="M5 10v8h14v-8"/><path d="M9 18v-5h6v5"/></svg>',
-  srt:'<svg class="ph-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 5.5 6.2V11c0 4.3 2.8 7.2 6.5 8.5 3.7-1.3 6.5-4.2 6.5-8.5V6.2z"/><path d="m9.3 11.7 1.8 1.8 3.6-3.8"/></svg>',
-  inn:'<svg class="ph-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13h6l-1 8 8-10h-6z"/></svg>',
-  mer:'<svg class="ph-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 3.5-4 3 2.5L20 7"/></svg>'
-};
-function phKind(n){const f=(n.fuente||'').toUpperCase(),c=n.categoria||'';if(/SSN|SUPERINTENDENCIA DE SEGUROS/.test(f)||c==='Regulación')return'reg';if(/SRT|RIESGOS DEL TRABAJO/.test(f))return'srt';if(c==='Innovación')return'inn';return'mer';}
-/* ---- Logos (archivos en la carpeta logos/). Fondo claro u oscuro por logo. ---- */
-const LOGO_BG={'100_seguro':'light','adeaa':'dark','asociart_art':'light','avira':'light','el_seguro_en_accion':'light','experta_art':'light','grupo_san_cristobal':'light','la_segunda_seguros':'light','mapfre_argentina':'light','mercado_y_seguros':'light','nacion_seguros':'light','nbs':'dark','prevencion_art':'light','providencia_seguros':'light','revista_estrategas':'light','revista_todo_riesgo':'light','san_cristobal_seguros':'light','serena_art':'dark','srt':'dark','ssn':'dark','tiempo_de_seguros':'light','triunfo_seguros':'dark','uart':'light'};
-const SUBJECT_RX=[['ssn',/\bssn\b|superintendencia de seguros/],['srt',/\bsrt\b|riesgos del trabajo/],['adeaa',/\badeaa\b/],['avira',/\bavira\b/],['uart',/\buart\b/],['asociart_art',/\basociart\b/],['grupo_san_cristobal',/grupo san crist[oó]bal/],['san_cristobal_seguros',/san crist[oó]bal/],['providencia_seguros',/providencia/],['prevencion_art',/prevenci[oó]n/],['experta_art',/\bexperta\b/],['la_segunda_seguros',/la segunda/],['nacion_seguros',/naci[oó]n seguros/],['mapfre_argentina',/\bmapfre\b/],['serena_art',/\bserena\b/],['triunfo_seguros',/\btriunfo\b/]];
-const SOURCE_MAP={'mercado_y_seguros':['mercado y seguros','mercados y seguros'],'100_seguro':['100% seguro','100 seguro','100seguro'],'el_seguro_en_accion':['el seguro en acci'],'nbs':['nbs'],'revista_todo_riesgo':['todo riesgo'],'revista_estrategas':['estrategas'],'tiempo_de_seguros':['tiempo de seguros']};
-function logoFor(n){
-  const t=((n.titulo||'')+' '+(n.fuente||'')).toLowerCase();
-  for(const par of SUBJECT_RX){if(par[1].test(t))return par[0];}
-  const f=(n.fuente||'').toLowerCase();
-  for(const slug in SOURCE_MAP){if(SOURCE_MAP[slug].some(x=>f.includes(x)))return slug;}
-  return null;
-}
-function renderNews(list){
-  const grid=document.getElementById('newsGrid');
-  grid.innerHTML=list.slice(0,8).map(n=>{
+function renderNews(list,destacadas){
+  const grid=document.getElementById('newsGrid'),arriba=new Set((destacadas||[]).map(n=>n.titulo));
+  grid.innerHTML=list.filter(n=>!arriba.has(n.titulo)).map(n=>{
     const tl=n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.titulo)+'</a>':esc(n.titulo);
-    const hasImg=n.imagen&&/^https?:\/\//i.test(n.imagen);
-    let imgEl;
-    if(hasImg){imgEl='<div class="ncard-img" data-img="'+esc(n.imagen)+'"></div>';}
-    else{const lg=logoFor(n);
-      if(lg){imgEl='<div class="ncard-img logo '+(LOGO_BG[lg]||'light')+'"><img src="logos/'+lg+'.png" alt="" loading="lazy" onerror="this.onerror=null;this.src=&#39;logos/logos/'+lg+'.png&#39;"></div>';}
-      else{const k=phKind(n);imgEl='<div class="ncard-img ph ph-'+k+'">'+PHIC[k]+'<span class="ph-src">'+esc(n.fuente||'Noticias')+'</span></div>';}}
-    return '<article class="ncard">'+imgEl+'<div class="ncard-body"><span class="kick '+cc(n.categoria)+'">'+esc(n.categoria||'Mercado')+'</span><h4>'+tl+'</h4><div class="nm">'+esc(n.fuente||'')+(n.fecha?' · '+esc(fmt(n.fecha)):'')+'</div></div></article>';
+    return '<article class="nitem"><div class="nmeta"><span class="kick '+cc(n.categoria)+'">'+esc(n.categoria||'Mercado')+'</span><span>'+esc(n.fuente||'')+(n.fecha?' · '+esc(fmt(n.fecha)):'')+'</span></div><h3>'+tl+'</h3></article>';
   }).join('');
-  grid.querySelectorAll('.ncard-img[data-img]').forEach(el=>{el.style.backgroundImage='url("'+el.dataset.img.replace(/"/g,'')+'")';});
+  limitar('newsGrid');
   const tk=document.getElementById('ticker');
   tk.innerHTML=list.concat(list).map(n=>'<span class="ticker-it">'+esc(n.titulo)+'</span>').join('');
   window.__tickSpeed=()=>{if(!tk.scrollWidth)return;const spd=window.matchMedia('(max-width:560px)').matches?26:44;tk.style.animationDuration=Math.max(30,Math.round((tk.scrollWidth/2)/spd))+'s';};
@@ -609,7 +605,7 @@ function renderNormas(list){
     const o=n.organismo==='srt'?'srt':'ssn';
     return '<div class="reso-item" data-org="'+o+'"><span class="reso-badge '+o+'">'+o.toUpperCase()+'</span><div class="reso-txt"><b>'+esc(n.titulo)+'</b><p>'+esc(n.fuente||'')+(n.fecha?' · '+esc(fmt(n.fecha)):'')+'</p>'+(n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">Leer la nota ↗</a>':'')+'</div></div>';
   }).join('');
-  const act=document.querySelector('.rfilter.active');if(act&&act.dataset.org!=='all')act.click();
+  limitar('resoAuto');
 }
 /* Canal Digital de Informe Operadores: el motor trae la lista de videos */
 function renderVideos(ids){
@@ -625,10 +621,10 @@ async function loadNews(){
     const items=(data.noticias||[]).filter(x=>x.titulo);if(!items.length)throw 0;
     let cuando='';
     if(data.actualizado){const d=new Date(data.actualizado);if(!isNaN(d.getTime())){const z={timeZone:'America/Argentina/Buenos_Aires'};cuando=d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'short'},z))+' '+d.toLocaleTimeString('es-AR',Object.assign({hour:'2-digit',minute:'2-digit'},z));}}
-    renderNews(items);renderDestacadas(data.destacadas);renderNormas(data.normas);renderVideos(data.videos);setStatus('live',cuando);
-  }catch(e){renderNews(SEED);setStatus('seed');}
+    renderNews(items,data.destacadas);renderDestacadas(data.destacadas);renderNormas(data.normas);renderVideos(data.videos);setStatus('live',cuando);
+  }catch(e){renderDestacadas(null);renderNews(SEED);setStatus('seed');}
 }
-renderNews(SEED);loadNews();
+loadNews();
 </script>
 </body>
 </html>
