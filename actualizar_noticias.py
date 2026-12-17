@@ -130,6 +130,32 @@ ACCION_NORMATIVA = re.compile(
     r"|proh[ií]b|revoc|inhib|mult[aó]|sancion|d[eé]ficit|cronograma|obligatori", re.I)
 
 
+# Eventos sociales: se publican, pero nunca como "lo más importante"
+EVENTO_SOCIAL = re.compile(
+    r"c[oó]ctel|brindis|\bpolo\b|triple corona|premio|premiac|galard|distinci[oó]n"
+    r"|aniversario|agasaj|festej|homenaje|santa misa|torneo|sorteo"
+    r"|\bcelebr(a|an|[oó]|aron|aci[oó]n)\b|cumple \d+|(cierre|fin) de a[ñn]o"
+    r"|d[ií]a del (seguro|productor)", re.I)
+
+# Página de Informe Operadores con los videos de su Canal Digital
+CANAL_DIGITAL = "https://informeoperadores.com.ar/canal-digital/"
+MAX_VIDEOS = 12
+
+
+def leer_videos(anteriores: list) -> list:
+    """Códigos de YouTube publicados en el Canal Digital de Informe Operadores.
+    Si la página no responde, se conservan los que ya estaban."""
+    try:
+        pagina = _bajar(CANAL_DIGITAL).decode("utf-8", "ignore")
+    except Exception as ex:
+        print(f"[ERROR] Canal Digital: {ex}", file=sys.stderr)
+        return anteriores
+    ids = re.findall(r"youtube(?:-nocookie)?\.com/embed/([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])", pagina)
+    ids = list(dict.fromkeys(ids))[:MAX_VIDEOS]
+    print(f"[OK]    Canal Digital: {len(ids)} videos")
+    return ids or anteriores
+
+
 def es_del_seguro(item: dict) -> bool:
     """True si la nota habla de seguros y tiene un título de verdad (no '824')."""
     titulo = item["titulo"]
@@ -207,7 +233,8 @@ def elegir_destacadas(noticias: list) -> list:
         return []
     desde = (datetime.date.fromisoformat(max(fechas))
              - datetime.timedelta(days=DIAS_DESTACADAS - 1)).isoformat()
-    candidatas = [n for n in noticias if n["fecha"] >= desde and n["resumen"]]
+    candidatas = [n for n in noticias if n["fecha"] >= desde and n["resumen"]
+                  and not EVENTO_SOCIAL.search(n["titulo"])]
     candidatas.sort(key=lambda n: (puntaje(n), n["fecha"]), reverse=True)
     elegidas = []
     for n in candidatas:
@@ -435,7 +462,9 @@ def main():
     # Ordenar por fecha y, dentro del mismo día, por importancia
     unicas.sort(key=lambda x: (x["fecha"] or "0000-00-00", puntaje(x)), reverse=True)
     destacadas = elegir_destacadas(unicas)
-    normas = juntar_normas(unicas, leer_anterior().get("normas", []))
+    anterior = leer_anterior()
+    normas = juntar_normas(unicas, anterior.get("normas", []))
+    videos = leer_videos(anterior.get("videos", []))
     unicas = unicas[:MAX_NOTICIAS]
 
     # Hora de Argentina (UTC-3), aunque el robot corra en un servidor de otra zona
@@ -445,6 +474,7 @@ def main():
         "total": len(unicas),
         "destacadas": destacadas,
         "normas": normas,
+        "videos": videos,
         "noticias": unicas,
     }
     with open(SALIDA, "w", encoding="utf-8") as fp:

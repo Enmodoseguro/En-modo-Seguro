@@ -220,6 +220,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .rpct{font-size:13px;font-weight:700;color:var(--text);width:46px;text-align:right;flex:none;font-family:var(--display);}
 .rank-note{text-align:center;font-size:12.5px;color:var(--muted);margin-top:22px;}
 
+.vid-h{font-size:18px;}.vid-h:not(:first-of-type){margin-top:34px;}.vid-link{color:var(--brand-ink);font-weight:700;white-space:nowrap;}
 .reso-h{font-size:16px;font-weight:800;margin:22px 0 12px;}
 .feat-card h3 a{color:inherit;text-decoration:none;}.feat-card h3 a:hover{text-decoration:underline;}
 /* NEWSLETTER */
@@ -358,6 +359,18 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 <section class="section reveal" id="videos">
   <div class="wrap">
     <div class="sec-bar"><div><span class="lbl">En cámara</span><h2 class="disp">Videos y entrevistas</h2><p>Las voces del sector, en sus propias palabras.</p></div></div>
+    <h3 class="reso-h vid-h">Canales del sector</h3>
+    <div class="vid-grid">
+      <article class="vid">
+        <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUr5nDBSuvL4NMTDxBHKuiCg" title="Canal El Seguro y la Prevención" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <div class="vid-body"><span class="kick k-reg">Canal</span><h3>El Seguro y la Prevención</h3><p>Los videos del canal, reproducidos desde YouTube. <a class="vid-link" href="https://www.youtube.com/@elseguroylaprevencion/videos" target="_blank" rel="noopener">Ver el canal completo ↗</a></p></div>
+      </article>
+      <article class="vid">
+        <div class="vid-frame"><iframe id="vidOperadores" src="https://www.youtube-nocookie.com/embed/VUxriBUcuOA?playlist=M5MNb1ayNDo,xd5Sj91fB8g,8QKgAPI0KcQ,CDCgoTpgKFo,9lRz8mJIzqU,2hDYrGLITTc,KYifvV_oDwo,N7OAIezR8sY,sB21wDSd2qM,85cpB7Q56GA,NnzyG0msD0Y" title="Canal Digital de Informe Operadores de Mercado" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <div class="vid-body"><span class="kick k-mer">Canal</span><h3>Informe Operadores de Mercado</h3><p>Las entrevistas de su Canal Digital, reproducidas desde YouTube. <a class="vid-link" href="https://informeoperadores.com.ar/canal-digital/" target="_blank" rel="noopener">Ver el canal completo ↗</a></p></div>
+      </article>
+    </div>
+    <h3 class="reso-h vid-h">Entrevistas seleccionadas</h3>
     <div class="vid-grid">
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/Zp8PhRxMJ38" title="Entrevista — Superintendente de Seguros de la Nación" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
@@ -384,7 +397,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
         <div class="vid-body"><span class="kick k-reg">Corredores</span><h3>Riesgos corporativos, IA y nuevas generaciones</h3><p>Raúl Bessone (S&amp;C Brokers) habla de los riesgos corporativos, el impacto de la IA y el recambio generacional en el sector. — Canal El Seguro en Acción.</p></div>
       </article>
     </div>
-    <p class="vid-note">Los videos se reproducen desde YouTube, así el canal original conserva las vistas y el crédito. Son entrevistas del canal El Seguro en Acción. Selección de julio de 2026.</p>
+    <p class="vid-note">Los videos se reproducen desde YouTube, así cada canal conserva las vistas y el crédito. Las entrevistas seleccionadas son del canal El Seguro en Acción (julio de 2026).</p>
   </div>
 </section>
 
@@ -598,6 +611,11 @@ function renderNormas(list){
   }).join('');
   const act=document.querySelector('.rfilter.active');if(act&&act.dataset.org!=='all')act.click();
 }
+/* Canal Digital de Informe Operadores: el motor trae la lista de videos */
+function renderVideos(ids){
+  ids=(ids||[]).filter(x=>/^[\w-]{11}$/.test(x));const f=document.getElementById('vidOperadores');if(!f||!ids.length)return;
+  const u='https://www.youtube-nocookie.com/embed/'+ids[0]+(ids.length>1?'?playlist='+ids.slice(1).join(','):'');if(f.getAttribute('src')!==u)f.src=u;
+}
 function setStatus(s,cuando){const el=document.getElementById('newsStatus');if(s==='loading')el.innerHTML='<span class="nspin"></span> Buscando novedades…';else if(s==='live')el.innerHTML='<span class="ndot live"></span> Actualizado'+(cuando?(' · '+cuando):'');else el.innerHTML='<span class="ndot amber"></span> Últimas novedades';}
 async function loadNews(){
   setStatus('loading');
@@ -607,7 +625,7 @@ async function loadNews(){
     const items=(data.noticias||[]).filter(x=>x.titulo);if(!items.length)throw 0;
     let cuando='';
     if(data.actualizado){const d=new Date(data.actualizado);if(!isNaN(d.getTime())){const z={timeZone:'America/Argentina/Buenos_Aires'};cuando=d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'short'},z))+' '+d.toLocaleTimeString('es-AR',Object.assign({hour:'2-digit',minute:'2-digit'},z));}}
-    renderNews(items);renderDestacadas(data.destacadas);renderNormas(data.normas);setStatus('live',cuando);
+    renderNews(items);renderDestacadas(data.destacadas);renderNormas(data.normas);renderVideos(data.videos);setStatus('live',cuando);
   }catch(e){renderNews(SEED);setStatus('seed');}
 }
 renderNews(SEED);loadNews();

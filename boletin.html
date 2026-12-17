@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Boletín del día · En modo seguro</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;background:#F4F6FB;color:#333;line-height:1.55;font-size:16px;}
+header{background:#08152E;color:#fff;padding:18px 24px;font-weight:700;}
+main{max-width:1120px;margin:0 auto;padding:28px 24px 60px;display:grid;grid-template-columns:360px 1fr;gap:28px;align-items:start;}
+h1{font-size:24px;line-height:1.2;margin-bottom:6px;color:#08152E;}
+h2{font-size:16px;margin:24px 0 8px;color:#08152E;}
+.estado{font-size:14px;color:#586074;}
+.estado.mal{color:#9A3412;background:#FFF1E0;border:1px solid #FFD199;border-radius:10px;padding:10px 12px;margin-top:8px;}
+input{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid #CBD9F0;border-radius:10px;background:#fff;color:#333;}
+button{width:100%;font:inherit;font-weight:700;font-size:15px;border:0;border-radius:100px;min-height:46px;padding:10px 18px;margin-top:10px;cursor:pointer;background:#FF8C00;color:#08152E;}
+button.sec{background:#0B3D91;color:#fff;}
+button:focus-visible,input:focus-visible{outline:3px solid #1E5AB8;outline-offset:2px;}
+.ayuda{font-size:13.5px;color:#586074;margin-top:8px;}
+iframe{width:100%;height:900px;border:1px solid #E4E8F1;border-radius:14px;background:#fff;}
+@media(max-width:860px){main{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header>En modo seguro · Boletín del día</header>
+<main>
+  <div>
+    <h1>Tu boletín está listo</h1>
+    <p class="estado" id="estado">Buscando las noticias…</p>
+    <h2>1. Asunto</h2>
+    <input id="asunto" aria-label="Asunto del correo">
+    <button class="sec" id="bAsunto" type="button">Copiar asunto</button>
+    <h2>2. Contenido</h2>
+    <button id="bCodigo" type="button">Copiar código HTML</button>
+    <p class="ayuda">Para pegar en MailerLite, en el editor de HTML personalizado.</p>
+    <button class="sec" id="bFormato" type="button">Copiar con formato</button>
+    <p class="ayuda">Alternativa: para pegar dentro de un bloque de texto del editor común. Dejá el pie de página que trae MailerLite.</p>
+  </div>
+  <iframe id="vista" title="Vista previa del boletín" sandbox="allow-popups"></iframe>
+</main>
+<script>
+const WEB='https://enmodoseguro.github.io/En-modo-Seguro/';
+const MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//i.test(u||'')?esc(u):WEB;
+const dia=f=>{const p=(f||'').split('-');return p.length===3?parseInt(p[2],10)+' de '+MESES[p[1]-1]:'';};
+const F="font-family:Montserrat,Arial,Helvetica,sans-serif;";
+let codigo='',conFormato='';
+
+function nota(n,grande){
+  return '<tr><td style="'+F+'padding:'+(grande?'18px 0':'13px 0')+';border-bottom:1px solid #E4E8F1;">'
+    +'<a href="'+url(n.url)+'" style="color:#0B3D91;text-decoration:none;font-weight:bold;font-size:'+(grande?'18px':'15px')+';line-height:1.35;">'+esc(n.titulo)+'</a>'
+    +(grande&&n.resumen?'<p style="margin:7px 0 0;color:#333333;font-size:15px;line-height:1.55;">'+esc(n.resumen)+'</p>':'')
+    +'<p style="margin:6px 0 0;color:#586074;font-size:13px;">'+esc(n.fuente)+(n.fecha?' · '+dia(n.fecha):'')+'</p></td></tr>';
+}
+function bloque(titulo,lista,grande){
+  if(!lista.length)return'';
+  return '<tr><td style="'+F+'padding:26px 0 2px;font-size:20px;font-weight:bold;color:#08152E;">'+titulo+'</td></tr>'+lista.map(n=>nota(n,grande)).join('');
+}
+function armar(d,fecha){
+  const dest=d.destacadas||[],usadas=new Set(dest.map(n=>n.titulo));
+  const limite=new Date(fecha+'T12:00:00Z');limite.setUTCDate(limite.getUTCDate()-3);
+  const desde=limite.toISOString().slice(0,10);
+  const normas=(d.normas||[]).filter(n=>n.fecha>=desde&&!usadas.has(n.titulo)).slice(0,4);
+  normas.forEach(n=>usadas.add(n.titulo));
+  const mas=(d.noticias||[]).filter(n=>!usadas.has(n.titulo)).slice(0,6);
+  const cuerpo=bloque('Lo más importante',dest,true)+bloque('SSN y SRT',normas,false)+bloque('Más noticias',mas,false);
+  const boton='<tr><td align="center" style="padding:28px 0 6px;"><a href="'+WEB+'" style="'+F+'display:inline-block;background:#FF8C00;color:#08152E;font-weight:bold;font-size:15px;text-decoration:none;padding:14px 26px;border-radius:30px;">Ver todas las noticias</a></td></tr>';
+  const tabla='<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">'+cuerpo+boton+'</table>';
+  conFormato=tabla;
+  codigo='<!DOCTYPE html>\n<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>En modo seguro</title></head>'
+    +'<body style="margin:0;padding:0;background:#F4F6FB;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F4F6FB;"><tr><td align="center" style="padding:24px 12px;">'
+    +'<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;">'
+    +'<tr><td style="'+F+'background:#08152E;padding:26px 28px;"><span style="color:#FFFFFF;font-size:24px;font-weight:bold;">En modo seguro</span><br><span style="color:#FF8C00;font-size:14px;font-weight:bold;">Noticias del mercado asegurador · '+dia(fecha)+'</span></td></tr>'
+    +'<tr><td style="padding:4px 28px 30px;">'+tabla+'</td></tr>'
+    +'<tr><td style="'+F+'background:#F4F6FB;padding:20px 28px;color:#586074;font-size:12px;line-height:1.6;text-align:center;">Recibís este correo porque te suscribiste en <a href="'+WEB+'" style="color:#0B3D91;">En modo seguro</a>.<br><a href="{$unsubscribe}" style="color:#0B3D91;">Darme de baja</a></td></tr>'
+    +'</table></td></tr></table></body></html>';
+  $('asunto').value='Seguros, '+dia(fecha)+(dest[0]?': '+dest[0].titulo:'');
+  $('vista').srcdoc=codigo.replace('<head>','<head><base target="_blank">');
+}
+async function copiar(btn,hacer){
+  const t=btn.textContent;
+  try{await hacer();btn.textContent='¡Copiado!';}catch(e){btn.textContent='No se pudo copiar';}
+  setTimeout(()=>{btn.textContent=t;},1800);
+}
+$('bAsunto').onclick=e=>copiar(e.target,()=>navigator.clipboard.writeText($('asunto').value));
+$('bCodigo').onclick=e=>copiar(e.target,()=>navigator.clipboard.writeText(codigo));
+$('bFormato').onclick=e=>copiar(e.target,()=>navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([conFormato],{type:'text/html'}),'text/plain':new Blob([new DOMParser().parseFromString(conFormato,'text/html').body.innerText],{type:'text/plain'})})]));
+(async()=>{
+  try{
+    const r=await fetch('noticias.json',{cache:'no-store'});if(!r.ok)throw 0;
+    const d=await r.json(),act=d.actualizado||'';
+    const hoy=new Date().toLocaleDateString('en-CA',{timeZone:'America/Argentina/Buenos_Aires'});
+    armar(d,act.slice(0,10)||hoy);
+    const e=$('estado');
+    if(act.slice(0,10)===hoy)e.textContent='Noticias actualizadas hoy a las '+act.slice(11,16)+'.';
+    else{e.className='estado mal';e.textContent='Ojo: las noticias son del '+dia(act.slice(0,10))+', todavía no se actualizaron hoy. Podés esperar o correr el robot desde GitHub (Actions).';}
+  }catch(err){$('estado').className='estado mal';$('estado').textContent='No se pudieron leer las noticias. Recargá la página en un momento.';
+    document.querySelectorAll('button').forEach(b=>b.disabled=true);}
+})();
+</script>
+</body>
+</html>
