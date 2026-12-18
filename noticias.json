@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T08:38-03:00",
+  "actualizado": "2026-12-18T12:08-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -171,6 +171,24 @@
       "imagen": ""
     },
     {
+      "titulo": "El PAS frente a una nueva etapa: renovación en FAPASA, capacitación y nuevos negocios",
+      "resumen": "En un nuevo programa de 100% SEGURO, ponemos el foco en el presente y futuro del Productor Asesor de Seguros, desde la representación institucional y la profesionalización hasta los desafíos comerciales, tecnológicos y…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-18",
+      "url": "https://100seguro.com.ar/el-pas-frente-a-una-nueva-etapa-renovacion-en-fapasa-capacitacion-y-nuevos-negocios/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Grupo Sancor Seguros llevó a sus Productores Asesores a vivir una experiencia de campeones",
+      "resumen": "En el marco de su programa de incentivos Ganá Más, la compañía premió a los ganadores del primer cuatrimestre con una experiencia vinculada al automovilismo que combinó adrenalina y momentos para compartir.",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-18",
+      "url": "https://100seguro.com.ar/grupo-sancor-seguros-llevo-a-sus-productores-asesores-a-vivir-una-experiencia-de-campeones/",
+      "imagen": ""
+    },
+    {
       "titulo": "Grupo Sancor Seguros celebra el 20° aniversario de Bróker del Puerto",
       "resumen": "Grupo Sancor Seguros acompañó a Bróker del Puerto en la celebración de su 20° aniversario y la inauguración de sus renovadas instalaciones en Benavídez, reafirmando su compromiso con las alianzas estratégicas y el…",
       "fuente": "NBS",
@@ -222,15 +240,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-17",
       "url": "https://100seguro.com.ar/el-nino-como-proteger-los-cultivos-frente-a-los-riesgos-climaticos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IA agéntica: seis de cada diez aseguradoras ya la utilizan, pero la supervisión humana sigue siendo clave",
-      "resumen": "Un informe de la Asociación de Ginebra, basado en una encuesta a 53 compañías de seguros y reaseguros de distintas regiones, revela que el 60% ya tiene sistemas de IA agéntica en producción o está escalando su…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/ia-agentica-seis-de-cada-diez-aseguradoras-ya-la-utilizan-pero-la-supervision-humana-sigue-siendo-clave/",
       "imagen": ""
     },
     {
@@ -348,15 +357,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-16",
       "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los desafíos del 2027, entre las elecciones y el consumo apagado",
-      "resumen": "Bancos y aseguradoras enfrentarán un 2027 marcado por la incertidumbre electoral y la debilidad del consumo. La expansión del crédito, la penetración de los seguros y la transformación tecnológica serán ejes…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://nbs.ar/los-desafios-del-2027-entre-las-elecciones-y-el-consumo-apagado/",
       "imagen": ""
     }
   ]
