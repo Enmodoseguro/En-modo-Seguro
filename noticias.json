@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-18T07:32-03:00",
+  "actualizado": "2026-12-18T08:38-03:00",
   "total": 24,
   "destacadas": [
+    {
+      "titulo": "Riesgos del Trabajo: balance a 30 años y debate sobre su futuro",
+      "resumen": "A 30 años del Sistema de Riesgos del Trabajo, la SRT reunió a la Justicia, aseguradoras y empresas para debatir litigiosidad, criterios periciales y prevención con tecnología.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-18",
+      "url": "https://mercadosyseguros.com/riesgos-del-trabajo-balance-a-30-anos-y-debate-sobre-su-futuro/",
+      "imagen": ""
+    },
     {
       "titulo": "El mapa del seguro argentino revela dónde se concentra el 60% del negocio y qué provincias lideran cada ramo",
       "resumen": "La SSN publicó su informe de Distribución Geográfica de la Producción correspondiente al ejercicio 2025-2026, que muestra un mercado de más de $27,2 billones en primas. Buenos Aires y CABA concentran casi el 60% del…",
@@ -12,21 +21,12 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Grafico-1-Donde-se-concentra-el-negocio-asegurador.png"
     },
     {
-      "titulo": "Galicia Seguros cierra 2026 con una red de PAS que sigue creciendo",
-      "resumen": "La compañía repasa un año de desarrollo federal, con foco en el crecimiento de herramientas digitales y acompañamiento comercial que potenció el crecimiento de los Productores Asesores de Seguros y grandes brokers.",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/galicia-seguros-cierra-2026-con-una-red-de-pas-que-sigue-creciendo/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/10/Ariel-Gonzalez-gerente-comercial-Galicia-Seguros.jpg"
-    },
-    {
-      "titulo": "Los seguros en 2026: el 82% de los hogares no cuenta con una póliza y un juicio vial tarda 66 meses",
-      "resumen": "La Asociación Argentina de Compañías de Seguros (AACS) presenta “El seguro que hacemos – Informe de Gestión 2026”, una publicación que sintetiza un año de trabajo orientado a generar información estratégica, desarrollar…",
-      "fuente": "100% Seguro",
+      "titulo": "FAPASA premió a los ganadores de “El Arte de Cuidarnos” 2026",
+      "resumen": "FAPASA anunció los ganadores 2026 de “El Arte de Cuidarnos”, el concurso escolar que promueve prevención y seguros. Hubo premios para nivel primario y trabajos grupales en secundario de Tucumán, Santa Fe y Rosario.",
+      "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/los-seguros-en-2026-el-82-de-los-hogares-no-cuenta-con-una-poliza-y-un-juicio-vial-tarda-66-meses/",
+      "fecha": "2026-12-18",
+      "url": "https://mercadosyseguros.com/fapasa-premio-a-los-ganadores-de-el-arte-de-cuidarnos-2026/",
       "imagen": ""
     }
   ],
@@ -143,6 +143,42 @@
     "NnzyG0msD0Y"
   ],
   "noticias": [
+    {
+      "titulo": "Riesgos del Trabajo: balance a 30 años y debate sobre su futuro",
+      "resumen": "A 30 años del Sistema de Riesgos del Trabajo, la SRT reunió a la Justicia, aseguradoras y empresas para debatir litigiosidad, criterios periciales y prevención con tecnología.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-18",
+      "url": "https://mercadosyseguros.com/riesgos-del-trabajo-balance-a-30-anos-y-debate-sobre-su-futuro/",
+      "imagen": ""
+    },
+    {
+      "titulo": "FAPASA premió a los ganadores de “El Arte de Cuidarnos” 2026",
+      "resumen": "FAPASA anunció los ganadores 2026 de “El Arte de Cuidarnos”, el concurso escolar que promueve prevención y seguros. Hubo premios para nivel primario y trabajos grupales en secundario de Tucumán, Santa Fe y Rosario.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-18",
+      "url": "https://mercadosyseguros.com/fapasa-premio-a-los-ganadores-de-el-arte-de-cuidarnos-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Reaseguros, economía e IA: la visión de Guillermo Pastore",
+      "resumen": "Guillermo Pastore analizó el mercado reasegurador internacional, la economía argentina y el avance de la inteligencia artificial en la suscripción de riesgos, con foco en resultados 2026, regulación local, RIGI y…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-18",
+      "url": "https://mercadosyseguros.com/reaseguros-economia-e-ia-la-vision-de-guillermo-pastore/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Grupo Sancor Seguros celebra el 20° aniversario de Bróker del Puerto",
+      "resumen": "Grupo Sancor Seguros acompañó a Bróker del Puerto en la celebración de su 20° aniversario y la inauguración de sus renovadas instalaciones en Benavídez, reafirmando su compromiso con las alianzas estratégicas y el…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-18",
+      "url": "https://nbs.ar/sancor-seguros-broker-del-puerto-20-aniversario/",
+      "imagen": ""
+    },
     {
       "titulo": "El mapa del seguro argentino revela dónde se concentra el 60% del negocio y qué provincias lideran cada ramo",
       "resumen": "La SSN publicó su informe de Distribución Geográfica de la Producción correspondiente al ejercicio 2025-2026, que muestra un mercado de más de $27,2 billones en primas. Buenos Aires y CABA concentran casi el 60% del…",
@@ -322,42 +358,6 @@
       "fecha": "2026-12-16",
       "url": "https://nbs.ar/los-desafios-del-2027-entre-las-elecciones-y-el-consumo-apagado/",
       "imagen": ""
-    },
-    {
-      "titulo": "Leonardo Fernández asume la Dirección de COO de Allianz Argentina",
-      "resumen": "El ejecutivo, que cuenta con más de 22 años de trayectoria en el área de Siniestros y forma parte de la compañía desde 2007, amplía sus responsabilidades y estará al frente de una nueva dirección que integra las áreas…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-15",
-      "url": "https://informeoperadores.com.ar/2026/12/15/leonardo-fernandez-asume-la-direccion-de-coo-de-allianz-argentina/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Leonardo-Fernandez-1-copia-600x400.jpg"
-    },
-    {
-      "titulo": "SANCOR SEGUROS celebra una Triple Corona histórica: La Natividad La Dolfina conquista Palermo y Adolfito alcanza un récord sin precedentes",
-      "resumen": "El equipo campeón volvió a hacer historia en el prestigioso torneo al vencer por 20-8 a La Zeta-Kazak. Adolfito Cambiaso sumó la sexta Triple Corona de su trayectoria, un hecho icónico en este deporte, y alcanzó su 20º…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/sancor-seguros-celebra-una-triple-corona-historica-la-natividad-la-dolfina-conquista-palermo-y-adolfito-alcanza-un-record-sin-precedentes/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/SANCOR-SEGUROS-celebra-una-Triple-Corona-historica-5-600x337.jpg"
-    },
-    {
-      "titulo": "La Caja consolidó el crecimiento de su canal PAS y registró un alza del 29% en Mar del Plata",
-      "resumen": "Con una red de más de 1.200 Productores Asesores de Seguros y 45 sucursales en todo el país, la compañía continúa impulsando el crecimiento de su operación en las economías regionales. El pasado 10 de diciembre, La Caja…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/la-caja-consolido-el-crecimiento-de-su-canal-pas-y-registro-un-alza-del-29-en-mar-del-plata/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/La-Caja-Evento-fin-de-ano-PAS-@-MDQ-600x400.jpg"
-    },
-    {
-      "titulo": "Mapfre, reconocida por sus 25 años de voluntariado corporativo",
-      "resumen": "La compañía obtuvo el segundo puesto en la categoría Seguros del Premio Conciencia 2026. Mapfre fue distinguida en la 15.ª edición del Premio Conciencia por su programa “Cuidamos lo que importa: 25 años de Voluntariado…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/mapfre-reconocida-por-sus-25-anos-de-voluntariado-corporativo/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/11-1-600x400.jpg"
     }
   ]
 }
