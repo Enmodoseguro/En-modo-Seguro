@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-17T13:40-03:00",
+  "actualizado": "2026-12-18T07:32-03:00",
   "total": 24,
   "destacadas": [
     {
-      "titulo": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
-      "resumen": "La SSN estableció fechas obligatorias para la presentación de estados contables mediante el nuevo Régimen de Información (RI), el envío de datos sobre siniestros a través del SINIAS y la incorporación de nuevas ramas al…",
+      "titulo": "El mapa del seguro argentino revela dónde se concentra el 60% del negocio y qué provincias lideran cada ramo",
+      "resumen": "La SSN publicó su informe de Distribución Geográfica de la Producción correspondiente al ejercicio 2025-2026, que muestra un mercado de más de $27,2 billones en primas. Buenos Aires y CABA concentran casi el 60% del…",
       "fuente": "100% Seguro",
       "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/este-es-el-cronograma-para-que-las-aseguradoras-implementen-los-nuevos-sistemas-de-informacion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
-      "resumen": "El organismo regulador rechazó la propuesta presentada por una compañía tras detectar excesos en los límites de retención de riesgos y le otorgó un plazo perentorio de 30 días para solucionar sus inconsistencias…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
       "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
-      "imagen": ""
+      "url": "https://100seguro.com.ar/el-mapa-del-seguro-argentino-revela-donde-se-concentra-el-60-del-negocio-y-que-provincias-lideran-cada-ramo/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Grafico-1-Donde-se-concentra-el-negocio-asegurador.png"
     },
     {
-      "titulo": "IA agéntica: seis de cada diez aseguradoras ya la utilizan, pero la supervisión humana sigue siendo clave",
-      "resumen": "Un informe de la Asociación de Ginebra, basado en una encuesta a 53 compañías de seguros y reaseguros de distintas regiones, revela que el 60% ya tiene sistemas de IA agéntica en producción o está escalando su…",
+      "titulo": "Galicia Seguros cierra 2026 con una red de PAS que sigue creciendo",
+      "resumen": "La compañía repasa un año de desarrollo federal, con foco en el crecimiento de herramientas digitales y acompañamiento comercial que potenció el crecimiento de los Productores Asesores de Seguros y grandes brokers.",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-17",
+      "url": "https://100seguro.com.ar/galicia-seguros-cierra-2026-con-una-red-de-pas-que-sigue-creciendo/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/10/Ariel-Gonzalez-gerente-comercial-Galicia-Seguros.jpg"
+    },
+    {
+      "titulo": "Los seguros en 2026: el 82% de los hogares no cuenta con una póliza y un juicio vial tarda 66 meses",
+      "resumen": "La Asociación Argentina de Compañías de Seguros (AACS) presenta “El seguro que hacemos – Informe de Gestión 2026”, una publicación que sintetiza un año de trabajo orientado a generar información estratégica, desarrollar…",
       "fuente": "100% Seguro",
       "categoria": "Mercado",
       "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/ia-agentica-seis-de-cada-diez-aseguradoras-ya-la-utilizan-pero-la-supervision-humana-sigue-siendo-clave/",
+      "url": "https://100seguro.com.ar/los-seguros-en-2026-el-82-de-los-hogares-no-cuenta-con-una-poliza-y-un-juicio-vial-tarda-66-meses/",
       "imagen": ""
     }
   ],
@@ -144,13 +144,13 @@
   ],
   "noticias": [
     {
-      "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
-      "resumen": "El organismo regulador rechazó la propuesta presentada por una compañía tras detectar excesos en los límites de retención de riesgos y le otorgó un plazo perentorio de 30 días para solucionar sus inconsistencias…",
-      "fuente": "El Seguro en Acción",
+      "titulo": "El mapa del seguro argentino revela dónde se concentra el 60% del negocio y qué provincias lideran cada ramo",
+      "resumen": "La SSN publicó su informe de Distribución Geográfica de la Producción correspondiente al ejercicio 2025-2026, que muestra un mercado de más de $27,2 billones en primas. Buenos Aires y CABA concentran casi el 60% del…",
+      "fuente": "100% Seguro",
       "categoria": "Regulación",
       "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
-      "imagen": ""
+      "url": "https://100seguro.com.ar/el-mapa-del-seguro-argentino-revela-donde-se-concentra-el-60-del-negocio-y-que-provincias-lideran-cada-ramo/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Grafico-1-Donde-se-concentra-el-negocio-asegurador.png"
     },
     {
       "titulo": "Cierre de año con un cóctel que reunió a dirigentes y referentes del mercado",
@@ -159,6 +159,33 @@
       "categoria": "Regulación",
       "fecha": "2026-12-17",
       "url": "https://elseguroenaccion.com.ar/cierre-de-ano-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Galicia Seguros cierra 2026 con una red de PAS que sigue creciendo",
+      "resumen": "La compañía repasa un año de desarrollo federal, con foco en el crecimiento de herramientas digitales y acompañamiento comercial que potenció el crecimiento de los Productores Asesores de Seguros y grandes brokers.",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-17",
+      "url": "https://100seguro.com.ar/galicia-seguros-cierra-2026-con-una-red-de-pas-que-sigue-creciendo/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/10/Ariel-Gonzalez-gerente-comercial-Galicia-Seguros.jpg"
+    },
+    {
+      "titulo": "Los seguros en 2026: el 82% de los hogares no cuenta con una póliza y un juicio vial tarda 66 meses",
+      "resumen": "La Asociación Argentina de Compañías de Seguros (AACS) presenta “El seguro que hacemos – Informe de Gestión 2026”, una publicación que sintetiza un año de trabajo orientado a generar información estratégica, desarrollar…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://100seguro.com.ar/los-seguros-en-2026-el-82-de-los-hogares-no-cuenta-con-una-poliza-y-un-juicio-vial-tarda-66-meses/",
+      "imagen": ""
+    },
+    {
+      "titulo": "El Niño: cómo proteger los cultivos frente a los riesgos climáticos",
+      "resumen": "Ante un escenario de posibles precipitaciones superiores a lo habitual, Sancor Seguros destaca la importancia de anticiparse a los riesgos y contar con coberturas adaptadas a las necesidades de cada productor…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-17",
+      "url": "https://100seguro.com.ar/el-nino-como-proteger-los-cultivos-frente-a-los-riesgos-climaticos/",
       "imagen": ""
     },
     {
@@ -171,57 +198,12 @@
       "imagen": ""
     },
     {
-      "titulo": "IAIS alerta sobre el impacto de la computación cuántica y la inteligencia artificial en los riesgos del sector asegurador",
-      "resumen": "El 85% de los supervisores de seguros considera que la computación cuántica incrementará el riesgo cibernético de la industria, según el último informe Global Insurance Market Report (GIMAR) de la Asociación…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/iais-alerta-sobre-el-impacto-de-la-computacion-cuantica-y-la-inteligencia-artificial-en-los-riesgos-del-sector-asegurador/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Prevención ART presenta los nuevos simuladores de Realidad Mixta para la capacitación en riesgos laborales",
-      "resumen": "La ART líder del mercado desarrolló una innovadora herramienta de capacitación inmersiva que combina el entorno físico con elementos digitales interactivos, permitiendo entrenar a los trabajadores los principales…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/prevencion-art-presenta-los-nuevos-simuladores-de-realidad-mixta-para-la-capacitacion-en-riesgos-laborales/",
-      "imagen": ""
-    },
-    {
       "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
       "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
       "fuente": "El Seguro en Acción",
       "categoria": "Mercado",
       "fecha": "2026-12-17",
       "url": "https://elseguroenaccion.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "SANCOR SEGUROS celebra una Triple Corona histórica: La Natividad La Dolfina conquista Palermo y Adolfito alcanza un récord sin precedentes",
-      "resumen": "El equipo campeón volvió a hacer historia en el prestigioso torneo al vencer por 20-8 a La Zeta-Kazak. Adolfito Cambiaso sumó la sexta Triple Corona de su trayectoria, un hecho icónico en este deporte, y alcanzó su 20º…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/sancor-seguros-celebra-una-triple-corona-historica-la-natividad-la-dolfina-conquista-palermo-y-adolfito-alcanza-un-record-sin-precedentes/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Sancor Seguros reconoció a sus continuadores de cartera con experiencias de intercambio internacional",
-      "resumen": "En el marco del programa DALE Continuadores, el Grupo Sancor Seguros llevó adelante una nueva edición de Embajadores, una iniciativa que reconoce a aquellos participantes que se destacan por la calidad, innovación y…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Innovación",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/sancor-seguros-reconocio-a-sus-continuadores-de-cartera-con-experiencias-de-intercambio-internacional/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Radiografía de las carteras: autos, camionetas, motos y otros vehículos asegurados por cada compañía",
-      "resumen": "Una nueva estadística interactiva de El Seguro en Acción muestra más de 15 millones de vehículos expuestos a riesgo y revela cómo cada compañía construye su cartera, más allá de las primas. El mercado asegurador…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/radiografia-de-las-carteras-autos-camionetas-motos-y-otros-vehiculos-asegurados-por-cada-compania/",
       "imagen": ""
     },
     {
@@ -234,12 +216,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Patentamiento de 0km en Noviembre 2026",
-      "resumen": "Nos acercamos al cierre del año y con eso, al balance del período completo. Como hemos observado a lo largo de todo el año, la tendencia a la baja del mercado automotor continuó en noviembre, esta vez tanto en el…",
-      "fuente": "El Seguro en Acción",
+      "titulo": "Guidewire completó la adquisición de hyperexponential",
+      "resumen": "Con hyperexponential de Guidewire, los agentes de IA colaboran con suscriptores y actuarios para evaluar el riesgo individual y acumulado, determinar su precio y tomar mejores decisiones a mayor escala y con mayor…",
+      "fuente": "100% Seguro",
       "categoria": "Mercado",
       "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/patentamiento-de-0km-en-noviembre-2026/",
+      "url": "https://100seguro.com.ar/guidewire-completo-la-adquisicion-de-hyperexponential/",
       "imagen": ""
     },
     {
@@ -252,40 +234,76 @@
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
     },
     {
-      "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros impulsan la innovación abierta en el mercado asegurador",
-      "resumen": "Con 38 empresas postuladas, 6 finalistas y 3 ganadoras, la última edición del año de LinkUp, una iniciativa de la Cámara Insurtech Argentina, culminó con un Demo Day en Rosario, donde se presentaron soluciones…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-16",
-      "url": "https://100seguro.com.ar/la-camara-insurtech-argentina-y-la-segunda-seguros-impulsan-la-innovacion-abierta-en-el-mercado-asegurador/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/La-Camara-Insurtech-Argentina-y-La-Segunda-Seguros-impulsan-la-innovacion-abierta-en-el-mercado-asegurador-Klimber.jpeg"
-    },
-    {
-      "titulo": "Beneficio Seguros eleva su calificación de riesgo a AA+",
-      "resumen": "Evaluadora Latinoamericana, agente de calificación de riesgo registrado ante la CNV, elevó la calificación de Beneficio S.A. Compañía de Seguros de AA a AA+, sobre los estados contables al 30 de septiembre de 2026. La…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://100seguro.com.ar/beneficio-seguros-eleva-su-calificacion-de-riesgo-a-aa/",
+      "titulo": "IF-2026-119785664-APN-GEYE#SSN -APN-GA#SSN Circular Distribución Geográfica 2026",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/if-2026-119785664-apn-geyessn-apn-gassn-circular-distribucion-geografica-2026/",
       "imagen": ""
     },
     {
-      "titulo": "Bajan con fuerza los robos en el ramo automotor, pero crecen las pérdidas totales",
-      "resumen": "El presidente de la Asociación Argentina de Compañías de Seguros (AACS) analiza la evolución reciente de los siniestros en el ramo automotor y pone el foco en dos tendencias contrapuestas: la fuerte caída de los robos…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://100seguro.com.ar/bajan-con-fuerza-los-robos-en-el-ramo-automotor-pero-crecen-las-perdidas-totales/",
+      "titulo": "IF-2026-119728507-APN-GEYE#SSN – Tasa Testigo Rentas Vitalicias Previsionales – Diciembre de 2026",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/if-2026-119728507-apn-geyessn-tasa-testigo-rentas-vitalicias-previsionales-diciembre-de-2026/",
       "imagen": ""
     },
     {
-      "titulo": "Plate llamó a impulsar el crecimiento del mercado asegurador en el encuentro de fin de año de ADEAA",
-      "resumen": "El Superintendente de Seguros de la Nación compartió un balance de la actividad aseguradora y planteó los principales desafíos para el desarrollo de la industria.",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://100seguro.com.ar/plate-llamo-a-impulsar-el-crecimiento-del-mercado-asegurador-en-el-encuentro-de-fin-de-ano-de-adeaa/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/ssn_adea_familia.jpeg"
+      "titulo": "RESOL-2026-536-APN-SSN#MEC – IMPEDIMENTO PUNTO 9 RGAA – Sr. Eduardo Julio CARRA",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-536-apn-ssnmec-impedimento-punto-9-rgaa-sr-eduardo-julio-carra/",
+      "imagen": ""
+    },
+    {
+      "titulo": "RESOL-2026-535-APN-SSN#MEC – IMPEDIMENTO PUNTO 7 RGAA – DEMING CONSULTING S.R.L.",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-535-apn-ssnmec-impedimento-punto-7-rgaa-deming-consulting-s-r-l/",
+      "imagen": ""
+    },
+    {
+      "titulo": "RESOL-2026-529-APN-SSN#MEC – REVOCACIÓN PARCIAL – PAS Sergio Adrián PRINCIPI",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-529-apn-ssnmec-revocacion-parcial-pas-sergio-adrian-principi/",
+      "imagen": ""
+    },
+    {
+      "titulo": "RESOL-2026-528-APN-SSN#MEC – RÉGIMEN DE INFORMACIÓN (RI) – SISTEMA INTEGRAL DE INFORMACIÓN Y ANÁLISIS DE SINIESTROS (SINIAS) – SISTEMA INFORMATIVO DE EMISIÓN DE PÓLIZAS (SIEP)",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-528-apn-ssnmec-regimen-de-informacion-ri-sistema-integral-de-informacion-y-analisis-de-siniestros-sinias-sistema-informativo-de-emision-de-polizas-siep/",
+      "imagen": ""
+    },
+    {
+      "titulo": "RESOL-2026-527-APN-SSN#MEC – PROVIDENCIA COMPAÑÍA ARGENTINA DE SEGUROS S.A. – CONCEDE RECURSO DE APELACIÓN ARTÍCULO 83 DE LA LEY N° 20.091",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-527-apn-ssnmec-providencia-compania-argentina-de-seguros-s-a-concede-recurso-de-apelacion-articulo-83-de-la-ley-n-20-091/",
+      "imagen": ""
+    },
+    {
+      "titulo": "RESOL-2026-526-APN-SSN#MEC – ASEGURADORES DE CAUCIONES SOCIEDAD ANONIMA COMPAÑIA DE SEGUROS – RECHAZA PLAN DE REGULARIZACIÓN Y SANEAMIENTO – INTIMA",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-17",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-526-apn-ssnmec-aseguradores-de-cauciones-sociedad-anonima-compania-de-seguros-rechaza-plan-de-regularizacion-y-saneamiento-intima/",
+      "imagen": ""
     },
     {
       "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
@@ -294,15 +312,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-16",
       "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Profesionales de tecnología reportan la mayor tasa de impactos laborales negativos derivados de la IA",
-      "resumen": "Un nuevo estudio de Marsh, firma líder mundial de servicios profesionales, reveló una desconexión crítica entre la rápida implementación de la inteligencia artificial (IA) y la transformación organizacional. El informe…",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-16",
-      "url": "https://100seguro.com.ar/profesionales-de-tecnologia-reportan-la-mayor-tasa-de-impactos-laborales-negativos-derivados-de-la-ia/",
       "imagen": ""
     },
     {
@@ -315,15 +324,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
-      "resumen": "La SSN estableció fechas obligatorias para la presentación de estados contables mediante el nuevo Régimen de Información (RI), el envío de datos sobre siniestros a través del SINIAS y la incorporación de nuevas ramas al…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/este-es-el-cronograma-para-que-las-aseguradoras-implementen-los-nuevos-sistemas-de-informacion/",
-      "imagen": ""
-    },
-    {
       "titulo": "Leonardo Fernández asume la Dirección de COO de Allianz Argentina",
       "resumen": "El ejecutivo, que cuenta con más de 22 años de trayectoria en el área de Siniestros y forma parte de la compañía desde 2007, amplía sus responsabilidades y estará al frente de una nueva dirección que integra las áreas…",
       "fuente": "Informe Operadores",
@@ -331,6 +331,15 @@
       "fecha": "2026-12-15",
       "url": "https://informeoperadores.com.ar/2026/12/15/leonardo-fernandez-asume-la-direccion-de-coo-de-allianz-argentina/",
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Leonardo-Fernandez-1-copia-600x400.jpg"
+    },
+    {
+      "titulo": "SANCOR SEGUROS celebra una Triple Corona histórica: La Natividad La Dolfina conquista Palermo y Adolfito alcanza un récord sin precedentes",
+      "resumen": "El equipo campeón volvió a hacer historia en el prestigioso torneo al vencer por 20-8 a La Zeta-Kazak. Adolfito Cambiaso sumó la sexta Triple Corona de su trayectoria, un hecho icónico en este deporte, y alcanzó su 20º…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-14",
+      "url": "https://informeoperadores.com.ar/2026/12/14/sancor-seguros-celebra-una-triple-corona-historica-la-natividad-la-dolfina-conquista-palermo-y-adolfito-alcanza-un-record-sin-precedentes/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/SANCOR-SEGUROS-celebra-una-Triple-Corona-historica-5-600x337.jpg"
     },
     {
       "titulo": "La Caja consolidó el crecimiento de su canal PAS y registró un alza del 29% en Mar del Plata",
@@ -349,15 +358,6 @@
       "fecha": "2026-12-14",
       "url": "https://informeoperadores.com.ar/2026/12/14/mapfre-reconocida-por-sus-25-anos-de-voluntariado-corporativo/",
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/11-1-600x400.jpg"
-    },
-    {
-      "titulo": "Culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas de AVIRA-UCA",
-      "resumen": "En sus distintas ediciones, ya pasaron más de 500 profesionales En un encuentro de celebración y reconocimiento, culminó la 13ª edición del Programa Ejecutivo de Seguros de Personas (PESP), una iniciativa de AVIRA,…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-14",
-      "url": "https://informeoperadores.com.ar/2026/12/14/culmino-la-13a-edicion-del-programa-ejecutivo-de-seguros-de-personas-de-avira-uca/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/AVIRA-UCA-600x400.png"
     }
   ]
 }
