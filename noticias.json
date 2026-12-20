@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-20T07:07-03:00",
+  "actualizado": "2026-12-20T11:40-03:00",
   "total": 24,
   "destacadas": [
     {
-      "titulo": "Riesgos del Trabajo: balance a 30 años y debate sobre su futuro",
-      "resumen": "A 30 años del Sistema de Riesgos del Trabajo, la SRT reunió a la Justicia, aseguradoras y empresas para debatir litigiosidad, criterios periciales y prevención con tecnología.",
+      "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
+      "resumen": "La SSN prohibió a Libra Seguros emitir nuevos contratos tras detectar un déficit de cobertura de $9.522.705.000 al 30/09/2026 y le dio 15 días corridos para presentar un Plan de Recomposición.",
       "fuente": "Mercado y Seguros",
       "categoria": "Regulación",
-      "fecha": "2026-12-18",
-      "url": "https://mercadosyseguros.com/riesgos-del-trabajo-balance-a-30-anos-y-debate-sobre-su-futuro/",
+      "fecha": "2026-12-20",
+      "url": "https://mercadosyseguros.com/ssn-prohibe-a-libra-seguros-nuevos-contratos-por-fuerte-deficit/",
       "imagen": ""
     },
     {
@@ -31,6 +31,14 @@
     }
   ],
   "normas": [
+    {
+      "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
+      "resumen": "La SSN prohibió a Libra Seguros emitir nuevos contratos tras detectar un déficit de cobertura de $9.522.705.000 al 30/09/2026 y le dio 15 días corridos para presentar un Plan de Recomposición.",
+      "fuente": "Mercado y Seguros",
+      "fecha": "2026-12-20",
+      "url": "https://mercadosyseguros.com/ssn-prohibe-a-libra-seguros-nuevos-contratos-por-fuerte-deficit/",
+      "organismo": "ssn"
+    },
     {
       "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
       "resumen": "El organismo regulador rechazó la propuesta presentada por una compañía tras detectar excesos en los límites de retención de riesgos y le otorgó un plazo perentorio de 30 días para solucionar sus inconsistencias…",
@@ -112,14 +120,6 @@
       "organismo": "srt"
     },
     {
-      "titulo": "SSN multa a Providencia por $30,36 M por enviar estados fuera de plazo",
-      "resumen": "La SSN sancionó a Providencia Compañía Argentina de Seguros S.A. con $30.360.170,07 por presentar fuera de plazo los estados contables al 30/06/2026; la resolución,…",
-      "fuente": "Mercado y Seguros",
-      "fecha": "2026-11-30",
-      "url": "https://mercadosyseguros.com/ssn-multa-a-providencia-por-3036-m-por-enviar-estados-fuera-de-plazo/",
-      "organismo": "ssn"
-    },
-    {
       "titulo": "La SRT pone en marcha un radar nacional para medir la litigiosidad laboral y comparar la situación en las 24 jurisdicciones",
       "resumen": "Una nueva plataforma digital permite conocer la evolución de los juicios por accidentes de trabajo y enfermedades profesionales, identificar las provincias con mayores niveles de litigiosidad y analizar el impacto…",
       "fuente": "100% Seguro",
@@ -143,6 +143,42 @@
     "NnzyG0msD0Y"
   ],
   "noticias": [
+    {
+      "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
+      "resumen": "La SSN prohibió a Libra Seguros emitir nuevos contratos tras detectar un déficit de cobertura de $9.522.705.000 al 30/09/2026 y le dio 15 días corridos para presentar un Plan de Recomposición.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-20",
+      "url": "https://mercadosyseguros.com/ssn-prohibe-a-libra-seguros-nuevos-contratos-por-fuerte-deficit/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Autos eléctricos y seguros: baterías, riesgos y coberturas",
+      "resumen": "La investigación de Romina Marcovecchio y Jorge Tarling analiza cómo el avance de los autos eléctricos en Argentina impacta en baterías, cargadores, riesgos asegurables y estadísticas recientes del mercado de seguros.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-20",
+      "url": "https://mercadosyseguros.com/autos-electricos-y-seguros-baterias-riesgos-y-coberturas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Gasto en IA en seguros se acelera, pero el retorno sigue lejos",
+      "resumen": "El informe «KPMG Global Insurance CEO Outlook 2026» muestra que las aseguradoras elevan fuerte el gasto en IA, pero solo el 1% ve retornos cuantificables, en un contexto de alta presión regulatoria y guerra por talento.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-20",
+      "url": "https://mercadosyseguros.com/gasto-en-ia-en-seguros-se-acelera-pero-el-retorno-sigue-lejos/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Chubb: cómo planifican y se aseguran las pymes argentinas",
+      "resumen": "El Barómetro de Pymes de Chubb en Argentina muestra que el 44% de las pymes planifica a mediano plazo, el 29% prioriza eficiencia operativa y el 48% considera clave contar con seguros para proteger sus activos y crecer.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-20",
+      "url": "https://mercadosyseguros.com/chubb-como-planifican-y-se-aseguran-las-pymes-argentinas/",
+      "imagen": ""
+    },
     {
       "titulo": "AMPAS inauguró sede propia en Mar del Plata y refuerza su rol",
       "resumen": "AMPAS inauguró su nueva sede propia en 14 de Julio 3359, Mar del Plata, en una jornada con exámenes y acto institucional junto a FAPASA, COPAPROSE y la SSN, marcando una nueva etapa para los Productores Asesores de…",
@@ -177,15 +213,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-19",
       "url": "https://mercadosyseguros.com/aoss-y-sancor-seguros-debaten-el-futuro-del-productor-asesor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Riesgos del Trabajo: balance a 30 años y debate sobre su futuro",
-      "resumen": "A 30 años del Sistema de Riesgos del Trabajo, la SRT reunió a la Justicia, aseguradoras y empresas para debatir litigiosidad, criterios periciales y prevención con tecnología.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-18",
-      "url": "https://mercadosyseguros.com/riesgos-del-trabajo-balance-a-30-anos-y-debate-sobre-su-futuro/",
       "imagen": ""
     },
     {
@@ -330,33 +357,6 @@
       "categoria": "Regulación",
       "fecha": "2026-12-17",
       "url": "https://elseguroenaccion.com.ar/if-2026-119785664-apn-geyessn-apn-gassn-circular-distribucion-geografica-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-119728507-APN-GEYE#SSN – Tasa Testigo Rentas Vitalicias Previsionales – Diciembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/if-2026-119728507-apn-geyessn-tasa-testigo-rentas-vitalicias-previsionales-diciembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-536-APN-SSN#MEC – IMPEDIMENTO PUNTO 9 RGAA – Sr. Eduardo Julio CARRA",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-536-apn-ssnmec-impedimento-punto-9-rgaa-sr-eduardo-julio-carra/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-535-APN-SSN#MEC – IMPEDIMENTO PUNTO 7 RGAA – DEMING CONSULTING S.R.L.",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-535-apn-ssnmec-impedimento-punto-7-rgaa-deming-consulting-s-r-l/",
       "imagen": ""
     }
   ]
