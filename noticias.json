@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T08:54-03:00",
+  "actualizado": "2026-12-21T14:59-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -12,21 +12,21 @@
       "imagen": ""
     },
     {
-      "titulo": "AMPAS inauguró sede propia en Mar del Plata y refuerza su rol",
-      "resumen": "AMPAS inauguró su nueva sede propia en 14 de Julio 3359, Mar del Plata, en una jornada con exámenes y acto institucional junto a FAPASA, COPAPROSE y la SSN, marcando una nueva etapa para los Productores Asesores de…",
+      "titulo": "Resultados por grupo asegurador: pérdidas a septiembre 2026",
+      "resumen": "A septiembre de 2026, los grupos de seguros Patrimoniales y Mixtas (sin ART, Vida ni Retiro) registraron $4,04 billones en primas y un resultado final negativo de $312.500 millones, con fuerte impacto del RECPAM.",
       "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-19",
-      "url": "https://mercadosyseguros.com/ampas-inauguro-sede-propia-en-mar-del-plata-y-refuerza-su-rol/",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://mercadosyseguros.com/resultados-por-grupo-asegurador-perdidas-a-septiembre-2026/",
       "imagen": ""
     },
     {
-      "titulo": "Autos eléctricos y seguros: baterías, riesgos y coberturas",
-      "resumen": "La investigación de Romina Marcovecchio y Jorge Tarling analiza cómo el avance de los autos eléctricos en Argentina impacta en baterías, cargadores, riesgos asegurables y estadísticas recientes del mercado de seguros.",
+      "titulo": "Experta Seguros busca entrar al top 5 del mercado argentino",
+      "resumen": "Experta Seguros y Experta ART cerraron 2025/2026 por encima de sus metas, impulsan el cross-selling con ART, lanzan salud prestacional y apuntan a estar entre los cinco mayores grupos aseguradores del país en 2027.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-20",
-      "url": "https://mercadosyseguros.com/autos-electricos-y-seguros-baterias-riesgos-y-coberturas/",
+      "fecha": "2026-12-21",
+      "url": "https://mercadosyseguros.com/experta-seguros-busca-entrar-al-top-5-del-mercado-argentino/",
       "imagen": ""
     }
   ],
@@ -144,6 +144,78 @@
   ],
   "noticias": [
     {
+      "titulo": "Resultados por grupo asegurador: pérdidas a septiembre 2026",
+      "resumen": "A septiembre de 2026, los grupos de seguros Patrimoniales y Mixtas (sin ART, Vida ni Retiro) registraron $4,04 billones en primas y un resultado final negativo de $312.500 millones, con fuerte impacto del RECPAM.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://mercadosyseguros.com/resultados-por-grupo-asegurador-perdidas-a-septiembre-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Experta Seguros busca entrar al top 5 del mercado argentino",
+      "resumen": "Experta Seguros y Experta ART cerraron 2025/2026 por encima de sus metas, impulsan el cross-selling con ART, lanzan salud prestacional y apuntan a estar entre los cinco mayores grupos aseguradores del país en 2027.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://mercadosyseguros.com/experta-seguros-busca-entrar-al-top-5-del-mercado-argentino/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguro de cargas: el robo lidera, pero crece el riesgo digital",
+      "resumen": "ARM LATAM RISK PULSE 2026 muestra que, aunque el robo concentra el 40% de las pérdidas esperadas en seguros de cargas, los riesgos más subestimados son el cyber, el fraude con IA y las acumulaciones, lo que obliga a…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-21",
+      "url": "https://mercadosyseguros.com/seguro-de-cargas-el-robo-lidera-pero-crece-el-riesgo-digital/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Allianz se suma a Proyecto En Juego para vestir el cambio",
+      "resumen": "En el marco de la estrategia de Impacto Social Move Now, la compañía acompaña a la Escuela Formativa de Básquet de la organización en Barrio Fraga, Playón de Chacarita.",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://100seguro.com.ar/allianz-se-suma-a-proyecto-en-juego-para-vestir-el-cambio/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Digna Seguros fortalece su presencia de marca a nivel nacional",
+      "resumen": "A través de una campaña integral de comunicación y publicidad en lunetas de colectivos y medios radiales, la compañía amplía su visibilidad y consolida su posicionamiento en el mercado asegurador.",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://100seguro.com.ar/digna-seguros-fortalece-su-presencia-de-marca-a-nivel-nacional/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Grupo San Cristóbal reunió a su red de Productores Asesores de Seguros en 13 encuentros en todo el país",
+      "resumen": "Grupo San Cristóbal realizó una nueva edición de sus tradicionales encuentros de fin de año junto a su red de Productores Asesores de Seguros (PAS), con una agenda federal que incluyó 13 eventos en distintas ciudades de…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://100seguro.com.ar/grupo-san-cristobal-reunio-a-su-red-de-productores-asesores-de-seguros-en-13-encuentros-en-todo-el-pais/",
+      "imagen": ""
+    },
+    {
+      "titulo": "El PAS frente a una nueva etapa: renovación en FAPASA, capacitación y nuevos negocios",
+      "resumen": "En un nuevo programa de 100% SEGURO, pusimos el foco en el presente y futuro del Productor Asesor de Seguros, desde la representación institucional y la profesionalización hasta los desafíos comerciales, tecnológicos y…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://100seguro.com.ar/el-pas-frente-a-una-nueva-etapa-renovacion-en-fapasa-capacitacion-y-nuevos-negocios/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
+      "resumen": "Fundada el 21 de diciembre de 1958 en Concepción del Uruguay, Entre Ríos, RUS nació como una iniciativa cooperativa para defender los intereses regionales, impulsar una alternativa aseguradora propia y contribuir al…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-21",
+      "url": "https://100seguro.com.ar/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
+      "imagen": ""
+    },
+    {
       "titulo": "Barbara Russo: “La innovación debe potenciar el conocimiento y el trabajo de las personas”",
       "resumen": "Bárbara Russo, gerenta de Marketing y Publicidad de Provincia ART, repasa sus más de 20 años de trayectoria en la compañía y analiza los desafíos para 2027, con foco en inteligencia artificial, transformación digital,…",
       "fuente": "NBS",
@@ -189,15 +261,6 @@
       "imagen": ""
     },
     {
-      "titulo": "AMPAS inauguró sede propia en Mar del Plata y refuerza su rol",
-      "resumen": "AMPAS inauguró su nueva sede propia en 14 de Julio 3359, Mar del Plata, en una jornada con exámenes y acto institucional junto a FAPASA, COPAPROSE y la SSN, marcando una nueva etapa para los Productores Asesores de…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-19",
-      "url": "https://mercadosyseguros.com/ampas-inauguro-sede-propia-en-mar-del-plata-y-refuerza-su-rol/",
-      "imagen": ""
-    },
-    {
       "titulo": "Seguro global: IAIS reporta resiliencia y nuevos riesgos",
       "resumen": "La IAIS informó que en 2025 el seguro global superó los 45 billones de dólares en activos, mantuvo solvencia sólida y elevó primas 8,4 %, pero bajo riesgos crecientes de crédito privado, AIR, geopolítica y tecnología.",
       "fuente": "Mercado y Seguros",
@@ -216,33 +279,6 @@
       "imagen": ""
     },
     {
-      "titulo": "AOSS y Sancor Seguros debaten el futuro del productor asesor",
-      "resumen": "AOSS, AMPASS y el Grupo Sancor Seguros cerraron el año con una entrevista a Daniel Herrero sobre el futuro del productor asesor y la integración entre automotrices y seguros.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-19",
-      "url": "https://mercadosyseguros.com/aoss-y-sancor-seguros-debaten-el-futuro-del-productor-asesor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "FAPASA premió a los ganadores de “El Arte de Cuidarnos” 2026",
-      "resumen": "FAPASA anunció los ganadores 2026 de “El Arte de Cuidarnos”, el concurso escolar que promueve prevención y seguros. Hubo premios para nivel primario y trabajos grupales en secundario de Tucumán, Santa Fe y Rosario.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-18",
-      "url": "https://mercadosyseguros.com/fapasa-premio-a-los-ganadores-de-el-arte-de-cuidarnos-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Reaseguros, economía e IA: la visión de Guillermo Pastore",
-      "resumen": "Guillermo Pastore analizó el mercado reasegurador internacional, la economía argentina y el avance de la inteligencia artificial en la suscripción de riesgos, con foco en resultados 2026, regulación local, RIGI y…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-18",
-      "url": "https://mercadosyseguros.com/reaseguros-economia-e-ia-la-vision-de-guillermo-pastore/",
-      "imagen": ""
-    },
-    {
       "titulo": "Mapfre renueva hasta 2030 su patrocinio con la CONMEBOL Libertadores y amplía su alcance",
       "resumen": "La compañía da continuidad a la alianza que inició en 2024 con la principal competencia de clubes de Sudamérica y suma nuevos torneos, entre ellos la CONMEBOL Libertadores Femenina.",
       "fuente": "100% Seguro",
@@ -258,15 +294,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-18",
       "url": "https://100seguro.com.ar/despues-del-incendio-la-prueba-que-define-a-una-aseguradora/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El PAS frente a una nueva etapa: renovación en FAPASA, capacitación y nuevos negocios",
-      "resumen": "En un nuevo programa de 100% SEGURO, pusimos el foco en el presente y futuro del Productor Asesor de Seguros, desde la representación institucional y la profesionalización hasta los desafíos comerciales, tecnológicos y…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-18",
-      "url": "https://100seguro.com.ar/el-pas-frente-a-una-nueva-etapa-renovacion-en-fapasa-capacitacion-y-nuevos-negocios/",
       "imagen": ""
     },
     {
@@ -297,22 +324,22 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Reconocimiento-a-Gustavo-Krieger.jpg"
     },
     {
-      "titulo": "El mapa del seguro argentino revela dónde se concentra el 60% del negocio y qué provincias lideran cada ramo",
-      "resumen": "La SSN publicó su informe de Distribución Geográfica de la Producción correspondiente al ejercicio 2025-2026, que muestra un mercado de más de $27,2 billones en primas. Buenos Aires y CABA concentran casi el 60% del…",
-      "fuente": "100% Seguro",
+      "titulo": "Cierre de año con un cóctel que reunió a dirigentes y referentes del mercado",
+      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Regulación",
       "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/el-mapa-del-seguro-argentino-revela-donde-se-concentra-el-60-del-negocio-y-que-provincias-lideran-cada-ramo/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Grafico-1-Donde-se-concentra-el-negocio-asegurador.png"
+      "url": "https://elseguroenaccion.com.ar/cierre-de-ano-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
+      "imagen": ""
     },
     {
-      "titulo": "Galicia Seguros cierra 2026 con una red de PAS que sigue creciendo",
-      "resumen": "La compañía repasa un año de desarrollo federal, con foco en el crecimiento de herramientas digitales y acompañamiento comercial que potenció el crecimiento de los Productores Asesores de Seguros y grandes brokers.",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
+      "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
+      "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
       "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/galicia-seguros-cierra-2026-con-una-red-de-pas-que-sigue-creciendo/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/10/Ariel-Gonzalez-gerente-comercial-Galicia-Seguros.jpg"
+      "url": "https://elseguroenaccion.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
+      "imagen": ""
     },
     {
       "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
@@ -324,15 +351,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Guidewire completó la adquisición de hyperexponential",
-      "resumen": "Con hyperexponential de Guidewire, los agentes de IA colaboran con suscriptores y actuarios para evaluar el riesgo individual y acumulado, determinar su precio y tomar mejores decisiones a mayor escala y con mayor…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/guidewire-completo-la-adquisicion-de-hyperexponential/",
-      "imagen": ""
-    },
-    {
       "titulo": "Los seguros que protegen a las pymes agroindustriales",
       "resumen": "",
       "fuente": "Informe Operadores",
@@ -340,24 +358,6 @@
       "fecha": "2026-12-17",
       "url": "https://informeoperadores.com.ar/2026/12/17/los-seguros-que-protegen-a-las-pymes-agroindustriales/",
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
-    },
-    {
-      "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
-      "resumen": "La economía argentina enfrenta un 2027 marcado por desafíos políticos, financieros y productivos. La recuperación del crecimiento, la acumulación de reservas y el acceso al financiamiento serán determinantes para…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los desafíos del 2027, entre las elecciones y el consumo apagado",
-      "resumen": "Bancos y aseguradoras enfrentarán un 2027 marcado por la incertidumbre electoral y la debilidad del consumo. La expansión del crédito, la penetración de los seguros y la transformación tecnológica serán ejes…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://nbs.ar/los-desafios-del-2027-entre-las-elecciones-y-el-consumo-apagado/",
-      "imagen": ""
     }
   ]
 }
