@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T11:40-03:00",
+  "actualizado": "2026-12-21T08:54-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -12,21 +12,21 @@
       "imagen": ""
     },
     {
-      "titulo": "El mapa del seguro argentino revela dónde se concentra el 60% del negocio y qué provincias lideran cada ramo",
-      "resumen": "La SSN publicó su informe de Distribución Geográfica de la Producción correspondiente al ejercicio 2025-2026, que muestra un mercado de más de $27,2 billones en primas. Buenos Aires y CABA concentran casi el 60% del…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-17",
-      "url": "https://100seguro.com.ar/el-mapa-del-seguro-argentino-revela-donde-se-concentra-el-60-del-negocio-y-que-provincias-lideran-cada-ramo/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Grafico-1-Donde-se-concentra-el-negocio-asegurador.png"
-    },
-    {
       "titulo": "AMPAS inauguró sede propia en Mar del Plata y refuerza su rol",
       "resumen": "AMPAS inauguró su nueva sede propia en 14 de Julio 3359, Mar del Plata, en una jornada con exámenes y acto institucional junto a FAPASA, COPAPROSE y la SSN, marcando una nueva etapa para los Productores Asesores de…",
       "fuente": "Mercado y Seguros",
       "categoria": "Regulación",
       "fecha": "2026-12-19",
       "url": "https://mercadosyseguros.com/ampas-inauguro-sede-propia-en-mar-del-plata-y-refuerza-su-rol/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Autos eléctricos y seguros: baterías, riesgos y coberturas",
+      "resumen": "La investigación de Romina Marcovecchio y Jorge Tarling analiza cómo el avance de los autos eléctricos en Argentina impacta en baterías, cargadores, riesgos asegurables y estadísticas recientes del mercado de seguros.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-20",
+      "url": "https://mercadosyseguros.com/autos-electricos-y-seguros-baterias-riesgos-y-coberturas/",
       "imagen": ""
     }
   ],
@@ -143,6 +143,15 @@
     "NnzyG0msD0Y"
   ],
   "noticias": [
+    {
+      "titulo": "Barbara Russo: “La innovación debe potenciar el conocimiento y el trabajo de las personas”",
+      "resumen": "Bárbara Russo, gerenta de Marketing y Publicidad de Provincia ART, repasa sus más de 20 años de trayectoria en la compañía y analiza los desafíos para 2027, con foco en inteligencia artificial, transformación digital,…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-21",
+      "url": "https://nbs.ar/barbara-russo-provincia-art-innovacion-marketing-2027/",
+      "imagen": ""
+    },
     {
       "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
       "resumen": "La SSN prohibió a Libra Seguros emitir nuevos contratos tras detectar un déficit de cobertura de $9.522.705.000 al 30/09/2026 y le dio 15 días corridos para presentar un Plan de Recomposición.",
@@ -297,15 +306,6 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Grafico-1-Donde-se-concentra-el-negocio-asegurador.png"
     },
     {
-      "titulo": "Cierre de año con un cóctel que reunió a dirigentes y referentes del mercado",
-      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/cierre-de-ano-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
-      "imagen": ""
-    },
-    {
       "titulo": "Galicia Seguros cierra 2026 con una red de PAS que sigue creciendo",
       "resumen": "La compañía repasa un año de desarrollo federal, con foco en el crecimiento de herramientas digitales y acompañamiento comercial que potenció el crecimiento de los Productores Asesores de Seguros y grandes brokers.",
       "fuente": "100% Seguro",
@@ -313,15 +313,6 @@
       "fecha": "2026-12-17",
       "url": "https://100seguro.com.ar/galicia-seguros-cierra-2026-con-una-red-de-pas-que-sigue-creciendo/",
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/10/Ariel-Gonzalez-gerente-comercial-Galicia-Seguros.jpg"
-    },
-    {
-      "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
-      "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
-      "imagen": ""
     },
     {
       "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
@@ -351,12 +342,21 @@
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
     },
     {
-      "titulo": "IF-2026-119785664-APN-GEYE#SSN -APN-GA#SSN Circular Distribución Geográfica 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/if-2026-119785664-apn-geyessn-apn-gassn-circular-distribucion-geografica-2026/",
+      "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
+      "resumen": "La economía argentina enfrenta un 2027 marcado por desafíos políticos, financieros y productivos. La recuperación del crecimiento, la acumulación de reservas y el acceso al financiamiento serán determinantes para…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Los desafíos del 2027, entre las elecciones y el consumo apagado",
+      "resumen": "Bancos y aseguradoras enfrentarán un 2027 marcado por la incertidumbre electoral y la debilidad del consumo. La expansión del crédito, la penetración de los seguros y la transformación tecnológica serán ejes…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://nbs.ar/los-desafios-del-2027-entre-las-elecciones-y-el-consumo-apagado/",
       "imagen": ""
     }
   ]
