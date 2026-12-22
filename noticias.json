@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T14:59-03:00",
+  "actualizado": "2026-12-22T08:35-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -12,21 +12,21 @@
       "imagen": ""
     },
     {
-      "titulo": "Resultados por grupo asegurador: pérdidas a septiembre 2026",
-      "resumen": "A septiembre de 2026, los grupos de seguros Patrimoniales y Mixtas (sin ART, Vida ni Retiro) registraron $4,04 billones en primas y un resultado final negativo de $312.500 millones, con fuerte impacto del RECPAM.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://mercadosyseguros.com/resultados-por-grupo-asegurador-perdidas-a-septiembre-2026/",
+      "titulo": "Galicia Seguros finaliza 2026 con el canal de PAS como el principal motor de crecimiento de la compañía",
+      "resumen": "Galicia Seguros cerró 2026 con el canal de productores asesores de seguros y brókers como principal motor de crecimiento, alcanzando el 41% de su producción total mediante una estrategia de digitalización, desarrollo…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-22",
+      "url": "https://nbs.ar/galicia-seguros-crecimiento-canal-pas-2026/",
       "imagen": ""
     },
     {
-      "titulo": "Experta Seguros busca entrar al top 5 del mercado argentino",
-      "resumen": "Experta Seguros y Experta ART cerraron 2025/2026 por encima de sus metas, impulsan el cross-selling con ART, lanzan salud prestacional y apuntan a estar entre los cinco mayores grupos aseguradores del país en 2027.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://mercadosyseguros.com/experta-seguros-busca-entrar-al-top-5-del-mercado-argentino/",
+      "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros juntas en el Demo Day de LinkUp",
+      "resumen": "La Cámara Insurtech Argentina y La Segunda Seguros participaron del Demo Day de LinkUp, una iniciativa de innovación abierta que promueve la colaboración tecnológica. Klimber, AdminSE y Netrix Global fueron las empresas…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-22",
+      "url": "https://nbs.ar/camara-insurtech-argentina-la-segunda-demo-day-linkup/",
       "imagen": ""
     }
   ],
@@ -143,6 +143,24 @@
     "NnzyG0msD0Y"
   ],
   "noticias": [
+    {
+      "titulo": "Galicia Seguros finaliza 2026 con el canal de PAS como el principal motor de crecimiento de la compañía",
+      "resumen": "Galicia Seguros cerró 2026 con el canal de productores asesores de seguros y brókers como principal motor de crecimiento, alcanzando el 41% de su producción total mediante una estrategia de digitalización, desarrollo…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-22",
+      "url": "https://nbs.ar/galicia-seguros-crecimiento-canal-pas-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros juntas en el Demo Day de LinkUp",
+      "resumen": "La Cámara Insurtech Argentina y La Segunda Seguros participaron del Demo Day de LinkUp, una iniciativa de innovación abierta que promueve la colaboración tecnológica. Klimber, AdminSE y Netrix Global fueron las empresas…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-22",
+      "url": "https://nbs.ar/camara-insurtech-argentina-la-segunda-demo-day-linkup/",
+      "imagen": ""
+    },
     {
       "titulo": "Resultados por grupo asegurador: pérdidas a septiembre 2026",
       "resumen": "A septiembre de 2026, los grupos de seguros Patrimoniales y Mixtas (sin ART, Vida ni Retiro) registraron $4,04 billones en primas y un resultado final negativo de $312.500 millones, con fuerte impacto del RECPAM.",
@@ -340,24 +358,6 @@
       "fecha": "2026-12-17",
       "url": "https://elseguroenaccion.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
       "imagen": ""
-    },
-    {
-      "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
-      "resumen": "Un informe de PyME Protegida identifica al granizo, los anegamientos y los robos como los principales riesgos que preocupan a los productores agropecuarios, en una campaña marcada por El Niño y la necesidad de…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://nbs.ar/riesgos-agropecuarios-granizo-anegamientos-robos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los seguros que protegen a las pymes agroindustriales",
-      "resumen": "",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://informeoperadores.com.ar/2026/12/17/los-seguros-que-protegen-a-las-pymes-agroindustriales/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
     }
   ]
 }
