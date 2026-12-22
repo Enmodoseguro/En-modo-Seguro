@@ -1,14 +1,23 @@
 {
-  "actualizado": "2026-12-22T08:35-03:00",
+  "actualizado": "2026-12-22T13:05-03:00",
   "total": 24,
   "destacadas": [
     {
-      "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
-      "resumen": "La SSN prohibió a Libra Seguros emitir nuevos contratos tras detectar un déficit de cobertura de $9.522.705.000 al 30/09/2026 y le dio 15 días corridos para presentar un Plan de Recomposición.",
+      "titulo": "Allianz Argentina nombra a Leonardo Fernández como COO",
+      "resumen": "Allianz Argentina nombró a Leonardo Fernández como nuevo director de Operaciones (COO). Liderará la estrategia operativa, la digitalización de procesos y la mejora del servicio en el mercado asegurador local.",
       "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-20",
-      "url": "https://mercadosyseguros.com/ssn-prohibe-a-libra-seguros-nuevos-contratos-por-fuerte-deficit/",
+      "categoria": "Innovación",
+      "fecha": "2026-12-22",
+      "url": "https://mercadosyseguros.com/allianz-argentina-nombra-a-leonardo-fernandez-como-coo/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguro de auto en diciembre: por qué conviene revisarlo antes de viajar",
+      "resumen": "En diciembre aumentan los viajes largos y revisar el seguro de auto se vuelve clave. Coberturas, asistencia en ruta, documentación y revisión mecánica, punto por punto.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-22",
+      "url": "https://mercadosyseguros.com/seguro-de-auto-en-diciembre-por-que-conviene-revisarlo-antes-de-viajar/",
       "imagen": ""
     },
     {
@@ -18,15 +27,6 @@
       "categoria": "Innovación",
       "fecha": "2026-12-22",
       "url": "https://nbs.ar/galicia-seguros-crecimiento-canal-pas-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros juntas en el Demo Day de LinkUp",
-      "resumen": "La Cámara Insurtech Argentina y La Segunda Seguros participaron del Demo Day de LinkUp, una iniciativa de innovación abierta que promueve la colaboración tecnológica. Klimber, AdminSE y Netrix Global fueron las empresas…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-22",
-      "url": "https://nbs.ar/camara-insurtech-argentina-la-segunda-demo-day-linkup/",
       "imagen": ""
     }
   ],
@@ -144,6 +144,33 @@
   ],
   "noticias": [
     {
+      "titulo": "Mapfre Argentina cumple 25 años de voluntariado corporativo",
+      "resumen": "Mapfre Argentina fue reconocida en 2024 por sus 25 años de voluntariado corporativo, con programas de educación financiera, seguridad vial y apoyo social en todo el país.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-22",
+      "url": "https://mercadosyseguros.com/mapfre-argentina-cumple-25-anos-de-voluntariado-corporativo/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Allianz Argentina nombra a Leonardo Fernández como COO",
+      "resumen": "Allianz Argentina nombró a Leonardo Fernández como nuevo director de Operaciones (COO). Liderará la estrategia operativa, la digitalización de procesos y la mejora del servicio en el mercado asegurador local.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-22",
+      "url": "https://mercadosyseguros.com/allianz-argentina-nombra-a-leonardo-fernandez-como-coo/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguro de auto en diciembre: por qué conviene revisarlo antes de viajar",
+      "resumen": "En diciembre aumentan los viajes largos y revisar el seguro de auto se vuelve clave. Coberturas, asistencia en ruta, documentación y revisión mecánica, punto por punto.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-22",
+      "url": "https://mercadosyseguros.com/seguro-de-auto-en-diciembre-por-que-conviene-revisarlo-antes-de-viajar/",
+      "imagen": ""
+    },
+    {
       "titulo": "Galicia Seguros finaliza 2026 con el canal de PAS como el principal motor de crecimiento de la compañía",
       "resumen": "Galicia Seguros cerró 2026 con el canal de productores asesores de seguros y brókers como principal motor de crecimiento, alcanzando el 41% de su producción total mediante una estrategia de digitalización, desarrollo…",
       "fuente": "NBS",
@@ -243,15 +270,6 @@
       "imagen": ""
     },
     {
-      "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
-      "resumen": "La SSN prohibió a Libra Seguros emitir nuevos contratos tras detectar un déficit de cobertura de $9.522.705.000 al 30/09/2026 y le dio 15 días corridos para presentar un Plan de Recomposición.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-20",
-      "url": "https://mercadosyseguros.com/ssn-prohibe-a-libra-seguros-nuevos-contratos-por-fuerte-deficit/",
-      "imagen": ""
-    },
-    {
       "titulo": "Autos eléctricos y seguros: baterías, riesgos y coberturas",
       "resumen": "La investigación de Romina Marcovecchio y Jorge Tarling analiza cómo el avance de los autos eléctricos en Argentina impacta en baterías, cargadores, riesgos asegurables y estadísticas recientes del mercado de seguros.",
       "fuente": "Mercado y Seguros",
@@ -261,39 +279,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Gasto en IA en seguros se acelera, pero el retorno sigue lejos",
-      "resumen": "El informe «KPMG Global Insurance CEO Outlook 2026» muestra que las aseguradoras elevan fuerte el gasto en IA, pero solo el 1% ve retornos cuantificables, en un contexto de alta presión regulatoria y guerra por talento.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-20",
-      "url": "https://mercadosyseguros.com/gasto-en-ia-en-seguros-se-acelera-pero-el-retorno-sigue-lejos/",
-      "imagen": ""
-    },
-    {
       "titulo": "Chubb: cómo planifican y se aseguran las pymes argentinas",
       "resumen": "El Barómetro de Pymes de Chubb en Argentina muestra que el 44% de las pymes planifica a mediano plazo, el 29% prioriza eficiencia operativa y el 48% considera clave contar con seguros para proteger sus activos y crecer.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
       "fecha": "2026-12-20",
       "url": "https://mercadosyseguros.com/chubb-como-planifican-y-se-aseguran-las-pymes-argentinas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguro global: IAIS reporta resiliencia y nuevos riesgos",
-      "resumen": "La IAIS informó que en 2025 el seguro global superó los 45 billones de dólares en activos, mantuvo solvencia sólida y elevó primas 8,4 %, pero bajo riesgos crecientes de crédito privado, AIR, geopolítica y tecnología.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-19",
-      "url": "https://mercadosyseguros.com/seguro-global-iais-reporta-resiliencia-y-nuevos-riesgos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguros de hogar en Argentina: coberturas más amplias y digitales",
-      "resumen": "En Argentina, los seguros de hogar suman asistencias 24/7, protección para celulares, bicicletas y mascotas, y planes flexibles para propietarios e inquilinos, con fuerte impulso de la contratación digital.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-19",
-      "url": "https://mercadosyseguros.com/seguros-de-hogar-en-argentina-coberturas-mas-amplias-y-digitales/",
       "imagen": ""
     },
     {
@@ -342,21 +333,30 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Reconocimiento-a-Gustavo-Krieger.jpg"
     },
     {
-      "titulo": "Cierre de año con un cóctel que reunió a dirigentes y referentes del mercado",
-      "resumen": "Tras la Asamblea General Ordinaria, FAPASA reunió en un encuentro institucional a dirigentes de las APAS de todo el país, autoridades de la SSN, referentes del CIDeS, representantes de cámaras aseguradoras y periodistas…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
+      "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
+      "resumen": "Un informe de PyME Protegida identifica al granizo, los anegamientos y los robos como los principales riesgos que preocupan a los productores agropecuarios, en una campaña marcada por El Niño y la necesidad de…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
       "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/cierre-de-ano-con-un-coctel-que-reunio-a-dirigentes-y-referentes-del-mercado/",
+      "url": "https://nbs.ar/riesgos-agropecuarios-granizo-anegamientos-robos/",
       "imagen": ""
     },
     {
-      "titulo": "FAPASA renovó autoridades: Zottos asumió la presidencia y Decarre cerró seis años de gestión",
-      "resumen": "La Asamblea General Ordinaria de FAPASA renovó parcialmente sus autoridades y eligió por unanimidad a Jorge L. Zottos como presidente para un nuevo mandato. La jornada también marcó el cierre de los seis años de…",
-      "fuente": "El Seguro en Acción",
+      "titulo": "Los seguros que protegen a las pymes agroindustriales",
+      "resumen": "",
+      "fuente": "Informe Operadores",
       "categoria": "Mercado",
       "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/fapasa-renovo-autoridades-zottos-asumio-la-presidencia-y-decarre-cerro-seis-anos-de-gestion/",
+      "url": "https://informeoperadores.com.ar/2026/12/17/los-seguros-que-protegen-a-las-pymes-agroindustriales/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
+    },
+    {
+      "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
+      "resumen": "La economía argentina enfrenta un 2027 marcado por desafíos políticos, financieros y productivos. La recuperación del crecimiento, la acumulación de reservas y el acceso al financiamiento serán determinantes para…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-16",
+      "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
       "imagen": ""
     }
   ]
