@@ -1,25 +1,7 @@
 {
-  "actualizado": "2026-12-23T08:28-03:00",
+  "actualizado": "2026-12-23T12:52-03:00",
   "total": 24,
   "destacadas": [
-    {
-      "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
-      "resumen": "La medida modifica las condiciones contractuales, aclara el alcance de las disposiciones vigentes y establece que serán exigibles a partir del 1° de julio de 2027. La Superintendencia de Seguros de la Nación (SSN) dictó…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-actualiza-la-normativa-del-seguro-para-vehiculos-destinados-al-transporte-de-pasajeros/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La SSN define el nuevo régimen normativo para el seguro de vehículos automotores y remolcados",
-      "resumen": "La Resolución 542 establece pautas para las coberturas de Casco, otorga mayor flexibilidad a las aseguradoras para diseñar sus productos y mantiene las condiciones obligatorias para la cobertura de Responsabilidad…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-define-el-nuevo-regimen-normativo-para-el-seguro-de-vehiculos-automotores-y-remolcados/",
-      "imagen": ""
-    },
     {
       "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
       "resumen": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
@@ -27,6 +9,24 @@
       "categoria": "Regulación",
       "fecha": "2026-12-22",
       "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN redefine el seguro para transporte de pasajeros y posterga nuevas exigencias hasta julio de 2027",
+      "resumen": "RESOLUCIÓN SSN 541/2026.- La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de pasajeros, con modificaciones…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/la-ssn-redefine-el-seguro-para-transporte-de-pasajeros-y-posterga-nuevas-exigencias-hasta-julio-de-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030 – APROBADA",
+      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
       "imagen": ""
     }
   ],
@@ -144,30 +144,84 @@
   ],
   "noticias": [
     {
-      "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
-      "resumen": "La medida modifica las condiciones contractuales, aclara el alcance de las disposiciones vigentes y establece que serán exigibles a partir del 1° de julio de 2027. La Superintendencia de Seguros de la Nación (SSN) dictó…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-actualiza-la-normativa-del-seguro-para-vehiculos-destinados-al-transporte-de-pasajeros/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La SSN define el nuevo régimen normativo para el seguro de vehículos automotores y remolcados",
-      "resumen": "La Resolución 542 establece pautas para las coberturas de Casco, otorga mayor flexibilidad a las aseguradoras para diseñar sus productos y mantiene las condiciones obligatorias para la cobertura de Responsabilidad…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-define-el-nuevo-regimen-normativo-para-el-seguro-de-vehiculos-automotores-y-remolcados/",
-      "imagen": ""
-    },
-    {
       "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030 – APROBADA",
       "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
       "fuente": "NBS",
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Esta Navidad, ¿quién trae el vitel toné?",
+      "resumen": "La SRT trae las estadísticas, los abogados sus cuestionamientos, las ART sus números, los empleadores sus costos y los trabajadores sus reclamos. Todos tienen algo para poner sobre la mesa. Pero ¿estamos construyendo…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/esta-navidad-quien-trae-el-vitel-tone/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguridad vial y seguros: una deuda de responsabilidad social",
+      "resumen": "La siniestralidad vial en Argentina expone anomia, falta de conciencia y baja cobertura de seguros obligatorios. La nota analiza el rol del Estado, de los conductores y de los seguros en la prevención.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://mercadosyseguros.com/seguridad-vial-y-seguros-una-deuda-de-responsabilidad-social/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Cámara Insurtech y La Segunda Seguros premian innovación digital",
+      "resumen": "La Cámara Insurtech Argentina y La Segunda Seguros eligieron a Klimber, AdminSE y Netrix Global como ganadoras de LinkUp 2026, entre 38 empresas que propusieron soluciones de seguros embebidos, automatización con IA y…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-23",
+      "url": "https://mercadosyseguros.com/camara-insurtech-y-la-segunda-seguros-premian-innovacion-digital/",
+      "imagen": ""
+    },
+    {
+      "titulo": "IA generativa en seguros: 40% de proyectos se cancelan",
+      "resumen": "Un estudio global revela que el 40% de los proyectos de IA generativa en aseguradoras se cancela por falta de casos de uso claros, riesgos de datos y problemas de integración.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://mercadosyseguros.com/ia-generativa-en-seguros-40-de-proyectos-se-cancelan/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Informe del mercado de seguros en América Latina 2026",
+      "resumen": "El informe de mercado de seguros en América Latina 2026 analiza proyecciones de crecimiento, rentabilidad, regulación y tendencias por ramos en la región.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://mercadosyseguros.com/informe-del-mercado-de-seguros-en-america-latina-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Distribución geográfica de la producción: seis de cada diez pesos de primas se originan en Buenos Aires y CABA",
+      "resumen": "La nueva estadística interactiva muestra cómo se reparte geográficamente la producción de seguros, con datos a junio de 2026, y permite comparar a cada aseguradora con el mercado El seguro argentino tiene un mapa, y ese…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/distribucion-geografica-de-la-produccion-seis-de-cada-diez-pesos-de-primas-se-originan-en-buenos-aires-y-caba/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Diego Peverelli y Gilda Caputto: red nacional de productores y prevención del fraude",
+      "resumen": "Diego Peverelli y Gilda Caputto, productores asesores y organizadores de la red nacional Peverelli Caputo, dialogan con Aníbal Cejas sobre el acompañamiento a los productores en todo el país, la importancia de la…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/diego-peverelli-y-gilda-caputto-red-nacional-de-productores-y-prevencion-del-fraude/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Pérdida total económica: un cambio de paradigma en el seguro automotor",
+      "resumen": "Una oportunidad para mejorar la eficiencia de las aseguradoras, reducir los costos siniestrales y modernizar los procesos de liquidación, sin descuidar la seguridad vial y la prevención del fraude. Por Marcelo Lohrmann…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/perdida-total-economica-un-cambio-de-paradigma-en-el-seguro-automotor/",
       "imagen": ""
     },
     {
@@ -207,31 +261,22 @@
       "imagen": ""
     },
     {
-      "titulo": "Grupo Sancor Seguros y Pacto Global Argentina convocaron a empresas santafesinas a un debate sobre sustentabilidad y competitividad en los negocios",
-      "resumen": "La cooperativa recibió en Sunchales a referentes empresariales de la provincia para compartir experiencias vinculadas con sostenibilidad, competitividad, economía circular y los desafíos que plantea el escenario…",
-      "fuente": "El Seguro en Acción",
+      "titulo": "Mapfre renueva hasta 2030 su patrocinio con la CONMEBOL Libertadores y amplía su alcance",
+      "resumen": "La compañía da continuidad a la alianza que inició en 2024 con la principal competencia de clubes de Sudamérica y suma nuevos torneos, entre ellos la CONMEBOL Libertadores Femenina. Mapfre renovó hasta 2030 su acuerdo…",
+      "fuente": "Informe Operadores",
       "categoria": "Mercado",
       "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/grupo-sancor-seguros-y-pacto-global-argentina-convocaron-a-empresas-santafesinas-a-un-debate-sobre-sustentabilidad-y-competitividad-en-los-negocios/",
-      "imagen": ""
+      "url": "https://informeoperadores.com.ar/2026/12/23/mapfre-renueva-hasta-2030-su-patrocinio-con-la-conmebol-libertadores-y-amplia-su-alcance/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Mapfre-CONMEBOL-600x400.jpg"
     },
     {
-      "titulo": "Alejandro Simón: 80 años de Sancor Seguros, litigiosidad laboral, IA y perspectivas 2027",
-      "resumen": "Alejandro Simón, CEO del Grupo Sancor Seguros, dialoga con Aníbal Cejas sobre el balance del año en el marco del 80° aniversario del grupo, la expansión regional, los desafíos de la litigiosidad en ART y el impacto de…",
-      "fuente": "El Seguro en Acción",
+      "titulo": "Grupo Sancor Seguros llevó a sus Productores Asesores a vivir una experiencia de campeones",
+      "resumen": "En el marco de su programa de incentivos Ganá Más, la compañía premió a los ganadores del primer cuatrimestre con una experiencia vinculada al automovilismo que combinó adrenalina y momentos para compartir. Del 13 al 15…",
+      "fuente": "Informe Operadores",
       "categoria": "Mercado",
       "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/alejandro-simon-80-anos-de-sancor-seguros-litigiosidad-laboral-ia-y-perspectivas-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Distribución geográfica de la producción: seis de cada diez pesos de primas se originan en Buenos Aires y CABA",
-      "resumen": "La nueva estadística interactiva muestra cómo se reparte geográficamente la producción de seguros, con datos a junio de 2026, y permite comparar a cada aseguradora con el mercado El seguro argentino tiene un mapa, y ese…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/distribucion-geografica-de-la-produccion-seis-de-cada-diez-pesos-de-primas-se-originan-en-buenos-aires-y-caba/",
-      "imagen": ""
+      "url": "https://informeoperadores.com.ar/2026/12/23/grupo-sancor-seguros-llevo-a-sus-productores-asesores-a-vivir-una-experiencia-de-campeones/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Balcarce-Dia2-358.jpg-1-600x400.jpeg"
     },
     {
       "titulo": "José Manuel Urdiroz: “Argentina continúa siendo un país con un enorme potencial de desarrollo asegurador”",
@@ -241,6 +286,33 @@
       "fecha": "2026-12-23",
       "url": "https://nbs.ar/jose-manuel-urdiroz-triunfo-seguros-perspectivas-2027/",
       "imagen": ""
+    },
+    {
+      "titulo": "Catamarca se convirtió en la 19ª jurisdicción en adherir a la Ley 27.348",
+      "resumen": "El Senado provincial dio sanción definitiva a la Ley 5.986, mediante la cual Catamarca adhiere a la Ley Complementaria de la Ley sobre Riesgos del Trabajo. La medida alcanzará, en una primera etapa, a los trabajadores…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-23",
+      "url": "https://100seguro.com.ar/catamarca-se-convirtio-en-la-19a-jurisdiccion-en-adherir-a-la-ley-27-348/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Primeras 800 ediciones. Una excelente forma de terminar 2026.",
+      "resumen": "Seguimos sumando. Seguimos informando. Seguimos difundiendo la opinión y novedades de especialistas, profesionales, funcionarios y empresas que hacen a la dinámica de un mercado asegurador que trabaja en busca del…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/primeras-800-ediciones-una-excelente-forma-de-terminar-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Un reconocimiento que nos llena de orgullo.",
+      "resumen": "En el marco de la celebración del 25.º aniversario de Advisor’s Insurance Broker, nuestro presidente, Gustavo Krieger, fue distinguido por su destacada trayectoria y su contribución al desarrollo del mercado de seguros…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://informeoperadores.com.ar/2026/12/23/un-reconocimiento-que-nos-llena-de-orgullo/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Advisors-Insurance-Broker-AFIANZADORA-600x375.jpg"
     },
     {
       "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
@@ -286,78 +358,6 @@
       "fecha": "2026-12-22",
       "url": "https://mercadosyseguros.com/allianz-argentina-nombra-a-leonardo-fernandez-como-coo/",
       "imagen": ""
-    },
-    {
-      "titulo": "Seguro de auto en diciembre: por qué conviene revisarlo antes de viajar",
-      "resumen": "En diciembre aumentan los viajes largos y revisar el seguro de auto se vuelve clave. Coberturas, asistencia en ruta, documentación y revisión mecánica, punto por punto.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://mercadosyseguros.com/seguro-de-auto-en-diciembre-por-que-conviene-revisarlo-antes-de-viajar/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AIDA Argentina y FAPASA firmaron un convenio de capacitación y difusión del seguro",
-      "resumen": "El acuerdo, firmado el pasado 9 de diciembre, consolida cuatro años de trabajo conjunto y proyecta nuevas actividades académicas y eventos en todo el país durante 2027. Así, ambas instituciones otorgan un marco formal a…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/aida-argentina-y-fapasa-firmaron-un-convenio-de-capacitacion-y-difusion-del-seguro/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/aida-1-1024x795-1.jpg"
-    },
-    {
-      "titulo": "Fiestas de fin de año: 10 recomendaciones para manejar más seguros",
-      "resumen": "Las fiestas de fin de año son una época en la que es importante tomar precauciones adicionales al volante. Las altas temperaturas, el tránsito intenso y las apuradas propias de esta época pueden generar mayor estrés y…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/fiestas-de-fin-de-ano-10-recomendaciones-para-manejar-mas-seguros/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Innovación y prevención: Federación Patronal ART realiza evaluaciones ergonómicas en la impresora 3D de hormigón de Techint",
-      "resumen": "El equipo técnico de la aseguradora analizó los puestos de trabajo vinculados a esta tecnología disruptiva, reafirmando la importancia de la gestión preventiva anticipatoria frente a los desafíos de la industria 4.0.",
-      "fuente": "100% Seguro",
-      "categoria": "Innovación",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/innovacion-y-prevencion-federacion-patronal-art-realiza-evaluaciones-ergonomicas-en-la-impresora-3d-de-hormigon-de-techint/",
-      "imagen": ""
-    },
-    {
-      "titulo": "ADEAA realizó su tradicional brindis de fin de año",
-      "resumen": "“Tenemos que poder entrar en la nueva economía que nos está planteando la Argentina, una economía de futuro, de crecimiento que va a proyectar a nuestra industria a donde tiene que estar” sostuvo Aldo Álvarez,…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://informeoperadores.com.ar/2026/12/22/adeaa-realizo-su-tradicional-brindis-de-fin-de-ano/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/image010.jpg"
-    },
-    {
-      "titulo": "Galicia Seguros finaliza 2026 con el canal de PAS como el principal motor de crecimiento de la compañía",
-      "resumen": "Galicia Seguros cerró 2026 con el canal de productores asesores de seguros y brókers como principal motor de crecimiento, alcanzando el 41% de su producción total mediante una estrategia de digitalización, desarrollo…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-22",
-      "url": "https://nbs.ar/galicia-seguros-crecimiento-canal-pas-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La Cámara Insurtech Argentina y La Segunda Seguros juntas en el Demo Day de LinkUp",
-      "resumen": "La Cámara Insurtech Argentina y La Segunda Seguros participaron del Demo Day de LinkUp, una iniciativa de innovación abierta que promueve la colaboración tecnológica. Klimber, AdminSE y Netrix Global fueron las empresas…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-22",
-      "url": "https://nbs.ar/camara-insurtech-argentina-la-segunda-demo-day-linkup/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Movilidad eléctrica en Argentina: Los desafíos de la recarga en hogares y edificios",
-      "resumen": "El crecimiento del parque automotor sustentable traslada la recarga de baterías a casas y edificios, donde el uso de conexiones domésticas inadecuadas genera riesgos eléctricos, conflictos consorciales y posibles…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://informeoperadores.com.ar/2026/12/22/movilidad-electrica-en-argentina-los-desafios-de-la-recarga-en-hogares-y-edificios/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/movilidad-electrica-LPS-600x400.jpg"
     }
   ]
 }
