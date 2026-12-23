@@ -1,36 +1,60 @@
 {
-  "actualizado": "2026-12-22T13:05-03:00",
+  "actualizado": "2026-12-23T08:28-03:00",
   "total": 24,
   "destacadas": [
     {
-      "titulo": "Allianz Argentina nombra a Leonardo Fernández como COO",
-      "resumen": "Allianz Argentina nombró a Leonardo Fernández como nuevo director de Operaciones (COO). Liderará la estrategia operativa, la digitalización de procesos y la mejora del servicio en el mercado asegurador local.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-22",
-      "url": "https://mercadosyseguros.com/allianz-argentina-nombra-a-leonardo-fernandez-como-coo/",
+      "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
+      "resumen": "La medida modifica las condiciones contractuales, aclara el alcance de las disposiciones vigentes y establece que serán exigibles a partir del 1° de julio de 2027. La Superintendencia de Seguros de la Nación (SSN) dictó…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-actualiza-la-normativa-del-seguro-para-vehiculos-destinados-al-transporte-de-pasajeros/",
       "imagen": ""
     },
     {
-      "titulo": "Seguro de auto en diciembre: por qué conviene revisarlo antes de viajar",
-      "resumen": "En diciembre aumentan los viajes largos y revisar el seguro de auto se vuelve clave. Coberturas, asistencia en ruta, documentación y revisión mecánica, punto por punto.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://mercadosyseguros.com/seguro-de-auto-en-diciembre-por-que-conviene-revisarlo-antes-de-viajar/",
+      "titulo": "La SSN define el nuevo régimen normativo para el seguro de vehículos automotores y remolcados",
+      "resumen": "La Resolución 542 establece pautas para las coberturas de Casco, otorga mayor flexibilidad a las aseguradoras para diseñar sus productos y mantiene las condiciones obligatorias para la cobertura de Responsabilidad…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-define-el-nuevo-regimen-normativo-para-el-seguro-de-vehiculos-automotores-y-remolcados/",
       "imagen": ""
     },
     {
-      "titulo": "Galicia Seguros finaliza 2026 con el canal de PAS como el principal motor de crecimiento de la compañía",
-      "resumen": "Galicia Seguros cerró 2026 con el canal de productores asesores de seguros y brókers como principal motor de crecimiento, alcanzando el 41% de su producción total mediante una estrategia de digitalización, desarrollo…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
+      "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
+      "resumen": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
       "fecha": "2026-12-22",
-      "url": "https://nbs.ar/galicia-seguros-crecimiento-canal-pas-2026/",
+      "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
       "imagen": ""
     }
   ],
   "normas": [
+    {
+      "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
+      "resumen": "La medida modifica las condiciones contractuales, aclara el alcance de las disposiciones vigentes y establece que serán exigibles a partir del 1° de julio de 2027. La Superintendencia de Seguros de la Nación (SSN) dictó…",
+      "fuente": "El Seguro en Acción",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-actualiza-la-normativa-del-seguro-para-vehiculos-destinados-al-transporte-de-pasajeros/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "La SSN define el nuevo régimen normativo para el seguro de vehículos automotores y remolcados",
+      "resumen": "La Resolución 542 establece pautas para las coberturas de Casco, otorga mayor flexibilidad a las aseguradoras para diseñar sus productos y mantiene las condiciones obligatorias para la cobertura de Responsabilidad…",
+      "fuente": "El Seguro en Acción",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-define-el-nuevo-regimen-normativo-para-el-seguro-de-vehiculos-automotores-y-remolcados/",
+      "organismo": "ssn"
+    },
+    {
+      "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
+      "resumen": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
+      "fuente": "100% Seguro",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
+      "organismo": "ssn"
+    },
     {
       "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
       "resumen": "La SSN prohibió a Libra Seguros emitir nuevos contratos tras detectar un déficit de cobertura de $9.522.705.000 al 30/09/2026 y le dio 15 días corridos para presentar un Plan de Recomposición.",
@@ -56,22 +80,6 @@
       "organismo": "ssn"
     },
     {
-      "titulo": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
-      "resumen": "RESOLUCIÓN SSN 527/2026.- La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
-      "fuente": "100% Seguro",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
-      "organismo": "ssn"
-    },
-    {
-      "titulo": "La SSN prohibió a Libra Seguros celebrar nuevos contratos por un déficit de cobertura de casi $9.523 millones",
-      "resumen": "Mediante la Resolución 522/2026, el organismo de control intensificó las medidas cautelares sobre la aseguradora, que ya tenía una inhibición general de bienes, y le dio 15 días corridos para presentar un Plan de…",
-      "fuente": "El Seguro en Acción",
-      "fecha": "2026-12-13",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-prohibio-a-libra-seguros-celebrar-nuevos-contratos-por-un-deficit-de-cobertura-de-casi-9-523-millones/",
-      "organismo": "ssn"
-    },
-    {
       "titulo": "Radar de Litigiosidad de la SRT: datos por provincia y costo del juicio",
       "resumen": "La SRT lanzó el Radar de Riesgo de la Litigiosidad, una plataforma pública con datos por provincia sobre juicios por accidentes de trabajo y enfermedades profesionales, indicadores como la brecha pericial y estimaciones…",
       "fuente": "Mercado y Seguros",
@@ -94,14 +102,6 @@
       "fecha": "2026-12-10",
       "url": "https://mercadosyseguros.com/srt-aprueba-plataforma-de-notificaciones-electronicas-de-serena-art/",
       "organismo": "srt"
-    },
-    {
-      "titulo": "La SSN levantó la inhibición de bienes a una aseguradora tras regularizar su situación patrimonial",
-      "resumen": "RESOLUCIÓN SSN 514/2026.- La Superintendencia de Seguros de la Nación (SSN) resolvió levantar la inhibición general de bienes que pesaba sobre Compagnie Française d’Assurance pour le Commerce Extérieur (Coface Sucursal…",
-      "fuente": "100% Seguro",
-      "fecha": "2026-12-09",
-      "url": "https://100seguro.com.ar/la-ssn-levanto-la-inhibicion-de-bienes-a-una-aseguradora-tras-regularizar-su-situacion-patrimonial/",
-      "organismo": "ssn"
     },
     {
       "titulo": "SRT celebró 30 años y debatió futuro del sistema de riesgos",
@@ -144,6 +144,132 @@
   ],
   "noticias": [
     {
+      "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
+      "resumen": "La medida modifica las condiciones contractuales, aclara el alcance de las disposiciones vigentes y establece que serán exigibles a partir del 1° de julio de 2027. La Superintendencia de Seguros de la Nación (SSN) dictó…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-actualiza-la-normativa-del-seguro-para-vehiculos-destinados-al-transporte-de-pasajeros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN define el nuevo régimen normativo para el seguro de vehículos automotores y remolcados",
+      "resumen": "La Resolución 542 establece pautas para las coberturas de Casco, otorga mayor flexibilidad a las aseguradoras para diseñar sus productos y mantiene las condiciones obligatorias para la cobertura de Responsabilidad…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Regulación",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/la-ssn-define-el-nuevo-regimen-normativo-para-el-seguro-de-vehiculos-automotores-y-remolcados/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030 – APROBADA",
+      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
+      "resumen": "Fundada el 21 de diciembre de 1958 en Concepción del Uruguay, Entre Ríos, RUS nació como una iniciativa cooperativa para defender los intereses regionales, impulsar una alternativa aseguradora propia y contribuir al…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
+      "imagen": ""
+    },
+    {
+      "titulo": "El Niño: cómo proteger los cultivos frente a los riesgos climáticos",
+      "resumen": "Ante un escenario de posibles precipitaciones superiores a lo habitual, Sancor Seguros destaca la importancia de anticiparse a los riesgos y contar con coberturas adaptadas a las necesidades de cada productor…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/el-nino-como-proteger-los-cultivos-frente-a-los-riesgos-climaticos/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Innovación y prevención: Federación Patronal ART realiza evaluaciones ergonómicas en la impresora 3D de hormigón de Techint Ingeniería y Construcción",
+      "resumen": "El equipo técnico de la aseguradora analizó los puestos de trabajo vinculados a esta tecnología disruptiva, reafirmando la importancia de la gestión preventiva anticipatoria frente a los desafíos de la industria 4.0. La…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Innovación",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/innovacion-y-prevencion-federacion-patronal-art-realiza-evaluaciones-ergonomicas-en-la-impresora-3d-de-hormigon-de-techint-ingenieria-y-construccion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Prevención ART presenta los nuevos simuladores de Realidad Mixta para la capacitación en riesgos laborales​",
+      "resumen": "La compañía desarrolló una innovadora herramienta de capacitación inmersiva que combina el entorno físico con elementos digitales interactivos, permitiendo entrenar a los trabajadores los principales riesgos presentes…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Innovación",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/prevencion-art-presenta-los-nuevos-simuladores-de-realidad-mixta-para-la-capacitacion-en-riesgos-laborales/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Grupo Sancor Seguros y Pacto Global Argentina convocaron a empresas santafesinas a un debate sobre sustentabilidad y competitividad en los negocios",
+      "resumen": "La cooperativa recibió en Sunchales a referentes empresariales de la provincia para compartir experiencias vinculadas con sostenibilidad, competitividad, economía circular y los desafíos que plantea el escenario…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/grupo-sancor-seguros-y-pacto-global-argentina-convocaron-a-empresas-santafesinas-a-un-debate-sobre-sustentabilidad-y-competitividad-en-los-negocios/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Alejandro Simón: 80 años de Sancor Seguros, litigiosidad laboral, IA y perspectivas 2027",
+      "resumen": "Alejandro Simón, CEO del Grupo Sancor Seguros, dialoga con Aníbal Cejas sobre el balance del año en el marco del 80° aniversario del grupo, la expansión regional, los desafíos de la litigiosidad en ART y el impacto de…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/alejandro-simon-80-anos-de-sancor-seguros-litigiosidad-laboral-ia-y-perspectivas-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Distribución geográfica de la producción: seis de cada diez pesos de primas se originan en Buenos Aires y CABA",
+      "resumen": "La nueva estadística interactiva muestra cómo se reparte geográficamente la producción de seguros, con datos a junio de 2026, y permite comparar a cada aseguradora con el mercado El seguro argentino tiene un mapa, y ese…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/distribucion-geografica-de-la-produccion-seis-de-cada-diez-pesos-de-primas-se-originan-en-buenos-aires-y-caba/",
+      "imagen": ""
+    },
+    {
+      "titulo": "José Manuel Urdiroz: “Argentina continúa siendo un país con un enorme potencial de desarrollo asegurador”",
+      "resumen": "José Manuel Urdiroz, gerente general de Triunfo Seguros, analiza las perspectivas del mercado asegurador para 2027 y los planes de transformación de la compañía, con foco en la rentabilidad técnica, la diversificación,…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://nbs.ar/jose-manuel-urdiroz-triunfo-seguros-perspectivas-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
+      "resumen": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "La SSN redefine el seguro para transporte de pasajeros y posterga nuevas exigencias hasta julio de 2027",
+      "resumen": "RESOLUCIÓN SSN 541/2026.- La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de pasajeros, con modificaciones…",
+      "fuente": "100% Seguro",
+      "categoria": "Regulación",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/la-ssn-redefine-el-seguro-para-transporte-de-pasajeros-y-posterga-nuevas-exigencias-hasta-julio-de-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Insurance Week 2027 presentó su cronograma temático y entra en los últimos días de preventa",
+      "resumen": "La tercera edición del encuentro organizado por el Centro de Investigaciones para el Desarrollo del Seguro (CIDeS) se realizará del 6 al 8 de abril de 2027 en Salta. Política, regulación, reaseguro, inclusión…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/insurance-week-2027-presento-su-cronograma-tematico-y-entra-en-los-ultimos-dias-de-preventa/",
+      "imagen": ""
+    },
+    {
       "titulo": "Mapfre Argentina cumple 25 años de voluntariado corporativo",
       "resumen": "Mapfre Argentina fue reconocida en 2024 por sus 25 años de voluntariado corporativo, con programas de educación financiera, seguridad vial y apoyo social en todo el país.",
       "fuente": "Mercado y Seguros",
@@ -171,6 +297,42 @@
       "imagen": ""
     },
     {
+      "titulo": "AIDA Argentina y FAPASA firmaron un convenio de capacitación y difusión del seguro",
+      "resumen": "El acuerdo, firmado el pasado 9 de diciembre, consolida cuatro años de trabajo conjunto y proyecta nuevas actividades académicas y eventos en todo el país durante 2027. Así, ambas instituciones otorgan un marco formal a…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/aida-argentina-y-fapasa-firmaron-un-convenio-de-capacitacion-y-difusion-del-seguro/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/aida-1-1024x795-1.jpg"
+    },
+    {
+      "titulo": "Fiestas de fin de año: 10 recomendaciones para manejar más seguros",
+      "resumen": "Las fiestas de fin de año son una época en la que es importante tomar precauciones adicionales al volante. Las altas temperaturas, el tránsito intenso y las apuradas propias de esta época pueden generar mayor estrés y…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/fiestas-de-fin-de-ano-10-recomendaciones-para-manejar-mas-seguros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Innovación y prevención: Federación Patronal ART realiza evaluaciones ergonómicas en la impresora 3D de hormigón de Techint",
+      "resumen": "El equipo técnico de la aseguradora analizó los puestos de trabajo vinculados a esta tecnología disruptiva, reafirmando la importancia de la gestión preventiva anticipatoria frente a los desafíos de la industria 4.0.",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/innovacion-y-prevencion-federacion-patronal-art-realiza-evaluaciones-ergonomicas-en-la-impresora-3d-de-hormigon-de-techint/",
+      "imagen": ""
+    },
+    {
+      "titulo": "ADEAA realizó su tradicional brindis de fin de año",
+      "resumen": "“Tenemos que poder entrar en la nueva economía que nos está planteando la Argentina, una economía de futuro, de crecimiento que va a proyectar a nuestra industria a donde tiene que estar” sostuvo Aldo Álvarez,…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-22",
+      "url": "https://informeoperadores.com.ar/2026/12/22/adeaa-realizo-su-tradicional-brindis-de-fin-de-ano/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/image010.jpg"
+    },
+    {
       "titulo": "Galicia Seguros finaliza 2026 con el canal de PAS como el principal motor de crecimiento de la compañía",
       "resumen": "Galicia Seguros cerró 2026 con el canal de productores asesores de seguros y brókers como principal motor de crecimiento, alcanzando el 41% de su producción total mediante una estrategia de digitalización, desarrollo…",
       "fuente": "NBS",
@@ -189,175 +351,13 @@
       "imagen": ""
     },
     {
-      "titulo": "Resultados por grupo asegurador: pérdidas a septiembre 2026",
-      "resumen": "A septiembre de 2026, los grupos de seguros Patrimoniales y Mixtas (sin ART, Vida ni Retiro) registraron $4,04 billones en primas y un resultado final negativo de $312.500 millones, con fuerte impacto del RECPAM.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://mercadosyseguros.com/resultados-por-grupo-asegurador-perdidas-a-septiembre-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Experta Seguros busca entrar al top 5 del mercado argentino",
-      "resumen": "Experta Seguros y Experta ART cerraron 2025/2026 por encima de sus metas, impulsan el cross-selling con ART, lanzan salud prestacional y apuntan a estar entre los cinco mayores grupos aseguradores del país en 2027.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://mercadosyseguros.com/experta-seguros-busca-entrar-al-top-5-del-mercado-argentino/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguro de cargas: el robo lidera, pero crece el riesgo digital",
-      "resumen": "ARM LATAM RISK PULSE 2026 muestra que, aunque el robo concentra el 40% de las pérdidas esperadas en seguros de cargas, los riesgos más subestimados son el cyber, el fraude con IA y las acumulaciones, lo que obliga a…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-21",
-      "url": "https://mercadosyseguros.com/seguro-de-cargas-el-robo-lidera-pero-crece-el-riesgo-digital/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Allianz se suma a Proyecto En Juego para vestir el cambio",
-      "resumen": "En el marco de la estrategia de Impacto Social Move Now, la compañía acompaña a la Escuela Formativa de Básquet de la organización en Barrio Fraga, Playón de Chacarita.",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://100seguro.com.ar/allianz-se-suma-a-proyecto-en-juego-para-vestir-el-cambio/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Digna Seguros fortalece su presencia de marca a nivel nacional",
-      "resumen": "A través de una campaña integral de comunicación y publicidad en lunetas de colectivos y medios radiales, la compañía amplía su visibilidad y consolida su posicionamiento en el mercado asegurador.",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://100seguro.com.ar/digna-seguros-fortalece-su-presencia-de-marca-a-nivel-nacional/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Grupo San Cristóbal reunió a su red de Productores Asesores de Seguros en 13 encuentros en todo el país",
-      "resumen": "Grupo San Cristóbal realizó una nueva edición de sus tradicionales encuentros de fin de año junto a su red de Productores Asesores de Seguros (PAS), con una agenda federal que incluyó 13 eventos en distintas ciudades de…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://100seguro.com.ar/grupo-san-cristobal-reunio-a-su-red-de-productores-asesores-de-seguros-en-13-encuentros-en-todo-el-pais/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El PAS frente a una nueva etapa: renovación en FAPASA, capacitación y nuevos negocios",
-      "resumen": "En un nuevo programa de 100% SEGURO, pusimos el foco en el presente y futuro del Productor Asesor de Seguros, desde la representación institucional y la profesionalización hasta los desafíos comerciales, tecnológicos y…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://100seguro.com.ar/el-pas-frente-a-una-nueva-etapa-renovacion-en-fapasa-capacitacion-y-nuevos-negocios/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
-      "resumen": "Fundada el 21 de diciembre de 1958 en Concepción del Uruguay, Entre Ríos, RUS nació como una iniciativa cooperativa para defender los intereses regionales, impulsar una alternativa aseguradora propia y contribuir al…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-21",
-      "url": "https://100seguro.com.ar/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Barbara Russo: “La innovación debe potenciar el conocimiento y el trabajo de las personas”",
-      "resumen": "Bárbara Russo, gerenta de Marketing y Publicidad de Provincia ART, repasa sus más de 20 años de trayectoria en la compañía y analiza los desafíos para 2027, con foco en inteligencia artificial, transformación digital,…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-21",
-      "url": "https://nbs.ar/barbara-russo-provincia-art-innovacion-marketing-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Autos eléctricos y seguros: baterías, riesgos y coberturas",
-      "resumen": "La investigación de Romina Marcovecchio y Jorge Tarling analiza cómo el avance de los autos eléctricos en Argentina impacta en baterías, cargadores, riesgos asegurables y estadísticas recientes del mercado de seguros.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-20",
-      "url": "https://mercadosyseguros.com/autos-electricos-y-seguros-baterias-riesgos-y-coberturas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Chubb: cómo planifican y se aseguran las pymes argentinas",
-      "resumen": "El Barómetro de Pymes de Chubb en Argentina muestra que el 44% de las pymes planifica a mediano plazo, el 29% prioriza eficiencia operativa y el 48% considera clave contar con seguros para proteger sus activos y crecer.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-20",
-      "url": "https://mercadosyseguros.com/chubb-como-planifican-y-se-aseguran-las-pymes-argentinas/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre renueva hasta 2030 su patrocinio con la CONMEBOL Libertadores y amplía su alcance",
-      "resumen": "La compañía da continuidad a la alianza que inició en 2024 con la principal competencia de clubes de Sudamérica y suma nuevos torneos, entre ellos la CONMEBOL Libertadores Femenina.",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-18",
-      "url": "https://100seguro.com.ar/mapfre-renueva-hasta-2030-su-patrocinio-con-la-conmebol-libertadores-y-amplia-su-alcance/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Después del incendio, la prueba que define a una aseguradora",
-      "resumen": "Cuando un siniestro grande deja a una empresa sin planta o sin mercadería, la velocidad con la que llega la indemnización puede decidir si vuelve a abrir. Por qué a las compañías de primera línea también les conviene…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-18",
-      "url": "https://100seguro.com.ar/despues-del-incendio-la-prueba-que-define-a-una-aseguradora/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Grupo Sancor Seguros llevó a sus Productores Asesores a vivir una experiencia de campeones",
-      "resumen": "En el marco de su programa de incentivos Ganá Más, la compañía premió a los ganadores del primer cuatrimestre con una experiencia vinculada al automovilismo que combinó adrenalina y momentos para compartir.",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-18",
-      "url": "https://100seguro.com.ar/grupo-sancor-seguros-llevo-a-sus-productores-asesores-a-vivir-una-experiencia-de-campeones/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Grupo Sancor Seguros celebra el 20° aniversario de Bróker del Puerto",
-      "resumen": "Grupo Sancor Seguros acompañó a Bróker del Puerto en la celebración de su 20° aniversario y la inauguración de sus renovadas instalaciones en Benavídez, reafirmando su compromiso con las alianzas estratégicas y el…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-18",
-      "url": "https://nbs.ar/sancor-seguros-broker-del-puerto-20-aniversario/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Afianzadora y un reconocimiento que los llena de orgullo",
-      "resumen": "En el marco de la celebración del 25° aniversario de Advisor’s Insurance Broker, el presidente de Afianzadora, Gustavo Krieger, fue distinguido por su destacada trayectoria y su contribución al desarrollo del mercado de…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-18",
-      "url": "https://100seguro.com.ar/afianzadora-y-un-reconocimiento-que-los-llena-de-orgullo/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Reconocimiento-a-Gustavo-Krieger.jpg"
-    },
-    {
-      "titulo": "Granizo, agua y robos: el ranking de los riesgos que más preocupan a los productores",
-      "resumen": "Un informe de PyME Protegida identifica al granizo, los anegamientos y los robos como los principales riesgos que preocupan a los productores agropecuarios, en una campaña marcada por El Niño y la necesidad de…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://nbs.ar/riesgos-agropecuarios-granizo-anegamientos-robos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Los seguros que protegen a las pymes agroindustriales",
-      "resumen": "",
+      "titulo": "Movilidad eléctrica en Argentina: Los desafíos de la recarga en hogares y edificios",
+      "resumen": "El crecimiento del parque automotor sustentable traslada la recarga de baterías a casas y edificios, donde el uso de conexiones domésticas inadecuadas genera riesgos eléctricos, conflictos consorciales y posibles…",
       "fuente": "Informe Operadores",
       "categoria": "Mercado",
-      "fecha": "2026-12-17",
-      "url": "https://informeoperadores.com.ar/2026/12/17/los-seguros-que-protegen-a-las-pymes-agroindustriales/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/pymes-agroindustriales1.jpg"
-    },
-    {
-      "titulo": "Luis Secco: Argentina 2027: entre los riesgos y las decisiones pendientes",
-      "resumen": "La economía argentina enfrenta un 2027 marcado por desafíos políticos, financieros y productivos. La recuperación del crecimiento, la acumulación de reservas y el acceso al financiamiento serán determinantes para…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-16",
-      "url": "https://nbs.ar/economia-argentina-2027-riesgos-desafios-perspectivas/",
-      "imagen": ""
+      "fecha": "2026-12-22",
+      "url": "https://informeoperadores.com.ar/2026/12/22/movilidad-electrica-en-argentina-los-desafios-de-la-recarga-en-hogares-y-edificios/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/movilidad-electrica-LPS-600x400.jpg"
     }
   ]
 }
