@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T08:27-03:00",
+  "actualizado": "2026-12-24T12:46-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -143,6 +143,33 @@
     "NnzyG0msD0Y"
   ],
   "noticias": [
+    {
+      "titulo": "Advisor’s Insurance Broker distinguió a Afianzadora",
+      "resumen": "Advisor’s Insurance Broker celebró su 25º aniversario y distinguió a Gustavo Krieger, presidente de Afianzadora, por su trayectoria y aporte al desarrollo del seguro de caución en la Argentina.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-24",
+      "url": "https://mercadosyseguros.com/advisors-insurance-broker-distinguio-a-afianzadora/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Seguro que hacemos 2026: claves y panorama",
+      "resumen": "El mercado asegurador argentino llega a 2026 con más digitalización, mayores exigencias de solvencia y foco en rentabilidad técnica, en seguros patrimoniales, de personas y financieros.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-24",
+      "url": "https://mercadosyseguros.com/seguro-que-hacemos-2026-claves-y-panorama/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Especial navideño desde el Hilton con Nación Seguros y Nación Reaseguros: nuevos liderazgos y desafíos para 2027",
+      "resumen": "En el último programa de 2026, 100% SEGURO presenta un especial de Navidad desde el Hilton Buenos Aires, en Puerto Madero. Una entrevista conjunta con dos ejecutivos de amplia trayectoria que acaban de asumir nuevas…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-24",
+      "url": "https://100seguro.com.ar/especial-navideno-desde-el-hilton-con-nacion-seguros-y-nacion-reaseguros-nuevos-liderazgos-y-desafios-para-2027/",
+      "imagen": ""
+    },
     {
       "titulo": "Esta Navidad, ¿quién trae el vitel toné?",
       "resumen": "La SRT trae las estadísticas, los abogados sus cuestionamientos, las ART sus números, los empleadores sus costos y los trabajadores sus reclamos. Todos tienen algo para poner sobre la mesa. Pero ¿estamos construyendo…",
@@ -330,33 +357,6 @@
       "categoria": "Regulación",
       "fecha": "2026-12-23",
       "url": "https://100seguro.com.ar/catamarca-se-convirtio-en-la-19a-jurisdiccion-en-adherir-a-la-ley-27-348/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Primeras 800 ediciones. Una excelente forma de terminar 2026.",
-      "resumen": "Seguimos sumando. Seguimos informando. Seguimos difundiendo la opinión y novedades de especialistas, profesionales, funcionarios y empresas que hacen a la dinámica de un mercado asegurador que trabaja en busca del…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/primeras-800-ediciones-una-excelente-forma-de-terminar-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Un reconocimiento que nos llena de orgullo.",
-      "resumen": "En el marco de la celebración del 25.º aniversario de Advisor’s Insurance Broker, nuestro presidente, Gustavo Krieger, fue distinguido por su destacada trayectoria y su contribución al desarrollo del mercado de seguros…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://informeoperadores.com.ar/2026/12/23/un-reconocimiento-que-nos-llena-de-orgullo/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Advisors-Insurance-Broker-AFIANZADORA-600x375.jpg"
-    },
-    {
-      "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
-      "resumen": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
       "imagen": ""
     }
   ]
