@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T12:52-03:00",
+  "actualizado": "2026-12-24T08:27-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -21,12 +21,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030 – APROBADA",
-      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
-      "fuente": "NBS",
+      "titulo": "Insurance Week 2027 presentó su cronograma temático y entra en los últimos días de preventa",
+      "resumen": "La tercera edición del encuentro organizado por el Centro de Investigaciones para el Desarrollo del Seguro (CIDeS) se realizará del 6 al 8 de abril de 2027 en Salta. Política, regulación, reaseguro, inclusión…",
+      "fuente": "100% Seguro",
       "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
+      "fecha": "2026-12-22",
+      "url": "https://100seguro.com.ar/insurance-week-2027-presento-su-cronograma-tematico-y-entra-en-los-ultimos-dias-de-preventa/",
       "imagen": ""
     }
   ],
@@ -144,15 +144,6 @@
   ],
   "noticias": [
     {
-      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030 – APROBADA",
-      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
-      "imagen": ""
-    },
-    {
       "titulo": "Esta Navidad, ¿quién trae el vitel toné?",
       "resumen": "La SRT trae las estadísticas, los abogados sus cuestionamientos, las ART sus números, los empleadores sus costos y los trabajadores sus reclamos. Todos tienen algo para poner sobre la mesa. Pero ¿estamos construyendo…",
       "fuente": "El Seguro en Acción",
@@ -198,6 +189,33 @@
       "imagen": ""
     },
     {
+      "titulo": "Solunion adquirirá el negocio de Allianz Trade en Brasil",
+      "resumen": "Allianz Trade, líder mundial en seguro de crédito, y Mapfre, el mayor grupo asegurador multinacional de Latinoamérica, han alcanzado un acuerdo por el que Solunion, su joint venture de seguros de crédito, de caución y…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://100seguro.com.ar/solunion-adquirira-el-negocio-de-allianz-trade-en-brasil/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mapfre cierra un 2026 marcado por sus 40 años en la Argentina, una nueva identidad de marca y su apuesta por el fútbol sudamericano",
+      "resumen": "La compañía celebró cuatro décadas en el país con un rebranding, renovó hasta 2030 su patrocinio de la CONMEBOL Libertadores y sumó alianzas comerciales para acercar sus coberturas a más personas.",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://100seguro.com.ar/mapfre-cierra-un-2026-marcado-por-sus-40-anos-en-la-argentina-una-nueva-identidad-de-marca-y-su-apuesta-por-el-futbol-sudamericano/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Las pérdidas reportadas por la IA subestiman el riesgo real y son solo la punta del iceberg",
+      "resumen": "Un análisis de Allianz Commercial destaca los riesgos emergentes e interconectados, así como los escenarios de siniestros relacionados con la adopción global de la IA en las empresas. Los incidentes críticos…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://100seguro.com.ar/las-perdidas-reportadas-por-la-ia-subestiman-el-riesgo-real-y-son-solo-la-punta-del-iceberg/",
+      "imagen": ""
+    },
+    {
       "titulo": "Distribución geográfica de la producción: seis de cada diez pesos de primas se originan en Buenos Aires y CABA",
       "resumen": "La nueva estadística interactiva muestra cómo se reparte geográficamente la producción de seguros, con datos a junio de 2026, y permite comparar a cada aseguradora con el mercado El seguro argentino tiene un mapa, y ese…",
       "fuente": "El Seguro en Acción",
@@ -217,7 +235,7 @@
     },
     {
       "titulo": "Pérdida total económica: un cambio de paradigma en el seguro automotor",
-      "resumen": "Una oportunidad para mejorar la eficiencia de las aseguradoras, reducir los costos siniestrales y modernizar los procesos de liquidación, sin descuidar la seguridad vial y la prevención del fraude. Por Marcelo Lohrmann…",
+      "resumen": "Una oportunidad para mejorar la eficiencia de las aseguradoras, reducir los costos siniestrales y modernizar los procesos de liquidación, sin descuidar la seguridad vial y la prevención del fraude. ESPECIAL PARA EL…",
       "fuente": "El Seguro en Acción",
       "categoria": "Mercado",
       "fecha": "2026-12-23",
@@ -261,6 +279,15 @@
       "imagen": ""
     },
     {
+      "titulo": "Allianz se suma a Proyecto En Juego para vestir el cambio",
+      "resumen": "En el marco de la estrategia de Impacto Social Move Now, la compañía acompaña a la Escuela Formativa de Básquet de la organización en Barrio Fraga, Playón de Chacarita. Allianz Argentina se sumó a Proyecto En Juego, la…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/allianz-se-suma-a-proyecto-en-juego-para-vestir-el-cambio/",
+      "imagen": ""
+    },
+    {
       "titulo": "Mapfre renueva hasta 2030 su patrocinio con la CONMEBOL Libertadores y amplía su alcance",
       "resumen": "La compañía da continuidad a la alianza que inició en 2024 con la principal competencia de clubes de Sudamérica y suma nuevos torneos, entre ellos la CONMEBOL Libertadores Femenina. Mapfre renovó hasta 2030 su acuerdo…",
       "fuente": "Informe Operadores",
@@ -285,6 +312,15 @@
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://nbs.ar/jose-manuel-urdiroz-triunfo-seguros-perspectivas-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030",
+      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
       "imagen": ""
     },
     {
@@ -321,42 +357,6 @@
       "categoria": "Regulación",
       "fecha": "2026-12-22",
       "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "La SSN redefine el seguro para transporte de pasajeros y posterga nuevas exigencias hasta julio de 2027",
-      "resumen": "RESOLUCIÓN SSN 541/2026.- La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de pasajeros, con modificaciones…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/la-ssn-redefine-el-seguro-para-transporte-de-pasajeros-y-posterga-nuevas-exigencias-hasta-julio-de-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Insurance Week 2027 presentó su cronograma temático y entra en los últimos días de preventa",
-      "resumen": "La tercera edición del encuentro organizado por el Centro de Investigaciones para el Desarrollo del Seguro (CIDeS) se realizará del 6 al 8 de abril de 2027 en Salta. Política, regulación, reaseguro, inclusión…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/insurance-week-2027-presento-su-cronograma-tematico-y-entra-en-los-ultimos-dias-de-preventa/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre Argentina cumple 25 años de voluntariado corporativo",
-      "resumen": "Mapfre Argentina fue reconocida en 2024 por sus 25 años de voluntariado corporativo, con programas de educación financiera, seguridad vial y apoyo social en todo el país.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://mercadosyseguros.com/mapfre-argentina-cumple-25-anos-de-voluntariado-corporativo/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Allianz Argentina nombra a Leonardo Fernández como COO",
-      "resumen": "Allianz Argentina nombró a Leonardo Fernández como nuevo director de Operaciones (COO). Liderará la estrategia operativa, la digitalización de procesos y la mejora del servicio en el mercado asegurador local.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-22",
-      "url": "https://mercadosyseguros.com/allianz-argentina-nombra-a-leonardo-fernandez-como-coo/",
       "imagen": ""
     }
   ]
