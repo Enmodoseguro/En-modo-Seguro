@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T08:30-03:00",
+  "actualizado": "2026-12-25T12:51-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -12,6 +12,15 @@
       "imagen": ""
     },
     {
+      "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
+      "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-25",
+      "url": "https://mercadosyseguros.com/srt-avalo-la-plataforma-de-notificaciones-electronicas-de-andina-art/",
+      "imagen": ""
+    },
+    {
       "titulo": "La SSN redefine el seguro para transporte de pasajeros y posterga nuevas exigencias hasta julio de 2027",
       "resumen": "RESOLUCIÓN SSN 541/2026.- La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de pasajeros, con modificaciones…",
       "fuente": "100% Seguro",
@@ -19,18 +28,17 @@
       "fecha": "2026-12-22",
       "url": "https://100seguro.com.ar/la-ssn-redefine-el-seguro-para-transporte-de-pasajeros-y-posterga-nuevas-exigencias-hasta-julio-de-2027/",
       "imagen": ""
-    },
-    {
-      "titulo": "Insurance Week 2027 presentó su cronograma temático y entra en los últimos días de preventa",
-      "resumen": "La tercera edición del encuentro organizado por el Centro de Investigaciones para el Desarrollo del Seguro (CIDeS) se realizará del 6 al 8 de abril de 2027 en Salta. Política, regulación, reaseguro, inclusión…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/insurance-week-2027-presento-su-cronograma-tematico-y-entra-en-los-ultimos-dias-de-preventa/",
-      "imagen": ""
     }
   ],
   "normas": [
+    {
+      "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
+      "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
+      "fuente": "Mercado y Seguros",
+      "fecha": "2026-12-25",
+      "url": "https://mercadosyseguros.com/srt-avalo-la-plataforma-de-notificaciones-electronicas-de-andina-art/",
+      "organismo": "srt"
+    },
     {
       "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
       "resumen": "La medida modifica las condiciones contractuales, aclara el alcance de las disposiciones vigentes y establece que serán exigibles a partir del 1° de julio de 2027. La Superintendencia de Seguros de la Nación (SSN) dictó…",
@@ -118,14 +126,6 @@
       "fecha": "2026-12-02",
       "url": "https://100seguro.com.ar/a-30-anos-del-sistema-de-riesgos-del-trabajo-la-srt-reunio-a-la-justicia-y-al-sector-productivo-para-debatir-su-futuro/",
       "organismo": "srt"
-    },
-    {
-      "titulo": "La SRT pone en marcha un radar nacional para medir la litigiosidad laboral y comparar la situación en las 24 jurisdicciones",
-      "resumen": "Una nueva plataforma digital permite conocer la evolución de los juicios por accidentes de trabajo y enfermedades profesionales, identificar las provincias con mayores niveles de litigiosidad y analizar el impacto…",
-      "fuente": "100% Seguro",
-      "fecha": "2026-11-25",
-      "url": "https://100seguro.com.ar/la-srt-pone-en-marcha-un-radar-nacional-para-medir-la-litigiosidad-laboral-y-comparar-la-situacion-en-las-24-jurisdicciones/",
-      "organismo": "srt"
     }
   ],
   "videos": [
@@ -143,6 +143,42 @@
     "NnzyG0msD0Y"
   ],
   "noticias": [
+    {
+      "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
+      "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-25",
+      "url": "https://mercadosyseguros.com/srt-avalo-la-plataforma-de-notificaciones-electronicas-de-andina-art/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Riesgos del trabajo: fallo de Mendoza limita el DNU 669/2019",
+      "resumen": "La Suprema Corte de Justicia de Mendoza declaró inconstitucional, para un caso concreto, el mecanismo del DNU 669/2019, rechazó el recurso de un trabajador contra Provincia ART y dejó firme la indemnización por una…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-25",
+      "url": "https://mercadosyseguros.com/riesgos-del-trabajo-fallo-de-mendoza-limita-el-dnu-669-2019/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Galicia Seguros impulsa su red de productores en 2026",
+      "resumen": "Galicia Seguros cerró 2026 con más de 5.500 productores activos, un 41% de su producción canalizada por productores y brokers y 135 mil clientes atendidos. La aseguradora refuerza su apuesta por la digitalización y el…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-25",
+      "url": "https://mercadosyseguros.com/galicia-seguros-impulsa-su-red-de-productores-en-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Reparaciones en el hogar y seguros: el rol de Iké Hogar",
+      "resumen": "Imprevistos como pérdidas de agua o fallas eléctricas exponen dudas sobre seguridad, confianza y costos. Iké Argentina explica cómo Iké Hogar busca ordenar la asistencia domiciliaria.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://mercadosyseguros.com/reparaciones-en-el-hogar-y-seguros-el-rol-de-ike-hogar/",
+      "imagen": ""
+    },
     {
       "titulo": "Guillermo Pastore: «Estamos desarrollando productos para riesgos que no siempre encuentran una cobertura adecuada»",
       "resumen": "Guillermo Pastore: \"Estamos desarrollando productos para riesgos que no siempre encuentran una cobertura adecuada\" El chairman de Special Division Reinsurance Brokers, detalla cuáles son los vectores de crecimiento que…",
@@ -204,24 +240,6 @@
       "categoria": "Innovación",
       "fecha": "2026-12-23",
       "url": "https://mercadosyseguros.com/camara-insurtech-y-la-segunda-seguros-premian-innovacion-digital/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IA generativa en seguros: 40% de proyectos se cancelan",
-      "resumen": "Un estudio global revela que el 40% de los proyectos de IA generativa en aseguradoras se cancela por falta de casos de uso claros, riesgos de datos y problemas de integración.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://mercadosyseguros.com/ia-generativa-en-seguros-40-de-proyectos-se-cancelan/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Informe del mercado de seguros en América Latina 2026",
-      "resumen": "El informe de mercado de seguros en América Latina 2026 analiza proyecciones de crecimiento, rentabilidad, regulación y tendencias por ramos en la región.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://mercadosyseguros.com/informe-del-mercado-de-seguros-en-america-latina-2026/",
       "imagen": ""
     },
     {
@@ -340,24 +358,6 @@
       "fecha": "2026-12-23",
       "url": "https://informeoperadores.com.ar/2026/12/23/grupo-sancor-seguros-llevo-a-sus-productores-asesores-a-vivir-una-experiencia-de-campeones/",
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Balcarce-Dia2-358.jpg-1-600x400.jpeg"
-    },
-    {
-      "titulo": "José Manuel Urdiroz: “Argentina continúa siendo un país con un enorme potencial de desarrollo asegurador”",
-      "resumen": "José Manuel Urdiroz, gerente general de Triunfo Seguros, analiza las perspectivas del mercado asegurador para 2027 y los planes de transformación de la compañía, con foco en la rentabilidad técnica, la diversificación,…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://nbs.ar/jose-manuel-urdiroz-triunfo-seguros-perspectivas-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030",
-      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
-      "imagen": ""
     }
   ]
 }
