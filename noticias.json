@@ -1,16 +1,7 @@
 {
-  "actualizado": "2026-12-26T07:58-03:00",
+  "actualizado": "2026-12-26T11:59-03:00",
   "total": 24,
   "destacadas": [
-    {
-      "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
-      "resumen": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
-      "imagen": ""
-    },
     {
       "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
       "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
@@ -21,12 +12,21 @@
       "imagen": ""
     },
     {
-      "titulo": "La SSN redefine el seguro para transporte de pasajeros y posterga nuevas exigencias hasta julio de 2027",
-      "resumen": "RESOLUCIÓN SSN 541/2026.- La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de pasajeros, con modificaciones…",
-      "fuente": "100% Seguro",
+      "titulo": "Esta Navidad, ¿quién trae el vitel toné?",
+      "resumen": "La SRT trae las estadísticas, los abogados sus cuestionamientos, las ART sus números, los empleadores sus costos y los trabajadores sus reclamos. Todos tienen algo para poner sobre la mesa. Pero ¿estamos construyendo…",
+      "fuente": "El Seguro en Acción",
       "categoria": "Regulación",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/la-ssn-redefine-el-seguro-para-transporte-de-pasajeros-y-posterga-nuevas-exigencias-hasta-julio-de-2027/",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/esta-navidad-quien-trae-el-vitel-tone/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mapfre renueva patrocinio con CONMEBOL Libertadores hasta 2030",
+      "resumen": "Mapfre renovó hasta 2030 su patrocinio de la CONMEBOL Libertadores, incorporó la Libertadores Femenina y otros cuatro torneos, y lo vincula a sus 40 años en Argentina.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-26",
+      "url": "https://mercadosyseguros.com/mapfre-renueva-patrocinio-con-conmebol-libertadores-hasta-2030/",
       "imagen": ""
     }
   ],
@@ -144,6 +144,15 @@
   ],
   "noticias": [
     {
+      "titulo": "Mapfre renueva patrocinio con CONMEBOL Libertadores hasta 2030",
+      "resumen": "Mapfre renovó hasta 2030 su patrocinio de la CONMEBOL Libertadores, incorporó la Libertadores Femenina y otros cuatro torneos, y lo vincula a sus 40 años en Argentina.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-26",
+      "url": "https://mercadosyseguros.com/mapfre-renueva-patrocinio-con-conmebol-libertadores-hasta-2030/",
+      "imagen": ""
+    },
+    {
       "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
       "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
       "fuente": "Mercado y Seguros",
@@ -207,39 +216,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Seguro que hacemos 2026: claves y panorama",
-      "resumen": "El mercado asegurador argentino llega a 2026 con más digitalización, mayores exigencias de solvencia y foco en rentabilidad técnica, en seguros patrimoniales, de personas y financieros.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-24",
-      "url": "https://mercadosyseguros.com/seguro-que-hacemos-2026-claves-y-panorama/",
-      "imagen": ""
-    },
-    {
       "titulo": "Esta Navidad, ¿quién trae el vitel toné?",
       "resumen": "La SRT trae las estadísticas, los abogados sus cuestionamientos, las ART sus números, los empleadores sus costos y los trabajadores sus reclamos. Todos tienen algo para poner sobre la mesa. Pero ¿estamos construyendo…",
       "fuente": "El Seguro en Acción",
       "categoria": "Regulación",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/esta-navidad-quien-trae-el-vitel-tone/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Seguridad vial y seguros: una deuda de responsabilidad social",
-      "resumen": "La siniestralidad vial en Argentina expone anomia, falta de conciencia y baja cobertura de seguros obligatorios. La nota analiza el rol del Estado, de los conductores y de los seguros en la prevención.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://mercadosyseguros.com/seguridad-vial-y-seguros-una-deuda-de-responsabilidad-social/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Cámara Insurtech y La Segunda Seguros premian innovación digital",
-      "resumen": "La Cámara Insurtech Argentina y La Segunda Seguros eligieron a Klimber, AdminSE y Netrix Global como ganadoras de LinkUp 2026, entre 38 empresas que propusieron soluciones de seguros embebidos, automatización con IA y…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-23",
-      "url": "https://mercadosyseguros.com/camara-insurtech-y-la-segunda-seguros-premian-innovacion-digital/",
       "imagen": ""
     },
     {
@@ -358,6 +340,24 @@
       "fecha": "2026-12-23",
       "url": "https://informeoperadores.com.ar/2026/12/23/grupo-sancor-seguros-llevo-a-sus-productores-asesores-a-vivir-una-experiencia-de-campeones/",
       "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Balcarce-Dia2-358.jpg-1-600x400.jpeg"
+    },
+    {
+      "titulo": "José Manuel Urdiroz: “Argentina continúa siendo un país con un enorme potencial de desarrollo asegurador”",
+      "resumen": "José Manuel Urdiroz, gerente general de Triunfo Seguros, analiza las perspectivas del mercado asegurador para 2027 y los planes de transformación de la compañía, con foco en la rentabilidad técnica, la diversificación,…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://nbs.ar/jose-manuel-urdiroz-triunfo-seguros-perspectivas-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030",
+      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
+      "imagen": ""
     }
   ]
 }
