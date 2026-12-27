@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-27T08:09-03:00",
+  "actualizado": "2026-12-27T12:28-03:00",
   "total": 24,
   "destacadas": [
     {
-      "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
-      "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
+      "titulo": "Seguros de autos: cómo cambia la regla de destrucción total",
+      "resumen": "La Superintendencia de Seguros de la Nación redefinió la destrucción total y la pérdida total económica en autos y motos. Fija un tope del 80% del valor de mercado y permite a las aseguradoras optar entre reparar o…",
       "fuente": "Mercado y Seguros",
       "categoria": "Regulación",
-      "fecha": "2026-12-25",
-      "url": "https://mercadosyseguros.com/srt-avalo-la-plataforma-de-notificaciones-electronicas-de-andina-art/",
+      "fecha": "2026-12-27",
+      "url": "https://mercadosyseguros.com/seguros-de-autos-como-cambia-la-regla-de-destruccion-total/",
       "imagen": ""
     },
     {
-      "titulo": "Esta Navidad, ¿quién trae el vitel toné?",
-      "resumen": "La SRT trae las estadísticas, los abogados sus cuestionamientos, las ART sus números, los empleadores sus costos y los trabajadores sus reclamos. Todos tienen algo para poner sobre la mesa. Pero ¿estamos construyendo…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/esta-navidad-quien-trae-el-vitel-tone/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre renueva patrocinio con CONMEBOL Libertadores hasta 2030",
-      "resumen": "Mapfre renovó hasta 2030 su patrocinio de la CONMEBOL Libertadores, incorporó la Libertadores Femenina y otros cuatro torneos, y lo vincula a sus 40 años en Argentina.",
+      "titulo": "S&P alerta por ciberataques sistémicos y seguros hacia 2027",
+      "resumen": "S&P Global Ratings advierte que los casos MOVEit, CrowdStrike y Change Healthcare evidencian un riesgo cibernético sistémico creciente y anticipan un mercado de seguros más estricto hacia 2027.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-26",
-      "url": "https://mercadosyseguros.com/mapfre-renueva-patrocinio-con-conmebol-libertadores-hasta-2030/",
+      "fecha": "2026-12-27",
+      "url": "https://mercadosyseguros.com/sp-alerta-por-ciberataques-sistemicos-y-seguros-hacia-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "AM Best: seguros generales de EE.UU. mejoran suscripción en 2026",
+      "resumen": "AM Best reportó que el seguro P&C de EE.UU. ganó 46.500 millones de dólares por suscripción entre enero y septiembre de 2026, un 32,1% más que en 2025, con mejoras en índice combinado, inversiones y superávit.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-27",
+      "url": "https://mercadosyseguros.com/am-best-seguros-generales-de-ee-uu-mejoran-suscripcion-en-2026/",
       "imagen": ""
     }
   ],
@@ -144,21 +144,48 @@
   ],
   "noticias": [
     {
+      "titulo": "Seguros de autos: cómo cambia la regla de destrucción total",
+      "resumen": "La Superintendencia de Seguros de la Nación redefinió la destrucción total y la pérdida total económica en autos y motos. Fija un tope del 80% del valor de mercado y permite a las aseguradoras optar entre reparar o…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-27",
+      "url": "https://mercadosyseguros.com/seguros-de-autos-como-cambia-la-regla-de-destruccion-total/",
+      "imagen": ""
+    },
+    {
+      "titulo": "S&P alerta por ciberataques sistémicos y seguros hacia 2027",
+      "resumen": "S&P Global Ratings advierte que los casos MOVEit, CrowdStrike y Change Healthcare evidencian un riesgo cibernético sistémico creciente y anticipan un mercado de seguros más estricto hacia 2027.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-27",
+      "url": "https://mercadosyseguros.com/sp-alerta-por-ciberataques-sistemicos-y-seguros-hacia-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "AM Best: seguros generales de EE.UU. mejoran suscripción en 2026",
+      "resumen": "AM Best reportó que el seguro P&C de EE.UU. ganó 46.500 millones de dólares por suscripción entre enero y septiembre de 2026, un 32,1% más que en 2025, con mejoras en índice combinado, inversiones y superávit.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-27",
+      "url": "https://mercadosyseguros.com/am-best-seguros-generales-de-ee-uu-mejoran-suscripcion-en-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Galicia Seguros fortalece su red de PAS en 2026",
+      "resumen": "Galicia Seguros cerró 2026 con más de 5.500 PAS activos, un 41% de su producción canalizada por asesores y brokers, y 135.000 clientes atendidos, impulsando digitalización, expansión federal y nuevos contratos de…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2026-12-27",
+      "url": "https://mercadosyseguros.com/galicia-seguros-fortalece-su-red-de-pas-en-2026/",
+      "imagen": ""
+    },
+    {
       "titulo": "Mapfre renueva patrocinio con CONMEBOL Libertadores hasta 2030",
       "resumen": "Mapfre renovó hasta 2030 su patrocinio de la CONMEBOL Libertadores, incorporó la Libertadores Femenina y otros cuatro torneos, y lo vincula a sus 40 años en Argentina.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
       "fecha": "2026-12-26",
       "url": "https://mercadosyseguros.com/mapfre-renueva-patrocinio-con-conmebol-libertadores-hasta-2030/",
-      "imagen": ""
-    },
-    {
-      "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
-      "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-25",
-      "url": "https://mercadosyseguros.com/srt-avalo-la-plataforma-de-notificaciones-electronicas-de-andina-art/",
       "imagen": ""
     },
     {
@@ -180,15 +207,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Reparaciones en el hogar y seguros: el rol de Iké Hogar",
-      "resumen": "Imprevistos como pérdidas de agua o fallas eléctricas exponen dudas sobre seguridad, confianza y costos. Iké Argentina explica cómo Iké Hogar busca ordenar la asistencia domiciliaria.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-25",
-      "url": "https://mercadosyseguros.com/reparaciones-en-el-hogar-y-seguros-el-rol-de-ike-hogar/",
-      "imagen": ""
-    },
-    {
       "titulo": "Especial navideño desde el Hilton con Nación Seguros y Nación Reaseguros: nuevos liderazgos y desafíos para 2027",
       "resumen": "En el último programa de 2026, 100% SEGURO presentó un especial de Navidad desde el Hilton Buenos Aires, en Puerto Madero. Una entrevista conjunta con dos ejecutivos de amplia trayectoria que acaban de asumir nuevas…",
       "fuente": "100% Seguro",
@@ -204,15 +222,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-25",
       "url": "https://nbs.ar/guillermo-pastore-reaseguros-nuevas-coberturas-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Advisor’s Insurance Broker distinguió a Afianzadora",
-      "resumen": "Advisor’s Insurance Broker celebró su 25º aniversario y distinguió a Gustavo Krieger, presidente de Afianzadora, por su trayectoria y aporte al desarrollo del seguro de caución en la Argentina.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-24",
-      "url": "https://mercadosyseguros.com/advisors-insurance-broker-distinguio-a-afianzadora/",
       "imagen": ""
     },
     {
@@ -348,15 +357,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://nbs.ar/jose-manuel-urdiroz-triunfo-seguros-perspectivas-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre renueva su patrocinio con la CONMEBOL Libertadores hasta 2030",
-      "resumen": "Mapfre renovó su patrocinio de la CONMEBOL Libertadores hasta 2030 y amplió el acuerdo a nuevas competiciones, incluida la Libertadores Femenina, consolidando su presencia en el fútbol sudamericano y fortaleciendo su…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://nbs.ar/mapfre-renueva-patrocinio-conmebol-libertadores-2030/",
       "imagen": ""
     }
   ]
