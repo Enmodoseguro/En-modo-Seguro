@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T10:03-03:00",
+  "actualizado": "2026-12-28T16:15-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -12,21 +12,21 @@
       "imagen": ""
     },
     {
-      "titulo": "S&P alerta por ciberataques sistémicos y seguros hacia 2027",
-      "resumen": "S&P Global Ratings advierte que los casos MOVEit, CrowdStrike y Change Healthcare evidencian un riesgo cibernético sistémico creciente y anticipan un mercado de seguros más estricto hacia 2027.",
+      "titulo": "ADEAA brindó por 2026 y fijó agenda del seguro para 2027",
+      "resumen": "ADEAA reunió a más de 130 referentes del seguro, la política y la Justicia para cerrar 2026, repasar su trabajo contra el fraude y fijar la agenda del sector para 2027, con foco en capitalización, inversiones y…",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-27",
-      "url": "https://mercadosyseguros.com/sp-alerta-por-ciberataques-sistemicos-y-seguros-hacia-2027/",
+      "fecha": "2026-12-28",
+      "url": "https://mercadosyseguros.com/adeaa-brindo-por-2026-y-fijo-agenda-del-seguro-para-2027/",
       "imagen": ""
     },
     {
-      "titulo": "AM Best: seguros generales de EE.UU. mejoran suscripción en 2026",
-      "resumen": "AM Best reportó que el seguro P&C de EE.UU. ganó 46.500 millones de dólares por suscripción entre enero y septiembre de 2026, un 32,1% más que en 2025, con mejoras en índice combinado, inversiones y superávit.",
+      "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de hormigón",
+      "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales en el marco de la industria 4.0.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-27",
-      "url": "https://mercadosyseguros.com/am-best-seguros-generales-de-ee-uu-mejoran-suscripcion-en-2026/",
+      "fecha": "2026-12-28",
+      "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-hormigon/",
       "imagen": ""
     }
   ],
@@ -144,6 +144,69 @@
   ],
   "noticias": [
     {
+      "titulo": "ADEAA brindó por 2026 y fijó agenda del seguro para 2027",
+      "resumen": "ADEAA reunió a más de 130 referentes del seguro, la política y la Justicia para cerrar 2026, repasar su trabajo contra el fraude y fijar la agenda del sector para 2027, con foco en capitalización, inversiones y…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://mercadosyseguros.com/adeaa-brindo-por-2026-y-fijo-agenda-del-seguro-para-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de hormigón",
+      "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales en el marco de la industria 4.0.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-hormigon/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Anuario REDMES 2026: balance regional en seguros",
+      "resumen": "La Red Mujeres en Seguros presentó el Anuario Regional REDMES 2026, con datos sobre formación, alianzas y alcance regional de sus programas de diversidad en la industria aseguradora latinoamericana.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://mercadosyseguros.com/anuario-redmes-2026-balance-regional-en-seguros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Ocho señales que dejó 2026 y anticipan el futuro del seguro en América Latina",
+      "resumen": "De la inteligencia artificial agéntica a los seguros embebidos, pasando por la evolución de los intermediarios, la maduración del ecosistema insurtech y las brechas de protección. Un recorrido por las principales…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-28",
+      "url": "https://100seguro.com.ar/ocho-senales-que-dejo-2026-y-anticipan-el-futuro-del-seguro-en-america-latina/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Voluntarios de Fundación Mapfre recorrieron más de 1.000 kilómetros para dar talleres en Tres Isletas, Chaco",
+      "resumen": "Un grupo de voluntarios argentinos compartió su experiencia en educación financiera, seguridad vial y mecánica ligera con chicos, jóvenes y emprendedores de una comunidad que la Fundación acompaña desde hace más de 20…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://100seguro.com.ar/voluntarios-de-fundacion-mapfre-recorrieron-mas-de-1-000-kilometros-para-dar-talleres-en-tres-isletas-chaco/",
+      "imagen": ""
+    },
+    {
+      "titulo": "El Airbnb de los autos, un nuevo modelo de movilidad que desafía al seguro tradicional",
+      "resumen": "El alquiler de vehículos entre particulares comienza a ganar terreno en América Latina y plantea una nueva lógica para el seguro automotor. TripWip, una startup de origen uruguayo que ya opera en la Argentina, permite a…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://100seguro.com.ar/el-airbnb-de-los-autos-un-nuevo-modelo-de-movilidad-que-desafia-al-seguro-tradicional/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/TripWip-alquiler-auto.jpg"
+    },
+    {
+      "titulo": "Daniel Marx: “Si no se manejan las presiones sociales y las dificultades personales, habrá tensiones más fuertes”",
+      "resumen": "Daniel Marx, director de Quantum Finanzas, analiza las perspectivas económicas de la Argentina para 2027, los riesgos de una mayor dolarización, la volatilidad cambiaria, las disparidades sectoriales y las tensiones…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://nbs.ar/daniel-marx-perspectivas-economicas-2027-dolarizacion/",
+      "imagen": ""
+    },
+    {
       "titulo": "Seguros de autos: cómo cambia la regla de destrucción total",
       "resumen": "La Superintendencia de Seguros de la Nación redefinió la destrucción total y la pérdida total económica en autos y motos. Fija un tope del 80% del valor de mercado y permite a las aseguradoras optar entre reparar o…",
       "fuente": "Mercado y Seguros",
@@ -177,6 +240,15 @@
       "categoria": "Innovación",
       "fecha": "2026-12-27",
       "url": "https://mercadosyseguros.com/galicia-seguros-fortalece-su-red-de-pas-en-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "AIDA Argentina y FAPASA firman convenio de capacitación y difusión del seguro",
+      "resumen": "El acuerdo, rubricado el 9 de diciembre, consolida cuatro años de trabajo conjunto y proyecta nuevas actividades académicas y eventos en todo el país durante 2027. Así, ambas instituciones otorgan un marco formal a esa…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-27",
+      "url": "https://elseguroenaccion.com.ar/aida-argentina-y-fapasa-firman-convenio-de-capacitacion-y-difusion-del-seguro/",
       "imagen": ""
     },
     {
@@ -285,78 +357,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/perdida-total-economica-un-cambio-de-paradigma-en-el-seguro-automotor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
-      "resumen": "Fundada el 21 de diciembre de 1958 en Concepción del Uruguay, Entre Ríos, RUS nació como una iniciativa cooperativa para defender los intereses regionales, impulsar una alternativa aseguradora propia y contribuir al…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
-      "imagen": ""
-    },
-    {
-      "titulo": "El Niño: cómo proteger los cultivos frente a los riesgos climáticos",
-      "resumen": "Ante un escenario de posibles precipitaciones superiores a lo habitual, Sancor Seguros destaca la importancia de anticiparse a los riesgos y contar con coberturas adaptadas a las necesidades de cada productor…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/el-nino-como-proteger-los-cultivos-frente-a-los-riesgos-climaticos/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Innovación y prevención: Federación Patronal ART realiza evaluaciones ergonómicas en la impresora 3D de hormigón de Techint Ingeniería y Construcción",
-      "resumen": "El equipo técnico de la aseguradora analizó los puestos de trabajo vinculados a esta tecnología disruptiva, reafirmando la importancia de la gestión preventiva anticipatoria frente a los desafíos de la industria 4.0. La…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Innovación",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/innovacion-y-prevencion-federacion-patronal-art-realiza-evaluaciones-ergonomicas-en-la-impresora-3d-de-hormigon-de-techint-ingenieria-y-construccion/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Prevención ART presenta los nuevos simuladores de Realidad Mixta para la capacitación en riesgos laborales​",
-      "resumen": "La compañía desarrolló una innovadora herramienta de capacitación inmersiva que combina el entorno físico con elementos digitales interactivos, permitiendo entrenar a los trabajadores los principales riesgos presentes…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Innovación",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/prevencion-art-presenta-los-nuevos-simuladores-de-realidad-mixta-para-la-capacitacion-en-riesgos-laborales/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Allianz se suma a Proyecto En Juego para vestir el cambio",
-      "resumen": "En el marco de la estrategia de Impacto Social Move Now, la compañía acompaña a la Escuela Formativa de Básquet de la organización en Barrio Fraga, Playón de Chacarita. Allianz Argentina se sumó a Proyecto En Juego, la…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/allianz-se-suma-a-proyecto-en-juego-para-vestir-el-cambio/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre renueva hasta 2030 su patrocinio con la CONMEBOL Libertadores y amplía su alcance",
-      "resumen": "La compañía da continuidad a la alianza que inició en 2024 con la principal competencia de clubes de Sudamérica y suma nuevos torneos, entre ellos la CONMEBOL Libertadores Femenina. Mapfre renovó hasta 2030 su acuerdo…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://informeoperadores.com.ar/2026/12/23/mapfre-renueva-hasta-2030-su-patrocinio-con-la-conmebol-libertadores-y-amplia-su-alcance/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Mapfre-CONMEBOL-600x400.jpg"
-    },
-    {
-      "titulo": "Grupo Sancor Seguros llevó a sus Productores Asesores a vivir una experiencia de campeones",
-      "resumen": "En el marco de su programa de incentivos Ganá Más, la compañía premió a los ganadores del primer cuatrimestre con una experiencia vinculada al automovilismo que combinó adrenalina y momentos para compartir. Del 13 al 15…",
-      "fuente": "Informe Operadores",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://informeoperadores.com.ar/2026/12/23/grupo-sancor-seguros-llevo-a-sus-productores-asesores-a-vivir-una-experiencia-de-campeones/",
-      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Balcarce-Dia2-358.jpg-1-600x400.jpeg"
-    },
-    {
-      "titulo": "José Manuel Urdiroz: “Argentina continúa siendo un país con un enorme potencial de desarrollo asegurador”",
-      "resumen": "José Manuel Urdiroz, gerente general de Triunfo Seguros, analiza las perspectivas del mercado asegurador para 2027 y los planes de transformación de la compañía, con foco en la rentabilidad técnica, la diversificación,…",
-      "fuente": "NBS",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://nbs.ar/jose-manuel-urdiroz-triunfo-seguros-perspectivas-2027/",
       "imagen": ""
     }
   ]
