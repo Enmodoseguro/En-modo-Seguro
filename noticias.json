@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T13:39-03:00",
+  "actualizado": "2026-12-29T16:44-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -172,6 +172,15 @@
       "imagen": ""
     },
     {
+      "titulo": "Eduardo Felizia: «Para nosotros, la rentabilidad debe construirse desde la propia operación aseguradora»",
+      "resumen": "Eduardo Felizia, director de EL NORTE Seguros, analiza los desafíos del mercado asegurador para 2027 y destaca la rentabilidad técnica, la eficiencia operativa, la innovación tecnológica y el fortalecimiento del canal…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-29",
+      "url": "https://nbs.ar/eduardo-felizia-el-norte-seguros-rentabilidad-2027/",
+      "imagen": ""
+    },
+    {
       "titulo": "Claims Services amplió las capacidades de Peritación Inteligente con agentes de IA",
       "resumen": "La insurtech líder del mercado asegurador incorporó agentes expertos a su plataforma Peritación Inteligente para automatizar la auditoría de presupuestos, la clasificación de daños y la negociación con terceros. Estos…",
       "fuente": "100% Seguro",
@@ -179,6 +188,15 @@
       "fecha": "2026-12-29",
       "url": "https://100seguro.com.ar/claims-services-amplio-las-capacidades-de-peritacion-inteligente-con-agentes-de-ia/",
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2023/11/Leonardo-Valseche_3.jpg"
+    },
+    {
+      "titulo": "Reporte de RSE de RUS 2026",
+      "resumen": "En Río Uruguay Seguros (RUS) creemos que crecer significa también contribuir al desarrollo de las personas y de las comunidades de las que formamos parte. Por eso, compartimos con ustedes el Resumen Ejecutivo de nuestro…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://informeoperadores.com.ar/2026/12/29/reporte-de-rse-de-rus-2026/",
+      "imagen": ""
     },
     {
       "titulo": "ADEAA brindó por 2026 y fijó agenda del seguro para 2027",
@@ -281,7 +299,7 @@
     },
     {
       "titulo": "Guillermo Pastore: «Estamos desarrollando productos para riesgos que no siempre encuentran una cobertura adecuada»",
-      "resumen": "Guillermo Pastore: \"Estamos desarrollando productos para riesgos que no siempre encuentran una cobertura adecuada\" El chairman de Special Division Reinsurance Brokers, detalla cuáles son los vectores de crecimiento que…",
+      "resumen": "Guillermo Pastore, chairman de Special Division Reinsurance Brokers, analiza las perspectivas del mercado asegurador y reasegurador para 2027, el desarrollo de nuevas coberturas y las oportunidades de crecimiento en…",
       "fuente": "NBS",
       "categoria": "Mercado",
       "fecha": "2026-12-25",
@@ -331,24 +349,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/distribucion-geografica-de-la-produccion-seis-de-cada-diez-pesos-de-primas-se-originan-en-buenos-aires-y-caba/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Diego Peverelli y Gilda Caputto: red nacional de productores y prevención del fraude",
-      "resumen": "Diego Peverelli y Gilda Caputto, productores asesores y organizadores de la red nacional Peverelli Caputo, dialogan con Aníbal Cejas sobre el acompañamiento a los productores en todo el país, la importancia de la…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/diego-peverelli-y-gilda-caputto-red-nacional-de-productores-y-prevencion-del-fraude/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Pérdida total económica: un cambio de paradigma en el seguro automotor",
-      "resumen": "Una oportunidad para mejorar la eficiencia de las aseguradoras, reducir los costos siniestrales y modernizar los procesos de liquidación, sin descuidar la seguridad vial y la prevención del fraude. ESPECIAL PARA EL…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/perdida-total-economica-un-cambio-de-paradigma-en-el-seguro-automotor/",
       "imagen": ""
     }
   ]
