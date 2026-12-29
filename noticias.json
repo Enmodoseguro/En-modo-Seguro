@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T08:39-03:00",
+  "actualizado": "2026-12-29T09:10-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -12,21 +12,21 @@
       "imagen": ""
     },
     {
-      "titulo": "ADEAA brindó por 2026 y fijó agenda del seguro para 2027",
-      "resumen": "ADEAA reunió a más de 130 referentes del seguro, la política y la Justicia para cerrar 2026, repasar su trabajo contra el fraude y fijar la agenda del sector para 2027, con foco en capitalización, inversiones y…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-28",
-      "url": "https://mercadosyseguros.com/adeaa-brindo-por-2026-y-fijo-agenda-del-seguro-para-2027/",
-      "imagen": ""
-    },
-    {
       "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de hormigón",
       "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales en el marco de la industria 4.0.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
       "fecha": "2026-12-28",
       "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-hormigon/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Anuario REDMES 2026: balance regional en seguros",
+      "resumen": "La Red Mujeres en Seguros presentó el Anuario Regional REDMES 2026, con datos sobre formación, alianzas y alcance regional de sus programas de diversidad en la industria aseguradora latinoamericana.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://mercadosyseguros.com/anuario-redmes-2026-balance-regional-en-seguros/",
       "imagen": ""
     }
   ],
@@ -53,14 +53,6 @@
       "fuente": "El Seguro en Acción",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/la-ssn-define-el-nuevo-regimen-normativo-para-el-seguro-de-vehiculos-automotores-y-remolcados/",
-      "organismo": "ssn"
-    },
-    {
-      "titulo": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
-      "resumen": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
-      "fuente": "100% Seguro",
-      "fecha": "2026-12-22",
-      "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
       "organismo": "ssn"
     },
     {
@@ -270,15 +262,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Galicia Seguros impulsa su red de productores en 2026",
-      "resumen": "Galicia Seguros cerró 2026 con más de 5.500 productores activos, un 41% de su producción canalizada por productores y brokers y 135 mil clientes atendidos. La aseguradora refuerza su apuesta por la digitalización y el…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-25",
-      "url": "https://mercadosyseguros.com/galicia-seguros-impulsa-su-red-de-productores-en-2026/",
-      "imagen": ""
-    },
-    {
       "titulo": "Especial navideño desde el Hilton con Nación Seguros y Nación Reaseguros: nuevos liderazgos y desafíos para 2027",
       "resumen": "En el último programa de 2026, 100% SEGURO presentó un especial de Navidad desde el Hilton Buenos Aires, en Puerto Madero. Una entrevista conjunta con dos ejecutivos de amplia trayectoria que acaban de asumir nuevas…",
       "fuente": "100% Seguro",
@@ -357,6 +340,15 @@
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/perdida-total-economica-un-cambio-de-paradigma-en-el-seguro-automotor/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
+      "resumen": "Fundada el 21 de diciembre de 1958 en Concepción del Uruguay, Entre Ríos, RUS nació como una iniciativa cooperativa para defender los intereses regionales, impulsar una alternativa aseguradora propia y contribuir al…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://elseguroenaccion.com.ar/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
       "imagen": ""
     }
   ]
