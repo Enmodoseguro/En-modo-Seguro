@@ -1,32 +1,32 @@
 {
-  "actualizado": "2026-12-29T09:31-03:00",
+  "actualizado": "2026-12-29T13:39-03:00",
   "total": 24,
   "destacadas": [
     {
-      "titulo": "Seguros de autos: cómo cambia la regla de destrucción total",
-      "resumen": "La Superintendencia de Seguros de la Nación redefinió la destrucción total y la pérdida total económica en autos y motos. Fija un tope del 80% del valor de mercado y permite a las aseguradoras optar entre reparar o…",
+      "titulo": "Seguros agropecuarios: cómo enfrentar El Niño en Argentina",
+      "resumen": "El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas.",
       "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-27",
-      "url": "https://mercadosyseguros.com/seguros-de-autos-como-cambia-la-regla-de-destruccion-total/",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/seguros-agropecuarios-como-enfrentar-el-nino-en-argentina/",
       "imagen": ""
     },
     {
-      "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de hormigón",
-      "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales en el marco de la industria 4.0.",
+      "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de Techint",
+      "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales y gestionar la siniestralidad en…",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-28",
-      "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-hormigon/",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-techint/",
       "imagen": ""
     },
     {
-      "titulo": "Anuario REDMES 2026: balance regional en seguros",
-      "resumen": "La Red Mujeres en Seguros presentó el Anuario Regional REDMES 2026, con datos sobre formación, alianzas y alcance regional de sus programas de diversidad en la industria aseguradora latinoamericana.",
+      "titulo": "Prevención ART lanza simuladores de Realidad Mixta para capacitar en riesgos laborales",
+      "resumen": "Prevención ART lanzó en Argentina simuladores de Realidad Mixta para capacitar en ergonomía, riesgos químicos y eléctricos, con módulos adaptables, reportes y certificados.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
-      "fecha": "2026-12-28",
-      "url": "https://mercadosyseguros.com/anuario-redmes-2026-balance-regional-en-seguros/",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/prevencion-art-lanza-simuladores-de-realidad-mixta-para-capacitar-en-riesgos-laborales/",
       "imagen": ""
     }
   ],
@@ -136,21 +136,57 @@
   ],
   "noticias": [
     {
+      "titulo": "Seguros agropecuarios: cómo enfrentar El Niño en Argentina",
+      "resumen": "El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/seguros-agropecuarios-como-enfrentar-el-nino-en-argentina/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de Techint",
+      "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales y gestionar la siniestralidad en…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-techint/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Prevención ART lanza simuladores de Realidad Mixta para capacitar en riesgos laborales",
+      "resumen": "Prevención ART lanzó en Argentina simuladores de Realidad Mixta para capacitar en ergonomía, riesgos químicos y eléctricos, con módulos adaptables, reportes y certificados.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/prevencion-art-lanza-simuladores-de-realidad-mixta-para-capacitar-en-riesgos-laborales/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Allianz apoya a Proyecto En Juego y equipa a jóvenes del Fraga",
+      "resumen": "Allianz Argentina se sumó a Proyecto En Juego, financia la indumentaria oficial para más de 40 jóvenes del Barrio Fraga y apoya el programa «Vistiendo el cambio» en la Escuela Formativa de Básquet.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/allianz-apoya-a-proyecto-en-juego-y-equipa-a-jovenes-del-fraga/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Claims Services amplió las capacidades de Peritación Inteligente con agentes de IA",
+      "resumen": "La insurtech líder del mercado asegurador incorporó agentes expertos a su plataforma Peritación Inteligente para automatizar la auditoría de presupuestos, la clasificación de daños y la negociación con terceros. Estos…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-29",
+      "url": "https://100seguro.com.ar/claims-services-amplio-las-capacidades-de-peritacion-inteligente-con-agentes-de-ia/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2023/11/Leonardo-Valseche_3.jpg"
+    },
+    {
       "titulo": "ADEAA brindó por 2026 y fijó agenda del seguro para 2027",
       "resumen": "ADEAA reunió a más de 130 referentes del seguro, la política y la Justicia para cerrar 2026, repasar su trabajo contra el fraude y fijar la agenda del sector para 2027, con foco en capitalización, inversiones y…",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
       "fecha": "2026-12-28",
       "url": "https://mercadosyseguros.com/adeaa-brindo-por-2026-y-fijo-agenda-del-seguro-para-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de hormigón",
-      "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales en el marco de la industria 4.0.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-28",
-      "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-hormigon/",
       "imagen": ""
     },
     {
@@ -199,15 +235,6 @@
       "imagen": ""
     },
     {
-      "titulo": "Seguros de autos: cómo cambia la regla de destrucción total",
-      "resumen": "La Superintendencia de Seguros de la Nación redefinió la destrucción total y la pérdida total económica en autos y motos. Fija un tope del 80% del valor de mercado y permite a las aseguradoras optar entre reparar o…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-27",
-      "url": "https://mercadosyseguros.com/seguros-de-autos-como-cambia-la-regla-de-destruccion-total/",
-      "imagen": ""
-    },
-    {
       "titulo": "S&P alerta por ciberataques sistémicos y seguros hacia 2027",
       "resumen": "S&P Global Ratings advierte que los casos MOVEit, CrowdStrike y Change Healthcare evidencian un riesgo cibernético sistémico creciente y anticipan un mercado de seguros más estricto hacia 2027.",
       "fuente": "Mercado y Seguros",
@@ -241,24 +268,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-27",
       "url": "https://elseguroenaccion.com.ar/aida-argentina-y-fapasa-firman-convenio-de-capacitacion-y-difusion-del-seguro/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Mapfre renueva patrocinio con CONMEBOL Libertadores hasta 2030",
-      "resumen": "Mapfre renovó hasta 2030 su patrocinio de la CONMEBOL Libertadores, incorporó la Libertadores Femenina y otros cuatro torneos, y lo vincula a sus 40 años en Argentina.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-26",
-      "url": "https://mercadosyseguros.com/mapfre-renueva-patrocinio-con-conmebol-libertadores-hasta-2030/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Riesgos del trabajo: fallo de Mendoza limita el DNU 669/2019",
-      "resumen": "La Suprema Corte de Justicia de Mendoza declaró inconstitucional, para un caso concreto, el mecanismo del DNU 669/2019, rechazó el recurso de un trabajador contra Provincia ART y dejó firme la indemnización por una…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-25",
-      "url": "https://mercadosyseguros.com/riesgos-del-trabajo-fallo-de-mendoza-limita-el-dnu-669-2019/",
       "imagen": ""
     },
     {
@@ -340,15 +349,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/perdida-total-economica-un-cambio-de-paradigma-en-el-seguro-automotor/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
-      "resumen": "Fundada el 21 de diciembre de 1958 en Concepción del Uruguay, Entre Ríos, RUS nació como una iniciativa cooperativa para defender los intereses regionales, impulsar una alternativa aseguradora propia y contribuir al…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
       "imagen": ""
     }
   ]
