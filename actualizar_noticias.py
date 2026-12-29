@@ -132,7 +132,7 @@ ACCION_NORMATIVA = re.compile(
 
 # Eventos sociales: se publican, pero nunca como "lo más importante"
 EVENTO_SOCIAL = re.compile(
-    r"c[oó]ctel|brindis|\bpolo\b|triple corona|premio|premiac|galard|distinci[oó]n"
+    r"c[oó]ctel|brindis|brind(?:[oó]|aron|amos|a|an) por|\bpolo\b|triple corona|premio|premiac|galard|distinci[oó]n"
     r"|aniversario|agasaj|festej|homenaje|santa misa|torneo|sorteo"
     r"|\bcelebr(a|an|[oó]|aron|aci[oó]n)\b|cumple \d+|(cierre|fin) de a[ñn]o"
     r"|d[ií]a del (seguro|productor)", re.I)
@@ -202,6 +202,36 @@ def _raices(texto: str) -> set:
     return {w[:5] for w in palabras if len(w) > 4} - COMUNES
 
 
+def _numeros_norma(texto: str) -> set:
+    """Números de norma citados: "542/2026", "Resolución 542" y "RESOL-2026-542-…" cuentan igual."""
+    nums = set(re.findall(r"(?<![\d/])(\d{1,5})/20\d\d\b", texto))  # no toma fechas como 14/11/2026
+    nums |= set(re.findall(r"RESOL-20\d\d-(\d{1,5})\b", texto, re.I))
+    nums |= set(re.findall(r"(?:resoluci[oó]n|circular|disposici[oó]n)(?:\s+(?:n[°º.ro]*|SSN|SRT))*\s+(\d{1,5})\b", texto, re.I))
+    return nums
+
+
+def misma_noticia(a: dict, b: dict) -> bool:
+    """Más estricta que parecidas(): solo junta notas que cuentan casi lo mismo
+    (por ejemplo, un portal que republica su propia nota con otro título)."""
+    try:
+        dias = abs((datetime.date.fromisoformat(a["fecha"])
+                    - datetime.date.fromisoformat(b["fecha"])).days)
+    except (KeyError, ValueError):
+        return False
+    if dias > 5:
+        return False
+    txt_a = a["titulo"] + " " + a.get("resumen", "")
+    txt_b = b["titulo"] + " " + b.get("resumen", "")
+    num_a, num_b = _numeros_norma(txt_a), _numeros_norma(txt_b)
+    if num_a and num_b:
+        return bool(num_a & num_b)
+    x, y = _raices(txt_a), _raices(txt_b)
+    comunes = len(x & y)
+    en_titulo = len(_raices(a["titulo"]) & _raices(b["titulo"]))
+    return ((comunes >= 8 and comunes / min(len(x), len(y)) >= 0.55)
+            or (comunes >= 6 and en_titulo >= 3))
+
+
 def parecidas(a: dict, b: dict) -> bool:
     """True si dos notas cuentan la misma noticia (publicada por dos medios).
     Ante la duda devuelve False: es preferible repetir una norma que perderla."""
@@ -215,8 +245,8 @@ def parecidas(a: dict, b: dict) -> bool:
     txt_a = a["titulo"] + " " + a.get("resumen", "")
     txt_b = b["titulo"] + " " + b.get("resumen", "")
     # Si ambas citan número de norma, manda el número
-    num_a = set(re.findall(r"\b\d{1,5}/20\d\d\b", txt_a))
-    num_b = set(re.findall(r"\b\d{1,5}/20\d\d\b", txt_b))
+    num_a = _numeros_norma(txt_a)
+    num_b = _numeros_norma(txt_b)
     if num_a and num_b:
         return bool(num_a & num_b)
 
@@ -461,6 +491,15 @@ def main():
 
     # Ordenar por fecha y, dentro del mismo día, por importancia
     unicas.sort(key=lambda x: (x["fecha"] or "0000-00-00", puntaje(x)), reverse=True)
+
+    # La misma noticia publicada dos veces con otro título: queda la más reciente
+    sin_repetir = []
+    for it in unicas:
+        if not any(misma_noticia(it, x) for x in sin_repetir):
+            sin_repetir.append(it)
+    if len(sin_repetir) < len(unicas):
+        print(f"Repetidas con otro título: se quitaron {len(unicas) - len(sin_repetir)}")
+    unicas = sin_repetir
     destacadas = elegir_destacadas(unicas)
     anterior = leer_anterior()
     normas = juntar_normas(unicas, anterior.get("normas", []))
