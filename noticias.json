@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T16:44-03:00",
+  "actualizado": "2026-12-30T08:24-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -172,6 +172,15 @@
       "imagen": ""
     },
     {
+      "titulo": "Adrián Serfaty: El Norte Seguros, crecimiento federal, riesgos climáticos e IA",
+      "resumen": "Adrián Serfaty, coordinador estratégico de negocios de El Norte Seguros, dialogó con Aníbal Cejas sobre el desafío de expandir la compañía en todo el país manteniendo su identidad, el crecimiento junto a productores y…",
+      "fuente": "El Seguro en Acción",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://elseguroenaccion.com.ar/adrian-serfaty-el-norte-seguros-crecimiento-federal-riesgos-climaticos-e-ia/",
+      "imagen": ""
+    },
+    {
       "titulo": "Eduardo Felizia: «Para nosotros, la rentabilidad debe construirse desde la propia operación aseguradora»",
       "resumen": "Eduardo Felizia, director de EL NORTE Seguros, analiza los desafíos del mercado asegurador para 2027 y destaca la rentabilidad técnica, la eficiencia operativa, la innovación tecnológica y el fortalecimiento del canal…",
       "fuente": "NBS",
@@ -340,15 +349,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-23",
       "url": "https://100seguro.com.ar/las-perdidas-reportadas-por-la-ia-subestiman-el-riesgo-real-y-son-solo-la-punta-del-iceberg/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Distribución geográfica de la producción: seis de cada diez pesos de primas se originan en Buenos Aires y CABA",
-      "resumen": "La nueva estadística interactiva muestra cómo se reparte geográficamente la producción de seguros, con datos a junio de 2026, y permite comparar a cada aseguradora con el mercado El seguro argentino tiene un mapa, y ese…",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Mercado",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/distribucion-geografica-de-la-produccion-seis-de-cada-diez-pesos-de-primas-se-originan-en-buenos-aires-y-caba/",
       "imagen": ""
     }
   ]
