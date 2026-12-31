@@ -144,6 +144,8 @@ CANALES_YOUTUBE = {                                                  # canales d
 }
 MAX_VIDEOS = 12
 REVISAR_CANAL_DIGITAL = 8   # cuántos de los primeros videos de esa página se revisan
+# Transmisiones en vivo con título genérico ("Emisión en directo de ..."): no se sabe de qué tratan
+TITULO_GENERICO = re.compile(r"^\s*(emisi[oó]n|transmisi[oó]n)?\s*(en )?(directo|vivo)\b|emisi[oó]n en (directo|vivo)", re.I)
 
 
 def _video_youtube(vid: str) -> dict | None:
@@ -234,7 +236,7 @@ def leer_entrevistas(anteriores: list) -> list:
             return d.timestamp()
         except Exception:
             return 0
-    lista = [v for v in nuevos.values() if v.get("titulo")]
+    lista = [v for v in nuevos.values() if v.get("titulo") and not TITULO_GENERICO.search(v["titulo"])]
     lista.sort(key=momento, reverse=True)
     lista = lista[:MAX_VIDEOS]
     if lista:
