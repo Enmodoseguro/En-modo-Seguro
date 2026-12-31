@@ -364,7 +364,7 @@ def misma_noticia(a: dict, b: dict) -> bool:
                     - datetime.date.fromisoformat(b["fecha"])).days)
     except (KeyError, ValueError):
         return False
-    if dias > 5:
+    if dias > 7:          # la página guarda una semana de noticias
         return False
     txt_a = a["titulo"] + " " + a.get("resumen", "")
     txt_b = b["titulo"] + " " + b.get("resumen", "")
