@@ -103,6 +103,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);background:rgba(255,140,0,.12);border:1px solid rgba(255,140,0,.36);padding:7px 14px;border-radius:100px;}
 .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.4vw,64px);line-height:1.12;letter-spacing:-0.03em;margin:14px 0 0;}
 .hero h1 .l2{display:block;}
+.hero-lead{font-family:var(--display);font-weight:700;font-size:clamp(19px,2vw,23px);line-height:1.35;color:#fff;margin-top:12px;max-width:48ch;}
 .hero-sub{font-size:17px;color:rgba(255,255,255,.86);margin-top:10px;max-width:56ch;line-height:1.6;}
 .hero-cta{display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap;}
 .hero-meta{display:flex;align-items:center;gap:9px;margin-top:22px;font-size:13px;color:rgba(255,255,255,.6);font-weight:600;}
@@ -335,7 +336,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   .section{padding:38px 0;}
   .nl{padding:32px 22px;}
   .hero{padding:30px 0 32px;background:linear-gradient(180deg,rgba(6,15,38,.86),rgba(6,15,38,.74)),url('hero.jpg');background-size:cover;background-position:center 16%;}
-  .hero h1{font-size:38px;margin-top:0;}.hero-eyebrow{display:none;}.hero-sub{font-size:16px;}.hero-cta{margin-top:18px;gap:10px;}.hero .btn-lg{padding:11px 18px;min-height:46px;font-size:14.5px;}
+  .hero h1{font-size:38px;margin-top:0;}.hero-eyebrow{display:none;}.hero-sub{font-size:16px;}.hero-lead{font-size:18.5px;margin-top:8px;}.hero-cta{margin-top:18px;gap:10px;}.hero .btn-lg{padding:11px 18px;min-height:46px;font-size:14.5px;}
   .logo-tx{font-size:16px;white-space:nowrap;}.logo-tx small{font-size:8.5px;letter-spacing:.1em;}.mast-bar{gap:10px;}
   .feat-card{padding:22px 20px 18px;}.feat-card:not(:first-child) p{display:none;}.feat-card:first-child h3{font-size:23px;}
 }
@@ -407,10 +408,10 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
     <div class="hero-content">
       <span class="hero-eyebrow">◆ Noticias del mercado asegurador argentino</span>
       <h1 class="disp">En modo <span class="grad-text">seguro</span></h1>
-      <p class="hero-sub">Las noticias del día, las novedades de la SSN y la SRT, entrevistas y datos del mercado, en un solo lugar.</p>
+      <p class="hero-lead">Todo lo que pasa en el mercado asegurador, en 5&nbsp;minutos.</p>
+      <p class="hero-sub">Reunimos cada día las noticias de 7 medios especializados y las novedades de la SSN y la SRT, para que no tengas que recorrer cada portal.</p>
       <div class="hero-cta">
-        <button class="btn btn-grad btn-lg" onclick="document.getElementById('destacado').scrollIntoView()">Ver noticias →</button>
-        <a href="#newsletter" class="btn btn-ghost-d btn-lg">Suscribirme</a>
+        <button class="btn btn-grad btn-lg" onclick="var d=document.getElementById('destacado');(d&&!d.hidden?d:document.getElementById('noticias')).scrollIntoView()">Ver las noticias de hoy →</button>
       </div>
     </div>
   </div>
