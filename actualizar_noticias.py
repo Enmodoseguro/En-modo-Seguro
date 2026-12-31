@@ -137,23 +137,109 @@ EVENTO_SOCIAL = re.compile(
     r"|\bcelebr(a|an|[oó]|aron|aci[oó]n)\b|cumple \d+|(cierre|fin) de a[ñn]o"
     r"|d[ií]a del (seguro|productor)", re.I)
 
-# Página de Informe Operadores con los videos de su Canal Digital
-CANAL_DIGITAL = "https://informeoperadores.com.ar/canal-digital/"
+# Entrevistas en video: se muestran siempre las últimas publicadas, de canales del sector
+CANAL_DIGITAL = "https://informeoperadores.com.ar/canal-digital/"   # página con videos embebidos
+CANALES_YOUTUBE = {                                                  # canales de YouTube (feed RSS)
+    "El Seguro y la Prevención": "UCr5nDBSuvL4NMTDxBHKuiCg",
+}
 MAX_VIDEOS = 12
+REVISAR_CANAL_DIGITAL = 8   # cuántos de los primeros videos de esa página se revisan
 
 
-def leer_videos(anteriores: list) -> list:
-    """Códigos de YouTube publicados en el Canal Digital de Informe Operadores.
-    Si la página no responde, se conservan los que ya estaban."""
+def _video_youtube(vid: str) -> dict | None:
+    """Título, canal y fecha de un video de YouTube. None si no existe o es un 'short'."""
+    try:
+        r = requests.get("https://www.youtube.com/oembed",
+                         params={"url": f"https://www.youtube.com/watch?v={vid}", "format": "json"},
+                         headers=HEADERS, timeout=TIMEOUT)
+        if r.status_code != 200:
+            print(f"        video {vid}: oEmbed HTTP {r.status_code}")
+            return None
+        o = r.json()
+    except Exception as ex:
+        print(f"        video {vid}: {ex}")
+        return None
+    if (o.get("height") or 0) > (o.get("width") or 1):      # video vertical ('short')
+        return None
+    fecha = ""
+    try:
+        pag = requests.get(f"https://www.youtube.com/watch?v={vid}", headers=HEADERS,
+                           timeout=TIMEOUT).text
+        m = (re.search(r'itemprop="(?:datePublished|uploadDate)" content="([^"]+)"', pag)
+             or re.search(r'"(?:publishDate|uploadDate)":"([^"]+)"', pag))
+        if m:
+            fecha = m.group(1)
+    except Exception:
+        pass
+    return {"id": vid, "titulo": html.unescape(o.get("title", "")).strip(),
+            "canal": o.get("author_name", "").strip(), "fecha": fecha}
+
+
+def leer_entrevistas(anteriores: list) -> list:
+    """Las últimas entrevistas publicadas, de la más nueva a la más vieja.
+    Los videos ya conocidos se reutilizan; si una fuente falla, se conservan los anteriores."""
+    conocidos = {v["id"]: v for v in anteriores if isinstance(v, dict) and v.get("id")}
+    hoy = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).isoformat(timespec="minutes")
+    nuevos = {}
+
+    # 1) Canales de YouTube, por su feed (trae título y fecha)
+    for nombre, canal_id in CANALES_YOUTUBE.items():
+        try:
+            feed = feedparser.parse(_bajar(f"https://www.youtube.com/feeds/videos.xml?channel_id={canal_id}"))
+        except Exception as ex:
+            print(f"[ERROR] {nombre}: {ex}", file=sys.stderr)
+            continue
+        n = 0
+        for e in feed.entries:
+            vid = e.get("yt_videoid", "")
+            if not re.fullmatch(r"[\w-]{11}", vid) or "/shorts/" in e.get("link", ""):
+                continue
+            nuevos[vid] = {"id": vid, "titulo": e.get("title", "").strip(),
+                           "canal": e.get("author", nombre).strip() or nombre,
+                           "fecha": e.get("published", "")}
+            n += 1
+        print(f"[OK]    {nombre}: {n} videos")
+
+    # 2) Canal Digital de Informe Operadores (solo códigos: el resto se consulta a YouTube)
     try:
         pagina = _bajar(CANAL_DIGITAL).decode("utf-8", "ignore")
+        ids = re.findall(r"youtube(?:-nocookie)?\.com/embed/([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])", pagina)
+        ids = list(dict.fromkeys(ids))[:REVISAR_CANAL_DIGITAL]
+        primera_vez = not conocidos
+        for vid in ids:
+            if vid in nuevos:
+                continue
+            if vid in conocidos:
+                nuevos[vid] = conocidos[vid]
+                continue
+            v = _video_youtube(vid)
+            if v:
+                # Sin fecha en YouTube: se toma el día en que apareció por primera vez
+                if not v["fecha"] and not primera_vez:
+                    v["fecha"] = hoy
+                nuevos[vid] = v
+        print(f"[OK]    Canal Digital: {len(ids)} videos revisados")
     except Exception as ex:
         print(f"[ERROR] Canal Digital: {ex}", file=sys.stderr)
-        return anteriores
-    ids = re.findall(r"youtube(?:-nocookie)?\.com/embed/([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])", pagina)
-    ids = list(dict.fromkeys(ids))[:MAX_VIDEOS]
-    print(f"[OK]    Canal Digital: {len(ids)} videos")
-    return ids or anteriores
+
+    # Los que ya estaban y hoy no se pudieron consultar, se conservan
+    for vid, v in conocidos.items():
+        nuevos.setdefault(vid, v)
+
+    def momento(v):
+        try:
+            d = dateparser.parse(v["fecha"])
+            if d.tzinfo is None:
+                d = d.replace(tzinfo=datetime.timezone.utc)
+            return d.timestamp()
+        except Exception:
+            return 0
+    lista = [v for v in nuevos.values() if v.get("titulo")]
+    lista.sort(key=momento, reverse=True)
+    lista = lista[:MAX_VIDEOS]
+    if lista:
+        print(f"        Última entrevista: {lista[0]['titulo']} ({lista[0]['canal']}, {lista[0]['fecha'][:10]})")
+    return lista or anteriores
 
 
 def es_del_seguro(item: dict) -> bool:
@@ -503,7 +589,7 @@ def main():
     destacadas = elegir_destacadas(unicas)
     anterior = leer_anterior()
     normas = juntar_normas(unicas, anterior.get("normas", []))
-    videos = leer_videos(anterior.get("videos", []))
+    entrevistas = leer_entrevistas(anterior.get("entrevistas", []))
     unicas = unicas[:MAX_NOTICIAS]
 
     # Hora de Argentina (UTC-3), aunque el robot corra en un servidor de otra zona
@@ -513,14 +599,14 @@ def main():
         "total": len(unicas),
         "destacadas": destacadas,
         "normas": normas,
-        "videos": videos,
+        "entrevistas": entrevistas,
         "noticias": unicas,
     }
     with open(SALIDA, "w", encoding="utf-8") as fp:
         json.dump(salida, fp, ensure_ascii=False, indent=2)
 
     print(f"\n✓ {len(unicas)} noticias, {len(destacadas)} destacadas y "
-          f"{len(normas)} novedades de SSN/SRT guardadas en '{SALIDA}'")
+          f"{len(normas)} novedades de SSN/SRT y {len(entrevistas)} entrevistas guardadas en '{SALIDA}'")
 
 
 if __name__ == "__main__":

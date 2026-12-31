@@ -7,6 +7,19 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIgMiAzNiAzNiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMEIzRDkxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMkU2QkQ2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiByeD0iMTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB4PSI2LjUiIHk9IjEyIiB3aWR0aD0iMjciIGhlaWdodD0iMTYiIHJ4PSI4IiBmaWxsPSIjRkY4QzAwIi8+PGNpcmNsZSBjeD0iMjUuNSIgY3k9IjIwIiByPSI1LjgiIGZpbGw9IiNmZmYiLz48L3N2Zz4=">
 <meta name="theme-color" content="#0B3D91">
 <meta name="description" content="El portal de noticias del mercado asegurador argentino: noticias del día, novedades de la SSN y la SRT, entrevistas y rankings.">
+<!-- Vista previa al compartir el link (WhatsApp, LinkedIn, Facebook) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="En modo seguro">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://enmodoseguro.github.io/En-modo-Seguro/">
+<meta property="og:title" content="En modo seguro · Noticias del mercado asegurador">
+<meta property="og:description" content="Las noticias del mercado asegurador argentino, todos los días en un solo lugar: SSN y SRT, entrevistas y rankings.">
+<meta property="og:image" content="https://enmodoseguro.github.io/En-modo-Seguro/compartir.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="En modo seguro: las noticias del mercado asegurador argentino">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -145,6 +158,10 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .vid:hover{transform:translateY(-4px);box-shadow:var(--sh-md);}
 .vid-frame{position:relative;width:100%;padding-top:56.25%;background:#0B1C44;}
 .vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.vid-play{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#0B1C44 center/cover no-repeat;}
+.vid-play::after{content:"";position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:14px;background:rgba(8,21,46,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23fff'/%3E%3C/svg%3E") center/26px no-repeat;transition:background-color .15s;}
+.vid-play:hover::after,.vid-play:focus-visible::after{background-color:#FF8C00;}
+.vid-body h3.vt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 .vid-body{padding:17px 20px 19px;}
 .vid-body h3{font-family:var(--display);font-weight:700;font-size:17px;line-height:1.24;letter-spacing:-0.01em;margin:8px 0 5px;}
 .vid-body p{font-size:14px;color:var(--muted);line-height:1.55;}
@@ -379,18 +396,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   <div class="wrap">
     <div class="sec-bar"><div><span class="lbl">En cámara</span><h2 class="disp">Videos y entrevistas</h2><p>Las voces del sector, en sus propias palabras.</p></div></div>
     <h3 class="reso-h vid-h">Entrevistas destacadas</h3>
-    <div class="vid-grid">
-      <article class="vid">
-        <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/Y0RbD-ZEDVc" title="Entrevista a Diego Guaita, CEO de Grupo San Cristóbal" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-mer">Mercado</span><h3>Diego Guaita: presente y futuro del mercado asegurador</h3><p>El CEO de Grupo San Cristóbal y presidente de ADIRA habla de rentabilidad, riesgos climáticos, litigiosidad y el futuro de las ART. — Canal El Seguro en Acción.</p></div>
-      </article>
-      <article class="vid">
-        <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/jVPtUKIvUjA" title="Entrevista a Diego Schneider, de San Cristóbal Seguros" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="vid-body"><span class="kick k-mer">Comercial</span><h3>Diego Schneider: San Cristóbal Seguros desde Rosario</h3><p>El gerente comercial en Rosario conversa desde la casa matriz de la aseguradora.</p></div>
-      </article>
-    </div>
-    <h3 class="reso-h vid-h">Más entrevistas</h3>
-    <div class="vid-grid" id="entrevistas" data-max="2">
+    <div class="vid-grid" id="vidDest">
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/Zp8PhRxMJ38" title="Entrevista — Superintendente de Seguros de la Nación" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <div class="vid-body"><span class="kick k-reg">Regulación</span><h3>Habló el Superintendente de Seguros: reformas, solvencia y control</h3><p>El Dr. Guillermo Plate (SSN) analiza las reformas que vienen, las revocaciones de autorización, la solvencia del sistema y la lucha contra el fraude. — Canal El Seguro y la Prevención.</p></div>
@@ -399,6 +405,9 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/u08tTfBRVko" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <div class="vid-body"><span class="kick k-inn">Innovación</span><h3>Innovación e inteligencia artificial en las aseguradoras</h3><p>Gustavo Bresba (DC Sistemas) analiza el grado real de innovación en el seguro argentino. — Canal El Seguro y la Prevención.</p></div>
       </article>
+    </div>
+    <h3 class="reso-h vid-h">Más entrevistas</h3>
+    <div class="vid-grid" id="entrevistas" data-max="2">
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/evrLoLxGm7A" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <div class="vid-body"><span class="kick k-mer">Intermediación</span><h3>El nuevo rumbo de la intermediación y la asistencia</h3><p>Pablo Lühning (VisRed) y Mariano Buxdorf (Vaitty), con un repaso del Foro Nacional de Seguros de Córdoba.</p></div>
@@ -416,7 +425,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
         <div class="vid-body"><span class="kick k-reg">Corredores</span><h3>Riesgos corporativos, IA y nuevas generaciones</h3><p>Raúl Bessone (S&amp;C Brokers) habla de los riesgos corporativos, el impacto de la IA y el recambio generacional en el sector.</p></div>
       </article>
     </div>
-    <p class="vid-note">Los videos se reproducen desde YouTube, así cada canal conserva las vistas y el crédito. El nombre del canal figura arriba de cada video.</p>
+    <p class="vid-note">Los videos se reproducen desde YouTube, así cada canal conserva las vistas y el crédito. El nombre del canal figura en cada video. Se actualizan solos con las últimas entrevistas publicadas.</p>
   </div>
 </section>
 
@@ -609,10 +618,24 @@ function renderNormas(list){
   limitar('resoAuto');
 }
 /* Canal Digital de Informe Operadores: el motor trae la lista de videos */
-function renderVideos(ids){
-  ids=(ids||[]).filter(x=>/^[\w-]{11}$/.test(x));const f=document.getElementById('vidOperadores');if(!f||!ids.length)return;
-  const u='https://www.youtube-nocookie.com/embed/'+ids[0]+(ids.length>1?'?playlist='+ids.slice(1).join(','):'');if(f.getAttribute('src')!==u)f.src=u;
+function fechaLarga(f){if(!f)return'';const d=new Date(f);if(isNaN(d.getTime()))return'';return d.toLocaleDateString('es-AR',{day:'numeric',month:'long',year:'numeric',timeZone:'America/Argentina/Buenos_Aires'});}
+function tarjetaVideo(v){
+  const f=fechaLarga(v.fecha);
+  return '<article class="vid"><div class="vid-frame"><button type="button" class="vid-play" data-id="'+esc(v.id)+'" aria-label="Reproducir: '+esc(v.titulo)+'" style="background-image:url(https://i.ytimg.com/vi/'+esc(v.id)+'/hqdefault.jpg)"></button></div>'
+    +'<div class="vid-body"><span class="kick k-mer">'+esc(v.canal||'YouTube')+'</span><h3 class="vt">'+esc(v.titulo)+'</h3>'+(f?'<p>Publicado el '+f+'.</p>':'')+'</div></article>';
 }
+function renderEntrevistas(lista){
+  lista=(lista||[]).filter(v=>v&&/^[\w-]{11}$/.test(v.id)&&v.titulo);if(!lista.length)return;
+  const dest=document.getElementById('vidDest'),mas=document.getElementById('entrevistas');if(!dest||!mas)return;
+  dest.innerHTML=lista.slice(0,2).map(tarjetaVideo).join('');
+  mas.innerHTML=lista.slice(2).map(tarjetaVideo).join('');mas.dataset.abierta='';
+  mas.previousElementSibling.hidden=!mas.children.length;limitar('entrevistas');
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.vid-play');if(!b)return;
+  const i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1';
+  i.title=b.getAttribute('aria-label').replace('Reproducir: ','');i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';i.allowFullscreen=true;b.replaceWith(i);
+});
 function setStatus(s,cuando){const el=document.getElementById('newsStatus');if(s==='loading')el.innerHTML='<span class="nspin"></span> Buscando novedades…';else if(s==='live')el.innerHTML='<span class="ndot live"></span> Actualizado'+(cuando?(' · '+cuando):'');else el.innerHTML='<span class="ndot amber"></span> Últimas novedades';}
 async function loadNews(){
   setStatus('loading');
@@ -622,7 +645,7 @@ async function loadNews(){
     const items=(data.noticias||[]).filter(x=>x.titulo);if(!items.length)throw 0;
     let cuando='';
     if(data.actualizado){const d=new Date(data.actualizado);if(!isNaN(d.getTime())){const z={timeZone:'America/Argentina/Buenos_Aires'};cuando=d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'short'},z))+' '+d.toLocaleTimeString('es-AR',Object.assign({hour:'2-digit',minute:'2-digit'},z));}}
-    renderNews(items,data.destacadas);renderDestacadas(data.destacadas);renderNormas(data.normas);renderVideos(data.videos);setStatus('live',cuando);
+    renderNews(items,data.destacadas);renderDestacadas(data.destacadas);renderNormas(data.normas);renderEntrevistas(data.entrevistas);setStatus('live',cuando);
   }catch(e){renderDestacadas(null);renderNews(SEED);setStatus('seed');}
 }
 loadNews();
