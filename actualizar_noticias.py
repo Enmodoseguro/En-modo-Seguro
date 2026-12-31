@@ -199,6 +199,10 @@ CANALES_YOUTUBE = {                                                  # canales d
     "El Seguro y la Prevención": "UCr5nDBSuvL4NMTDxBHKuiCg",
 }
 MAX_VIDEOS = 12
+# Videos que no se muestran nunca (código de YouTube y, al lado, de quién es)
+VIDEOS_EXCLUIDOS = {
+    "M5MNb1ayNDo",   # Entrevista a Nadia Torres Caffarel (Informe Operadores)
+}
 REVISAR_CANAL_DIGITAL = 8   # cuántos de los primeros videos de esa página se revisan
 # Transmisiones en vivo con título genérico ("Emisión en directo de ..."): no se sabe de qué tratan
 TITULO_GENERICO = re.compile(r"^\s*(emisi[oó]n|transmisi[oó]n)?\s*(en )?(directo|vivo)\b|emisi[oó]n en (directo|vivo)", re.I)
@@ -292,12 +296,13 @@ def leer_entrevistas(anteriores: list) -> list:
             return d.timestamp()
         except Exception:
             return 0
-    lista = [v for v in nuevos.values() if v.get("titulo") and not TITULO_GENERICO.search(v["titulo"])]
+    lista = [v for v in nuevos.values() if v.get("titulo") and not TITULO_GENERICO.search(v["titulo"])
+             and v.get("id") not in VIDEOS_EXCLUIDOS]
     lista.sort(key=momento, reverse=True)
     lista = lista[:MAX_VIDEOS]
     if lista:
         print(f"        Última entrevista: {lista[0]['titulo']} ({lista[0]['canal']}, {lista[0]['fecha'][:10]})")
-    return lista or anteriores
+    return lista or [v for v in anteriores if v.get("id") not in VIDEOS_EXCLUIDOS]
 
 
 def es_del_seguro(item: dict) -> bool:
