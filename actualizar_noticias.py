@@ -58,12 +58,14 @@ FEEDS_RSS = [
     {"nombre": "El Seguro en Acción", "url": "https://elseguroenaccion.com.ar/feed/"},
     {"nombre": "Informe Operadores",  "url": "https://www.informeoperadores.com.ar/feed/"},
     {"nombre": "NBS",                 "url": "https://nbs.ar/feed/"},
+    {"nombre": "Prensa Aseguradora",  "url": "https://www.prensaaseguradora.com/blog-feed.xml"},
+    # Todo Riesgo: su /feed/ daba 404; se prueba la dirección alternativa de WordPress
+    {"nombre": "Todo Riesgo",         "url": "https://todoriesgo.com.ar/?feed=rss2"},
     # --- Estas NO exponen un RSS estándar (su /feed/ da 404). Quedan
     #     comentadas para no ensuciar el registro; si encontramos su feed
     #     real, se descomentan y vuelven a sumar.
     # {"nombre": "Tiempo de Seguros",   "url": "https://www.tiempodeseguros.com.ar/feed/"},
     # {"nombre": "Onda Seguro",         "url": "https://www.ondaseguro.com.ar/feed/"},
-    # {"nombre": "Todo Riesgo",         "url": "https://www.todoriesgo.com.ar/feed/"},
 ]
 
 # --- 2) Páginas de organismos para scrapear -----------------------
