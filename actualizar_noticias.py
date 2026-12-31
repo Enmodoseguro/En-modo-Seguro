@@ -437,12 +437,20 @@ def elegir_destacadas(noticias: list) -> list:
     candidatas = [n for n in noticias if n["fecha"] >= desde and n["resumen"]
                   and not EVENTO_SOCIAL.search(n["titulo"])]
     candidatas.sort(key=lambda n: (puntaje(n), n["fecha"]), reverse=True)
+    # Como máximo una destacada por medio, para que se repartan las voces.
+    # Solo si no alcanzan los medios distintos, se completa con otra del mismo medio.
     elegidas = []
-    for n in candidatas:
-        if not any(parecidas(n, e) for e in elegidas):
+    for repetir_medio in (False, True):
+        for n in candidatas:
+            if len(elegidas) == MAX_DESTACADAS:
+                break
+            if n in elegidas or any(parecidas(n, e) for e in elegidas):
+                continue
+            if not repetir_medio and any(e.get("fuente") == n.get("fuente") for e in elegidas):
+                continue
             elegidas.append(n)
-        if len(elegidas) == MAX_DESTACADAS:
-            break
+    # Se mantienen en orden de importancia
+    elegidas.sort(key=lambda n: (puntaje(n), n["fecha"]), reverse=True)
     return elegidas
 
 
