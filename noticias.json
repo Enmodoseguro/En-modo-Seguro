@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-31T09:18-03:00",
+  "actualizado": "2026-12-31T13:39-03:00",
   "total": 24,
   "destacadas": [
+    {
+      "titulo": "Seguro argentino: fraude, justicia y la meta de duplicar su peso",
+      "resumen": "ADEAA detalló en 2026 sus tres ejes de trabajo contra el fraude y la litigiosidad, en alianza con la Justicia y la SSN, y plantea para 2027 duplicar el peso del seguro en el PBI argentino.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-31",
+      "url": "https://mercadosyseguros.com/seguro-argentino-fraude-justicia-y-la-meta-de-duplicar-su-peso/",
+      "imagen": ""
+    },
     {
       "titulo": "Pérdida total económica en seguros autos: qué cambia",
       "resumen": "La Resolución 542/2026 de la SSN incorpora la pérdida total económica al seguro automotor, separándola de la destrucción total técnica y redefiniendo costos, recuperos y controles periciales.",
@@ -18,15 +27,6 @@
       "categoria": "Regulación",
       "fecha": "2026-12-30",
       "url": "https://mercadosyseguros.com/riesgos-del-trabajo-litigiosidad-costos-y-nueva-agenda/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Pese a la evolución positiva del resultado técnico, el seguro perdió terreno frente a la inflación en el primer trimestre del ejercicio 2026/2027",
-      "resumen": "Los datos de la SSN al 30 de septiembre de 2026 muestran que las primas emitidas netas de anulaciones sumaron $7,47 billones, con una baja real interanual cercana al 5%. El resultado técnico fue positivo por $207 mil…",
-      "fuente": "100% Seguro",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://100seguro.com.ar/pese-a-la-evolucion-positiva-del-resultado-tecnico-el-seguro-perdio-terreno-frente-a-la-inflacion-en-el-primer-trimestre-del-ejercicio-2026-2027/",
       "imagen": ""
     }
   ],
@@ -136,6 +136,42 @@
   ],
   "noticias": [
     {
+      "titulo": "Seguro argentino: fraude, justicia y la meta de duplicar su peso",
+      "resumen": "ADEAA detalló en 2026 sus tres ejes de trabajo contra el fraude y la litigiosidad, en alianza con la Justicia y la SSN, y plantea para 2027 duplicar el peso del seguro en el PBI argentino.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2026-12-31",
+      "url": "https://mercadosyseguros.com/seguro-argentino-fraude-justicia-y-la-meta-de-duplicar-su-peso/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Solunion compra el negocio de Allianz Trade en Brasil",
+      "resumen": "Solunion, la joint venture de Allianz Trade y Mapfre, acordó comprar el negocio de Allianz Trade en Brasil. El cierre está previsto para fines de 2027 y ampliará su plataforma de seguros de crédito y caución a 16…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://mercadosyseguros.com/solunion-compra-el-negocio-de-allianz-trade-en-brasil/",
+      "imagen": ""
+    },
+    {
+      "titulo": "AIDA Argentina y FAPASA refuerzan alianza de capacitación en seguros",
+      "resumen": "AIDA Argentina y FAPASA firmaron el 9 de diciembre un convenio que formaliza cuatro años de trabajo conjunto en capacitación en seguros y proyecta nuevas actividades académicas y eventos federales orientados a…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://mercadosyseguros.com/aida-argentina-y-fapasa-refuerzan-alianza-de-capacitacion-en-seguros/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Distribución geográfica del seguro: 60% en Buenos Aires y CABA",
+      "resumen": "En el ejercicio 2025-2026, Buenos Aires y CABA concentraron el 59,8% de las primas de seguros. Santa Fe y Córdoba elevaron la participación de cuatro jurisdicciones al 76,5% del mercado.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://mercadosyseguros.com/distribucion-geografica-del-seguro-60-en-buenos-aires-y-caba/",
+      "imagen": ""
+    },
+    {
       "titulo": "Pérdida total económica en seguros autos: qué cambia",
       "resumen": "La Resolución 542/2026 de la SSN incorpora la pérdida total económica al seguro automotor, separándola de la destrucción total técnica y redefiniendo costos, recuperos y controles periciales.",
       "fuente": "Mercado y Seguros",
@@ -226,96 +262,6 @@
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-124719320-APN-GEYE#SSN  Estado de Cobertura de Compromisos Exigibles y Siniestros Liquidados a Pagar – Septiembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-124719320-apn-geyessn-estado-de-cobertura-de-compromisos-exigibles-y-siniestros-liquidados-a-pagar-septiembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-124300663-APN-GEYE#SSN – Indicadores del Mercado Asegurador – Septiembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-124300663-apn-geyessn-indicadores-del-mercado-asegurador-septiembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-124028213-APN-GPYCL#SSN – EVALUACIÓN SECTORIAL DE RIESGOS REGIONAL DE LA/FT DEL SECTOR SEGUROS PARA LOS PAÍSES MIEMBROS DEL GAFILAT – DICIEMBRE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-124028213-apn-gpyclssn-evaluacion-sectorial-de-riesgos-regional-de-la-ft-del-sector-seguros-para-los-paises-miembros-del-gafilat-diciembre-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-123908304-APN-GEYE#SSN – VEHÍCULOS EXPUESTOS A RIESGO AL 30 DE SEPTIEMBRE DE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123908304-apn-geyessn-vehiculos-expuestos-a-riesgo-al-30-de-septiembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-123834115-APN-GEYE#SSN – CIRCULAR INFORMACIÓN ESTADÍSTICA PÓLIZAS Y CANTIDAD DE SINIESTROS (AL 3ER TRIMESTRE DE 2026)",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123834115-apn-geyessn-circular-informacion-estadistica-polizas-y-cantidad-de-siniestros-al-3er-trimestre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-123834033-APN-GEYE#SSN – INVERSIONES, CRÉDITOS Y DEUDAS – SEPTIEMBRE DE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123834033-apn-geyessn-inversiones-creditos-y-deudas-septiembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-123801843-APN-GEYE#SSN – Personal y Distribución Geográfica de los Locales Ejerc. 2025/2026.",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123801843-apn-geyessn-personal-y-distribucion-geografica-de-los-locales-ejerc-2025-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-123800230-APN-GEYE#SSN – Circular Boletin Estadístico Nro. 160 (Al 30 de septiembre de 2026)",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123800230-apn-geyessn-circular-boletin-estadistico-nro-160-al-30-de-septiembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-12384075-APN-GEYE#SSN – Evolución Mensual de la Tasa Testigo del Conjunto de Inversiones a diciembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-12384075-apn-geyessn-evolucion-mensual-de-la-tasa-testigo-del-conjunto-de-inversiones-a-diciembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-555-APN-SSN#MEC – IMPEDIMENTO PUNTO 7 RGAA – FICSA S.A",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-555-apn-ssnmec-impedimento-punto-7-rgaa-ficsa-s-a/",
-      "imagen": ""
-    },
-    {
       "titulo": "Seguros agropecuarios: cómo enfrentar El Niño en Argentina",
       "resumen": "El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas.",
       "fuente": "Mercado y Seguros",
@@ -334,22 +280,76 @@
       "imagen": ""
     },
     {
-      "titulo": "Prevención ART lanza simuladores de Realidad Mixta para capacitar en riesgos laborales",
-      "resumen": "Prevención ART lanzó en Argentina simuladores de Realidad Mixta para capacitar en ergonomía, riesgos químicos y eléctricos, con módulos adaptables, reportes y certificados.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
+      "titulo": "Eduardo Felizia: «Para nosotros, la rentabilidad debe construirse desde la propia operación aseguradora»",
+      "resumen": "Eduardo Felizia, director de EL NORTE Seguros, analiza los desafíos del mercado asegurador para 2027 y destaca la rentabilidad técnica, la eficiencia operativa, la innovación tecnológica y el fortalecimiento del canal…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
       "fecha": "2026-12-29",
-      "url": "https://mercadosyseguros.com/prevencion-art-lanza-simuladores-de-realidad-mixta-para-capacitar-en-riesgos-laborales/",
+      "url": "https://nbs.ar/eduardo-felizia-el-norte-seguros-rentabilidad-2027/",
       "imagen": ""
     },
     {
-      "titulo": "Allianz apoya a Proyecto En Juego y equipa a jóvenes del Fraga",
-      "resumen": "Allianz Argentina se sumó a Proyecto En Juego, financia la indumentaria oficial para más de 40 jóvenes del Barrio Fraga y apoya el programa «Vistiendo el cambio» en la Escuela Formativa de Básquet.",
-      "fuente": "Mercado y Seguros",
+      "titulo": "Claims Services amplió las capacidades de Peritación Inteligente con agentes de IA",
+      "resumen": "La insurtech líder del mercado asegurador incorporó agentes expertos a su plataforma Peritación Inteligente para automatizar la auditoría de presupuestos, la clasificación de daños y la negociación con terceros. Estos…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-29",
+      "url": "https://100seguro.com.ar/claims-services-amplio-las-capacidades-de-peritacion-inteligente-con-agentes-de-ia/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2023/11/Leonardo-Valseche_3.jpg"
+    },
+    {
+      "titulo": "Reporte de RSE de RUS 2026",
+      "resumen": "En Río Uruguay Seguros (RUS) creemos que crecer significa también contribuir al desarrollo de las personas y de las comunidades de las que formamos parte. Por eso, compartimos con ustedes el Resumen Ejecutivo de nuestro…",
+      "fuente": "Informe Operadores",
       "categoria": "Mercado",
       "fecha": "2026-12-29",
-      "url": "https://mercadosyseguros.com/allianz-apoya-a-proyecto-en-juego-y-equipa-a-jovenes-del-fraga/",
+      "url": "https://informeoperadores.com.ar/2026/12/29/reporte-de-rse-de-rus-2026/",
       "imagen": ""
+    },
+    {
+      "titulo": "Ocho señales que dejó 2026 y anticipan el futuro del seguro en América Latina",
+      "resumen": "De la inteligencia artificial agéntica a los seguros embebidos, pasando por la evolución de los intermediarios, la maduración del ecosistema insurtech y las brechas de protección. Un recorrido por las principales…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-28",
+      "url": "https://100seguro.com.ar/ocho-senales-que-dejo-2026-y-anticipan-el-futuro-del-seguro-en-america-latina/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Voluntarios de Fundación Mapfre recorrieron más de 1.000 kilómetros para dar talleres en Tres Isletas, Chaco",
+      "resumen": "Un grupo de voluntarios argentinos compartió su experiencia en educación financiera, seguridad vial y mecánica ligera con chicos, jóvenes y emprendedores de una comunidad que la Fundación acompaña desde hace más de 20…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://100seguro.com.ar/voluntarios-de-fundacion-mapfre-recorrieron-mas-de-1-000-kilometros-para-dar-talleres-en-tres-isletas-chaco/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Daniel Marx: “Si no se manejan las presiones sociales y las dificultades personales, habrá tensiones más fuertes”",
+      "resumen": "Daniel Marx, director de Quantum Finanzas, analiza las perspectivas económicas de la Argentina para 2027, los riesgos de una mayor dolarización, la volatilidad cambiaria, las disparidades sectoriales y las tensiones…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://nbs.ar/daniel-marx-perspectivas-economicas-2027-dolarizacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Guillermo Pastore: «Estamos desarrollando productos para riesgos que no siempre encuentran una cobertura adecuada»",
+      "resumen": "Guillermo Pastore, chairman de Special Division Reinsurance Brokers, analiza las perspectivas del mercado asegurador y reasegurador para 2027, el desarrollo de nuevas coberturas y las oportunidades de crecimiento en…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://nbs.ar/guillermo-pastore-reaseguros-nuevas-coberturas-2027/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Río Uruguay Seguros: 68 años creciendo desde el interior hacia todo el país",
+      "resumen": "Fundada el 21 de diciembre de 1958 en Concepción del Uruguay, Entre Ríos, RUS nació como una iniciativa cooperativa para defender los intereses regionales, impulsar una alternativa aseguradora propia y contribuir al…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-23",
+      "url": "https://informeoperadores.com.ar/2026/12/23/rio-uruguay-seguros-68-anos-creciendo-desde-el-interior-hacia-todo-el-pais/",
+      "imagen": "https://informeoperadores.com.ar/wp-content/uploads/2026/12/Consejode-Administracion-de-RUS-1970-600x359.jpg"
     }
   ]
 }
