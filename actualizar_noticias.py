@@ -118,7 +118,8 @@ RELLENO = [
 # --- "Lo más importante hoy" y "Cambios y normas" ------------------
 MAX_DESTACADAS = 3                # tarjetas de "Lo más importante hoy"
 DIAS_DESTACADAS = 4               # solo notas de los últimos N días
-MAX_NORMAS = 6                    # novedades a guardar de CADA organismo
+MAX_NORMAS = 8                    # novedades a guardar de CADA organismo
+MAX_DOCUMENTOS = 3               # de esas, cuántas pueden ser resoluciones o informes con expediente
 ORGANISMOS = [
     ("srt", re.compile(r"\bSRT\b|superintendencia de riesgos del trabajo", re.I)),
     ("ssn", re.compile(r"\bSSN\b|superintendencia de seguros", re.I)),
@@ -129,6 +130,58 @@ ACCION_NORMATIVA = re.compile(
     r"resoluci[oó]n|normativa|reglament|r[eé]gimen|derog|aprueb|aprob|actualiz|modific"
     r"|habilit|elimin|simplific|pr[oó]rrog|prorrog|extiend|l[ií]mites|lineamientos"
     r"|proh[ií]b|revoc|inhib|mult[aó]|sancion|d[eé]ficit|cronograma|obligatori", re.I)
+
+# Código de expediente al principio del título: "IF-2026-124300663-APN-GEYE#SSN – ..."
+CODIGO_EXPEDIENTE = re.compile(
+    r"^\s*(RESOL|IF|DI|CIRCULAR)\s*-\s*(20\d\d)\s*-\s*(\d+)\s*-\s*APN\s*-\s*([A-Z]+)#([A-Z]+)"
+    r"(?:\s*-\s*APN\s*-\s*[A-Z]+#[A-Z]+)*\s*[–—-]?\s*", re.I)
+SIGLAS = {"SSN", "SRT", "ART", "ARTS", "RGAA", "RI", "SINIAS", "SIEP", "GAFILAT", "LA/FT", "PAS", "PBI",
+          "IGJ", "BCRA", "AFIP", "ARCA", "UIF", "AAPAS", "ADIRA", "AACS", "FAPASA", "CABA", "IA"}
+MINUSCULAS = {"a", "al", "de", "del", "el", "en", "la", "las", "los", "o", "u", "y", "e", "con", "por",
+              "para", "sin", "su", "sus", "un", "una", "que", "se", "lo"}
+
+
+def _ordenar_mayusculas(texto: str) -> str:
+    """'VEHÍCULOS EXPUESTOS A RIESGO' -> 'Vehículos Expuestos a Riesgo' (respeta siglas y S.A.)."""
+    letras = [c for c in texto if c.isalpha()]
+    if not letras or sum(c.isupper() for c in letras) / len(letras) < 0.7:
+        return texto
+    palabras = []
+    for i, p in enumerate(texto.split(" ")):
+        limpia = p.strip("()[],;:.")
+        if limpia.upper() in SIGLAS or "." in limpia or "/" in limpia:
+            palabras.append(p)
+        elif any(c.isdigit() for c in limpia):           # 3ER -> 3er
+            palabras.append(p.lower())
+        elif i > 0 and p.lower() in MINUSCULAS:
+            palabras.append(p.lower())
+        else:
+            palabras.append(p[:1].upper() + p[1:].lower() if p[:1].isalpha() else
+                            p[:1] + p[1:2].upper() + p[2:].lower())
+    return " ".join(palabras)
+
+
+def limpiar_expediente(item: dict) -> dict:
+    """Saca el código de expediente del título y marca la nota como documento de la SSN o la SRT.
+    'RESOL-2026-555-APN-SSN#MEC – IMPEDIMENTO PUNTO 7 RGAA – FICSA S.A'
+        -> 'Resolución 555/2026 – Impedimento Punto 7 RGAA – Ficsa S.A' (organismo: ssn)"""
+    m = CODIGO_EXPEDIENTE.match(item.get("titulo", ""))
+    if not m:
+        return item
+    tipo, anio, numero, area, ministerio = m.groups()
+    codigo = f"{area}#{ministerio}".upper()
+    org = "srt" if "SRT" in codigo else "ssn" if "SSN" in codigo else ""
+    resto = item["titulo"][m.end():].strip(" –—-.")
+    partes = [_ordenar_mayusculas(p.strip()) for p in re.split(r"\s+[–—]\s+|\s+-\s+", resto) if p.strip()]
+    resto = " – ".join(partes)
+    fin = re.search(r"(?<=[a-záéíóúñ0-9])\. (?=[A-ZÁÉÍÓÚ])", resto[40:])
+    if tipo.upper() != "RESOL" and len(resto) > 110 and fin:   # descripciones largas: solo la primera oración
+        resto = resto[:40 + fin.start()]
+    if tipo.upper() == "RESOL":
+        resto = f"Resolución {numero}/{anio}" + (f" – {resto}" if resto else "")
+    elif not resto:
+        return item
+    return dict(item, titulo=resto, doc=org or "ssn")
 
 
 # Eventos sociales: se publican, pero nunca como "lo más importante"
@@ -247,6 +300,8 @@ def leer_entrevistas(anteriores: list) -> list:
 
 def es_del_seguro(item: dict) -> bool:
     """True si la nota habla de seguros y tiene un título de verdad (no '824')."""
+    if item.get("doc"):                     # documento de la SSN o la SRT
+        return True
     titulo = item["titulo"]
     if len(re.sub(r"[^A-Za-zÁÉÍÓÚÑáéíóúñ]", "", titulo)) < 8:
         return False
@@ -367,15 +422,21 @@ def elegir_destacadas(noticias: list) -> list:
 def juntar_normas(noticias: list, anteriores: list) -> list:
     """Suma las novedades de SSN y SRT a las que ya estaban guardadas."""
     salida = []
-    todas = [dict(n, organismo=organismo_de(n)) for n in noticias] + list(anteriores)
+    anteriores = [limpiar_expediente(n) for n in anteriores]
+    todas = [dict(n, organismo=n.get("doc") or organismo_de(n)) for n in noticias] + list(anteriores)
     todas.sort(key=lambda n: n.get("fecha") or "", reverse=True)
     for org in ("ssn", "srt"):
-        propias = []
+        propias, documentos = [], 0
         for n in todas:
             if n.get("organismo") != org or any(parecidas(n, x) for x in propias):
                 continue
+            # Que los informes y resoluciones no tapen las noticias del organismo
+            if n.get("doc"):
+                if documentos == MAX_DOCUMENTOS:
+                    continue
+                documentos += 1
             propias.append({k: n.get(k, "") for k in
-                            ("titulo", "resumen", "fuente", "fecha", "url", "organismo")})
+                            ("titulo", "resumen", "fuente", "fecha", "url", "organismo", "doc")})
             if len(propias) == MAX_NORMAS:
                 break
         salida += propias
@@ -559,6 +620,9 @@ def main():
         except Exception as ex:
             print(f"[ERROR] {pagina['nombre']}: {ex}", file=sys.stderr)
 
+    # Documentos de la SSN/SRT con código de expediente: título legible
+    todas = [limpiar_expediente(it) for it in todas]
+
     # Quitar duplicados por título
     vistas, unicas = set(), []
     for it in todas:
@@ -602,7 +666,7 @@ def main():
     for it in anterior.get("noticias", []):
         if not isinstance(it, dict) or not it.get("titulo"):
             continue
-        it = dict({"resumen": "", "fuente": "", "categoria": "", "url": "", "imagen": "", "fecha": ""}, **it)
+        it = limpiar_expediente(dict({"resumen": "", "fuente": "", "categoria": "", "url": "", "imagen": "", "fecha": ""}, **it))
         if (it.get("fecha") or "") < desde_archivo or it["fecha"] > hoy_ar.isoformat():
             continue
         if it["titulo"].lower() in titulos or (it.get("url") and it["url"] in urls):
@@ -617,6 +681,8 @@ def main():
     print(f"Días anteriores: se suman {guardadas} noticias ya guardadas (desde el {desde_archivo})")
     normas = juntar_normas(unicas, anterior.get("normas", []))
     entrevistas = leer_entrevistas(anterior.get("entrevistas", []))
+    # Los documentos con expediente van solo a "Cambios y normas"
+    unicas = [it for it in unicas if not it.get("doc")]
     unicas = unicas[:MAX_NOTICIAS]
 
     # Hora de Argentina (UTC-3), aunque el robot corra en un servidor de otra zona
