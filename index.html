@@ -106,6 +106,13 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .hero-lead{font-family:var(--display);font-weight:700;font-size:clamp(19px,2vw,23px);line-height:1.35;color:#fff;margin-top:12px;max-width:48ch;}
 .hero-sub{font-size:17px;color:rgba(255,255,255,.86);margin-top:10px;max-width:56ch;line-height:1.6;}
 .hero-cta{display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap;}
+.hero-sus{margin-top:22px;max-width:520px;}
+.hero-form{display:flex;gap:10px;}
+.hero-form input{flex:1;min-width:0;font:500 16px var(--display);padding:13px 18px;border-radius:30px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.95);color:var(--ink);}
+.hero-form input:focus{outline:3px solid rgba(255,140,0,.55);outline-offset:1px;}
+.hero-form .btn{white-space:nowrap;}
+.hero-nota{font-size:13.5px;color:rgba(255,255,255,.75);margin-top:10px;line-height:1.5;}
+.hero-ok{color:#FFD9A8;margin-top:10px;}.hero-ok.err{color:#FFB4A8;}
 .hero-meta{display:flex;align-items:center;gap:9px;margin-top:22px;font-size:13px;color:rgba(255,255,255,.6);font-weight:600;}
 .hero-vis{position:relative;width:100%;max-width:470px;margin:0 auto;}
 .hero-content{position:relative;z-index:1;max-width:640px;}
@@ -336,7 +343,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   .section{padding:38px 0;}
   .nl{padding:32px 22px;}
   .hero{padding:30px 0 32px;background:linear-gradient(180deg,rgba(6,15,38,.86),rgba(6,15,38,.74)),url('hero.jpg');background-size:cover;background-position:center 16%;}
-  .hero h1{font-size:38px;margin-top:0;}.hero-eyebrow{display:none;}.hero-sub{font-size:16px;}.hero-lead{font-size:18.5px;margin-top:8px;}.hero-cta{margin-top:18px;gap:10px;}.hero .btn-lg{padding:11px 18px;min-height:46px;font-size:14.5px;}
+  .hero h1{font-size:38px;margin-top:0;}.hero-eyebrow{display:none;}.hero-sub{font-size:16px;}.hero-lead{font-size:18.5px;margin-top:8px;}.hero-form{flex-direction:column;}.hero-form .btn{width:100%;}.hero-cta{margin-top:18px;gap:10px;}.hero .btn-lg{padding:11px 18px;min-height:46px;font-size:14.5px;}
   .logo-tx{font-size:16px;white-space:nowrap;}.logo-tx small{font-size:8.5px;letter-spacing:.1em;}.mast-bar{gap:10px;}
   .feat-card{padding:22px 20px 18px;}.feat-card:not(:first-child) p{display:none;}.feat-card:first-child h3{font-size:23px;}
 }
@@ -410,8 +417,10 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
       <h1 class="disp">En modo <span class="grad-text">seguro</span></h1>
       <p class="hero-lead">Todo lo que pasa en el mercado asegurador, en 5&nbsp;minutos.</p>
       <p class="hero-sub">Reunimos cada día las noticias de 7 medios especializados y las novedades de la SSN y la SRT, para que no tengas que recorrer cada portal.</p>
-      <div class="hero-cta">
-        <button class="btn btn-grad btn-lg" onclick="var d=document.getElementById('destacado');(d&&!d.hidden?d:document.getElementById('noticias')).scrollIntoView()">Ver las noticias de hoy →</button>
+      <div class="hero-sus">
+        <form class="hero-form js-sub" data-lugar="portada" novalidate><input type="email" name="email" placeholder="tu@email.com" aria-label="Tu correo electrónico" required autocomplete="email"><button class="btn btn-grad btn-lg" type="submit">Quiero recibirlo</button></form>
+        <p class="hero-nota">Recibí el resumen del mercado cada mañana en tu correo. Sin costo, te das de baja cuando quieras.</p>
+        <div class="nl-ok sus-ok hero-ok" role="status"></div>
       </div>
     </div>
   </div>
@@ -425,14 +434,6 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   </div>
 </section>
 
-<!-- Invitación a suscribirse (corta, después de lo más importante) -->
-<section class="sus-band" aria-label="Suscribirse al boletín">
-  <div class="wrap"><div class="sus-in">
-    <div class="sus-tx"><b>¿Te sirve este resumen?</b> Recibilo en tu correo, sin costo.</div>
-    <form class="sus-form js-sub" novalidate><input type="email" name="email" placeholder="tu@email.com" aria-label="Tu correo electrónico" required autocomplete="email"><button class="btn btn-grad" type="submit">Suscribirme</button></form>
-    <div class="nl-ok sus-ok" role="status"></div>
-  </div></div>
-</section>
 
 <!-- 2) ÚLTIMAS NOTICIAS -->
 <section class="section reveal" id="noticias">
@@ -684,7 +685,7 @@ limitar('resoList');limitar('entrevistas');
   var f=document.getElementById('nlForm');
   if(f)conectar(f,document.getElementById('nlEmail'),document.getElementById('nlBtn'),document.getElementById('nlOk'),'final');
   document.querySelectorAll('.js-sub').forEach(function(f){
-    conectar(f,f.querySelector('input[type=email]'),f.querySelector('button'),f.parentNode.querySelector('.sus-ok'),'arriba');
+    conectar(f,f.querySelector('input[type=email]'),f.querySelector('button'),f.parentNode.querySelector('.sus-ok'),f.dataset.lugar||'arriba');
   });
 })();
 /* Reveal al hacer scroll */
