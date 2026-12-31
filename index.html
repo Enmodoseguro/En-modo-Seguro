@@ -119,6 +119,15 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .nlist{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;border-top:1px solid var(--line);}
 .ndia{grid-column:1/-1;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.02em;color:var(--brand-ink);padding:26px 0 10px;border-bottom:2px solid var(--brand-line);}
 .ndia:first-child{padding-top:16px;}.ndia span{font-weight:600;color:var(--muted);}
+.nfiltros{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 18px;}
+.nchips{display:flex;gap:8px;flex-wrap:wrap;}
+.nchip{font:600 13.5px var(--display);color:var(--muted);background:var(--surface);border:1px solid var(--line);padding:8px 16px;border-radius:30px;cursor:pointer;transition:all .15s;}
+.nchip:hover{border-color:var(--brand-line);color:var(--brand-ink);}
+.nchip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.nmedio{display:flex;align-items:center;gap:9px;font:600 13px var(--display);color:var(--muted);}
+.nmedio select{font:600 13.5px var(--display);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 34px 8px 12px;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23586074' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;}
+.nvacio{text-align:center;color:var(--muted);padding:34px 0 10px;font-size:15px;}
+.nvacio button{font:700 15px var(--display);color:var(--brand-ink);background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;}
 .nitem{padding:18px 0 17px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:7px;}
 .nitem h3{font-family:var(--display);font-weight:700;font-size:17.5px;line-height:1.32;letter-spacing:-0.01em;color:var(--ink);}
 .nitem h3 a:hover{color:var(--brand-ink);text-decoration:underline;text-underline-offset:3px;}
@@ -156,6 +165,8 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 
 /* VIDEOS */
 .vid-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.vid-grid3{grid-template-columns:repeat(3,1fr);gap:20px;}
+.vid-grid3 .vid-body{padding:14px 16px 16px;}.vid-grid3 .vid-body h3{font-size:15px;}.vid-grid3 .vid-body p{font-size:13px;}
 .vid{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--sh-sm);transition:transform .18s,box-shadow .18s;}
 .vid:hover{transform:translateY(-4px);box-shadow:var(--sh-md);}
 .vid-frame{position:relative;width:100%;padding-top:56.25%;background:#0B1C44;}
@@ -253,6 +264,13 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .nl p.nl-priv{margin:16px auto 0;font-size:12.5px;color:rgba(255,255,255,.62);line-height:1.5;}.nl-priv a{color:#9EC2FF;text-decoration:underline;}
 
 /* FOOTER */
+.compartir{padding:6px 0 54px;}
+.comp-in{display:flex;align-items:center;justify-content:center;gap:12px 22px;flex-wrap:wrap;text-align:center;}
+.comp-in p{font-size:15px;color:var(--muted);}.comp-in p b{color:var(--ink);}
+.comp-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+.comp{display:inline-flex;align-items:center;gap:8px;font:700 14px var(--display);padding:10px 18px;border-radius:30px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s;}
+.comp:hover{transform:translateY(-2px);box-shadow:var(--sh-sm);}
+.comp.wa{color:#128C4A;}.comp.li{color:#0A66C2;}.comp.cp{color:var(--brand-ink);}
 .foot{background:var(--ink);color:rgba(255,255,255,.66);padding:58px 0 32px;border-top:1px solid rgba(255,255,255,.08);}
 .foot-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr 1fr;gap:36px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.12);}
 .foot-logo{display:flex;align-items:center;gap:11px;margin-bottom:13px;}
@@ -279,11 +297,17 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   .mnav a{padding:14px 24px;font-size:15px;color:rgba(255,255,255,.86);border-bottom:1px solid rgba(255,255,255,.05);min-height:44px;display:flex;align-items:center;}
   .mnav a:hover{background:rgba(255,255,255,.06);color:#fff;}
 }
+@media (max-width:960px){.vid-grid3{grid-template-columns:1fr 1fr;}}
 @media (max-width:760px){
   .simple-grid{grid-template-columns:1fr;}
   .faq-a p{padding-left:20px;}
 }
 @media (max-width:560px){
+  .vid-grid3{grid-template-columns:1fr;}
+  .nfiltros{flex-direction:column;align-items:stretch;}.nchip{padding:7px 13px;font-size:13px;}
+  .nmedio{width:100%;}.nmedio select{flex:1;min-width:0;width:100%;}
+  .rbar{width:64px;}.rname{font-size:14px;}
+
   .wrap{padding:0 16px;}
   body{font-size:17px;}
   .section{padding:38px 0;}
@@ -295,6 +319,9 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 }
 @media (max-width:420px){
   .mast-cta .btn-grad{padding:10px 14px;min-height:44px;font-size:13px;}
+}
+@media (max-width:374px){
+  .mast-cta{gap:8px;}.mast-cta .btn-grad{padding:10px 11px;font-size:12.5px;}.logo-tx{font-size:15px;}.logo-tx small{display:none;}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto;}*{animation:none!important;transition:none!important;}.reveal{opacity:1;transform:none;}
@@ -365,7 +392,17 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
       <div><span class="lbl">El portal</span><h2 class="disp">Últimas noticias</h2><p>De los organismos de control y de todo el mercado, actualizado solo.</p></div>
       <div class="news-status" id="newsStatus"><span class="nspin"></span> Buscando novedades…</div>
     </div>
+    <div class="nfiltros" id="nFiltros" hidden>
+      <div class="nchips" role="group" aria-label="Filtrar por tema">
+        <button type="button" class="nchip on" data-cat="" aria-pressed="true">Todas</button>
+        <button type="button" class="nchip" data-cat="Mercado" aria-pressed="false">Mercado</button>
+        <button type="button" class="nchip" data-cat="Regulación" aria-pressed="false">Regulación</button>
+        <button type="button" class="nchip" data-cat="Innovación" aria-pressed="false">Innovación</button>
+      </div>
+      <label class="nmedio"><span>Medio</span><select id="nMedio" aria-label="Filtrar por medio"><option value="">Todos los medios</option></select></label>
+    </div>
     <div class="nlist" id="newsGrid" data-max="8" data-paso="12"></div>
+    <p class="nvacio" id="nVacio" hidden>No hay noticias de este tema en los últimos 7 días. <button type="button" id="nLimpiar">Ver todas</button></p>
   </div>
 </section>
 
@@ -410,7 +447,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
       </article>
     </div>
     <h3 class="reso-h vid-h">Más entrevistas</h3>
-    <div class="vid-grid" id="entrevistas" data-max="2">
+    <div class="vid-grid vid-grid3" id="entrevistas" data-max="3">
       <article class="vid">
         <div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/evrLoLxGm7A" title="Entrevista del mercado asegurador" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <div class="vid-body"><span class="kick k-mer">Intermediación</span><h3>El nuevo rumbo de la intermediación y la asistencia</h3><p>Pablo Lühning (VisRed) y Mariano Buxdorf (Vaitty), con un repaso del Foro Nacional de Seguros de Córdoba.</p></div>
@@ -489,6 +526,18 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   </div>
 </section>
 
+<!-- COMPARTIR -->
+<section class="compartir" aria-label="Compartir el portal">
+  <div class="wrap comp-in">
+    <p><b>¿Te resulta útil?</b> Compartí En modo seguro con colegas del sector.</p>
+    <div class="comp-btns">
+      <a class="comp wa" href="https://wa.me/?text=Te%20comparto%20En%20modo%20seguro%2C%20las%20noticias%20del%20mercado%20asegurador%20argentino%3A%20https%3A%2F%2Fenmodoseguro.github.io%2FEn-modo-Seguro%2F%3Futm_source%3Dwhatsapp" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>WhatsApp</a>
+      <a class="comp li" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fenmodoseguro.github.io%2FEn-modo-Seguro%2F%3Futm_source%3Dlinkedin" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg>LinkedIn</a>
+      <button type="button" class="comp cp" id="copiarLink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Copiar link</span></button>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap">
@@ -531,7 +580,9 @@ function limitar(id){
   const max=+cont.dataset.max,paso=+cont.dataset.paso||0,abierta=cont.dataset.abierta==='1';
   const act=document.querySelector('.rfilter.active'),org=cont.classList.contains('reso')&&act?act.dataset.org:'all';
   const hijos=[...cont.children],items=hijos.filter(it=>!it.classList.contains('ndia'));
-  const van=items.filter(it=>{const ok=org==='all'||it.dataset.org===org;it.hidden=!ok;return ok;});
+  const fcat=cont.dataset.fcat||'',fmed=cont.dataset.fmedio||'';
+  const van=items.filter(it=>{const ok=(org==='all'||it.dataset.org===org)&&(!fcat||it.dataset.cat===fcat)&&(!fmed||it.dataset.medio===fmed);it.hidden=!ok;return ok;});
+  if(id==='newsGrid'){const v=document.getElementById('nVacio');if(v)v.hidden=van.length>0||!items.length;}
   const tope=paso?Math.max(max,+cont.dataset.ver||max):(abierta?van.length:max);
   van.forEach((it,i)=>{it.hidden=i>=tope;});
   /* el título de cada día se ve solo si alguna nota de ese día está a la vista */
@@ -616,9 +667,12 @@ function renderNews(list,destacadas){
   grid.innerHTML=list.filter(n=>!arriba.has(n.titulo)).map(n=>{
     const tl=n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.titulo)+'</a>':esc(n.titulo);
     let cab='';if(n.fecha&&n.fecha!==dia){dia=n.fecha;cab='<h3 class="ndia">'+tituloDia(n.fecha)+'</h3>';}
-    return cab+'<article class="nitem"><div class="nmeta"><span class="kick '+cc(n.categoria)+'">'+esc(n.categoria||'Mercado')+'</span><span>'+esc(n.fuente||'')+'</span></div><h3>'+tl+'</h3></article>';
+    return cab+'<article class="nitem" data-cat="'+esc(n.categoria||'Mercado')+'" data-medio="'+esc(n.fuente||'')+'"><div class="nmeta"><span class="kick '+cc(n.categoria)+'">'+esc(n.categoria||'Mercado')+'</span><span>'+esc(n.fuente||'')+'</span></div><h3>'+tl+'</h3></article>';
   }).join('');
   grid.dataset.ver='';
+  const sel=document.getElementById('nMedio'),medios=[...new Set(list.map(n=>n.fuente).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
+  if(sel){const actual=sel.value;sel.innerHTML='<option value="">Todos los medios</option>'+medios.map(m=>'<option'+(m===actual?' selected':'')+'>'+esc(m)+'</option>').join('');}
+  document.getElementById('nFiltros').hidden=list.length<6;
   limitar('newsGrid');
   const tk=document.getElementById('ticker');
   const recientes=list.slice(0,20);tk.innerHTML=recientes.concat(recientes).map(n=>'<span class="ticker-it">'+esc(n.titulo)+'</span>').join('');
@@ -646,10 +700,12 @@ function renderNormas(list){
 }
 /* Canal Digital de Informe Operadores: el motor trae la lista de videos */
 function fechaLarga(f){if(!f)return'';const d=new Date(f);if(isNaN(d.getTime()))return'';return d.toLocaleDateString('es-AR',{day:'numeric',month:'long',year:'numeric',timeZone:'America/Argentina/Buenos_Aires'});}
+const CANALES={'el seguro y la prevencion':'El Seguro y la Prevención','informe operadores de mercado':'Informe Operadores'};
+function nombreCanal(c){const k=String(c||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();return CANALES[k]||c||'YouTube';}
 function tarjetaVideo(v){
   const f=fechaLarga(v.fecha);
   return '<article class="vid"><div class="vid-frame"><button type="button" class="vid-play" data-id="'+esc(v.id)+'" aria-label="Reproducir: '+esc(v.titulo)+'" style="background-image:url(https://i.ytimg.com/vi/'+esc(v.id)+'/hqdefault.jpg)"></button></div>'
-    +'<div class="vid-body"><span class="kick k-mer">'+esc(v.canal||'YouTube')+'</span><h3 class="vt">'+esc(v.titulo)+'</h3>'+(f?'<p>Publicado el '+f+'.</p>':'')+'</div></article>';
+    +'<div class="vid-body"><span class="kick k-mer">'+esc(nombreCanal(v.canal))+'</span><h3 class="vt">'+esc(v.titulo)+'</h3>'+(f?'<p>Publicado el '+f+'.</p>':'')+'</div></article>';
 }
 function renderEntrevistas(lista){
   lista=(lista||[]).filter(v=>v&&/^[\w-]{11}$/.test(v.id)&&v.titulo);if(!lista.length)return;
@@ -663,7 +719,7 @@ document.addEventListener('click',e=>{
   const i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1';
   i.title=b.getAttribute('aria-label').replace('Reproducir: ','');i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';i.allowFullscreen=true;b.replaceWith(i);
 });
-function setStatus(s,cuando){const el=document.getElementById('newsStatus');if(s==='loading')el.innerHTML='<span class="nspin"></span> Buscando novedades…';else if(s==='live')el.innerHTML='<span class="ndot live"></span> Actualizado'+(cuando?(' · '+cuando):'');else el.innerHTML='<span class="ndot amber"></span> Últimas novedades';}
+function setStatus(s,cuando){const el=document.getElementById('newsStatus');if(s==='loading')el.innerHTML='<span class="nspin"></span> Buscando novedades…';else if(s==='live')el.innerHTML='<span class="ndot live"></span> Actualizado'+(cuando?(' '+cuando):'');else el.innerHTML='<span class="ndot amber"></span> Últimas novedades';}
 async function loadNews(){
   setStatus('loading');
   try{
@@ -671,11 +727,26 @@ async function loadNews(){
     const data=await r.json();
     const items=(data.noticias||[]).filter(x=>x.titulo);if(!items.length)throw 0;
     let cuando='';
-    if(data.actualizado){const d=new Date(data.actualizado);if(!isNaN(d.getTime())){const z={timeZone:'America/Argentina/Buenos_Aires'};cuando=d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'short'},z))+' '+d.toLocaleTimeString('es-AR',Object.assign({hour:'2-digit',minute:'2-digit'},z));}}
+    if(data.actualizado){const d=new Date(data.actualizado);if(!isNaN(d.getTime())){const z={timeZone:'America/Argentina/Buenos_Aires'};
+      const hora=d.toLocaleTimeString('es-AR',Object.assign({hour:'2-digit',minute:'2-digit',hour12:false},z));
+      const dia=diaAR(d)===diaAR(new Date())?'hoy':diaAR(d)===diaAR(new Date(Date.now()-864e5))?'ayer':'el '+d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'long'},z));
+      cuando=dia+' a las '+hora+' h';}}
     renderNews(items,data.destacadas);renderDestacadas(data.destacadas);renderNormas(data.normas);renderEntrevistas(data.entrevistas);setStatus('live',cuando);
   }catch(e){renderDestacadas(null);renderNews(SEED);setStatus('seed');}
 }
 loadNews();
+document.getElementById('copiarLink').addEventListener('click',async e=>{
+  const b=e.currentTarget,t=b.querySelector('span'),url='https://enmodoseguro.github.io/En-modo-Seguro/';
+  try{await navigator.clipboard.writeText(url);t.textContent='¡Link copiado!';}catch(_){window.prompt('Copiá el link:',url);}
+  setTimeout(()=>{t.textContent='Copiar link';},2200);
+});
+(function(){
+  const grid=document.getElementById('newsGrid'),chips=[...document.querySelectorAll('.nchip')],sel=document.getElementById('nMedio');
+  function aplicar(){grid.dataset.ver='';limitar('newsGrid');}
+  chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>{const on=x===c;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});grid.dataset.fcat=c.dataset.cat;aplicar();}));
+  sel.addEventListener('change',()=>{grid.dataset.fmedio=sel.value;aplicar();});
+  document.getElementById('nLimpiar').addEventListener('click',()=>{chips[0].click();sel.value='';grid.dataset.fmedio='';aplicar();});
+})();
 </script>
 <!-- Contador de visitas (GoatCounter): sin cookies ni datos personales -->
 <script data-goatcounter="https://enmodoseguro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
