@@ -108,7 +108,8 @@ TEMA_SEGURO = re.compile(
     r"|\bbrokers?\b|\bpas\b|productor(es)? asesor|\bprimas?\b|fraude|\briesgos?\b"
     r"|accidentes? (laboral|de trabajo)|enfermedad(es)? profesional|automotor"
     r"|\ballianz\b|\bmapfre\b|\bzurich\b|\bsancor\b|san crist[oó]bal|\bcoface\b"
-    r"|\bmarsh\b|\baon\b|\bthb\b",
+    r"|\bmarsh\b|\baon\b|\bthb\b"
+    r"|ciber|cyber",                       # ciberseguridad y ciberseguros
     re.I)
 
 # Textos de relleno que algunos portales agregan al resumen
@@ -305,6 +306,23 @@ def leer_entrevistas(anteriores: list) -> list:
     return lista or [v for v in anteriores if v.get("id") not in VIDEOS_EXCLUIDOS]
 
 
+# Medios que publican solo sobre seguros: sus notas no pasan por el filtro de tema
+# (por ejemplo "RUS. Impacto en Movimiento" no nombra la palabra seguro, pero es del sector)
+FUENTES_DEL_SECTOR = {"Prensa Aseguradora", "Todo Riesgo"}
+
+# Fecha al principio del resumen ("29 de diciembre de 2026. ...")
+FECHA_INICIAL = re.compile(r"^\s*\d{1,2}\s+de\s+[a-záéíóú]+\s+(?:de\s+)?20\d\d\s*[.,:-]?\s*", re.I)
+
+
+def limpiar_resumen(item: dict) -> dict:
+    """Saca la fecha repetida al principio del resumen y descarta resúmenes que son
+    solo una categoría ('Fallos', 'Estadisticas')."""
+    resumen = FECHA_INICIAL.sub("", item.get("resumen") or "").strip()
+    if len(resumen.split()) < 4:
+        resumen = ""
+    return dict(item, resumen=resumen)
+
+
 def es_del_seguro(item: dict) -> bool:
     """True si la nota habla de seguros y tiene un título de verdad (no '824')."""
     if item.get("doc"):                     # documento de la SSN o la SRT
@@ -312,6 +330,8 @@ def es_del_seguro(item: dict) -> bool:
     titulo = item["titulo"]
     if len(re.sub(r"[^A-Za-zÁÉÍÓÚÑáéíóúñ]", "", titulo)) < 8:
         return False
+    if item.get("fuente") in FUENTES_DEL_SECTOR:
+        return True
     return bool(TEMA_SEGURO.search(titulo + " " + item["resumen"]))
 
 
@@ -628,7 +648,7 @@ def main():
             print(f"[ERROR] {pagina['nombre']}: {ex}", file=sys.stderr)
 
     # Documentos de la SSN/SRT con código de expediente: título legible
-    todas = [limpiar_expediente(it) for it in todas]
+    todas = [limpiar_resumen(limpiar_expediente(it)) for it in todas]
 
     # Quitar duplicados por título
     vistas, unicas = set(), []
@@ -673,7 +693,7 @@ def main():
     for it in anterior.get("noticias", []):
         if not isinstance(it, dict) or not it.get("titulo"):
             continue
-        it = limpiar_expediente(dict({"resumen": "", "fuente": "", "categoria": "", "url": "", "imagen": "", "fecha": ""}, **it))
+        it = limpiar_resumen(limpiar_expediente(dict({"resumen": "", "fuente": "", "categoria": "", "url": "", "imagen": "", "fecha": ""}, **it)))
         if (it.get("fecha") or "") < desde_archivo or it["fecha"] > hoy_ar.isoformat():
             continue
         if it["titulo"].lower() in titulos or (it.get("url") and it["url"] in urls):
