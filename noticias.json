@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-31T14:18-03:00",
-  "total": 23,
+  "actualizado": "2026-12-31T14:41-03:00",
+  "total": 40,
   "destacadas": [
+    {
+      "titulo": "SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado",
+      "resumen": "10 de diciembre de 2026. Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (se habían…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Regulación",
+      "fecha": "2026-12-31",
+      "url": "https://www.prensaaseguradora.com/post/ssn-10-aseguradoras-concentran-dos-terceras-partes-del-total-del-parque-asegurado",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_b8974ecce6b74a28bfd12b6cc39cce9d~mv2.png/v1/fit/w_886,h_498,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "La Corte Suprema revocó una sentencia que había condenado a una aseguradora a responder sin limitación alguna",
+      "resumen": "Fallos",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-30",
+      "url": "https://todoriesgo.com.ar/corte-suprema-aseguradora-limitacion/",
+      "imagen": ""
+    },
     {
       "titulo": "Seguro argentino: fraude, justicia y la meta de duplicar su peso",
       "resumen": "ADEAA detalló en 2026 sus tres ejes de trabajo contra el fraude y la litigiosidad, en alianza con la Justicia y la SSN, y plantea para 2027 duplicar el peso del seguro en el PBI argentino.",
@@ -10,27 +28,18 @@
       "fecha": "2026-12-31",
       "url": "https://mercadosyseguros.com/seguro-argentino-fraude-justicia-y-la-meta-de-duplicar-su-peso/",
       "imagen": ""
-    },
-    {
-      "titulo": "Pérdida total económica en seguros autos: qué cambia",
-      "resumen": "La Resolución 542/2026 de la SSN incorpora la pérdida total económica al seguro automotor, separándola de la destrucción total técnica y redefiniendo costos, recuperos y controles periciales.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://mercadosyseguros.com/perdida-total-economica-en-seguros-autos-que-cambia/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Riesgos del Trabajo: litigiosidad, costos y nueva agenda",
-      "resumen": "La SRT detectó una brecha de 11,3 puntos entre incapacidades administrativas y judiciales y estimó un sobrecosto de USD 2.347 millones en 2026. Claves normativas y propuestas para bajar la litigiosidad.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://mercadosyseguros.com/riesgos-del-trabajo-litigiosidad-costos-y-nueva-agenda/",
-      "imagen": ""
     }
   ],
   "normas": [
+    {
+      "titulo": "SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado",
+      "resumen": "10 de diciembre de 2026. Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (se habían…",
+      "fuente": "Prensa Aseguradora",
+      "fecha": "2026-12-31",
+      "url": "https://www.prensaaseguradora.com/post/ssn-10-aseguradoras-concentran-dos-terceras-partes-del-total-del-parque-asegurado",
+      "organismo": "ssn",
+      "doc": ""
+    },
     {
       "titulo": "Resolución 555/2026 – Impedimento Punto 7 RGAA – Ficsa S.A",
       "resumen": "",
@@ -59,21 +68,30 @@
       "doc": "ssn"
     },
     {
+      "titulo": "SSN. Postergación de nuevas exigencias hasta julio de 2027 en TPP",
+      "resumen": "23 de diciembre de 2026. RESOLUCIÓN SSN 541/2026.- La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de…",
+      "fuente": "Prensa Aseguradora",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/ssn-postergaci%C3%B3n-de-nuevas-exigencias-hasta-julio-de-2027-en-tpp",
+      "organismo": "ssn",
+      "doc": ""
+    },
+    {
+      "titulo": "SRT. Catamarca es la 19ª jurisdicción en adherir a la Ley 27.348",
+      "resumen": "23 de diciembre de 2026. El Senado provincial dio sanción definitiva a la Ley 5.986, mediante la cual Catamarca adhiere a la Ley Complementaria de la Ley sobre Riesgos del Trabajo. La medida alcanzará, en una primera…",
+      "fuente": "Prensa Aseguradora",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/srt-catamarca-es-la-19%C2%AA-jurisdicci%C3%B3n-en-adherir-a-la-ley-27-348",
+      "organismo": "srt",
+      "doc": ""
+    },
+    {
       "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
       "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-25",
       "url": "https://mercadosyseguros.com/srt-avalo-la-plataforma-de-notificaciones-electronicas-de-andina-art/",
       "organismo": "srt",
-      "doc": ""
-    },
-    {
-      "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
-      "resumen": "La medida modifica las condiciones contractuales, aclara el alcance de las disposiciones vigentes y establece que serán exigibles a partir del 1° de julio de 2027. La Superintendencia de Seguros de la Nación (SSN) dictó…",
-      "fuente": "El Seguro en Acción",
-      "fecha": "2026-12-23",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-actualiza-la-normativa-del-seguro-para-vehiculos-destinados-al-transporte-de-pasajeros/",
-      "organismo": "ssn",
       "doc": ""
     },
     {
@@ -100,15 +118,6 @@
       "fuente": "El Seguro en Acción",
       "fecha": "2026-12-17",
       "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
-      "organismo": "ssn",
-      "doc": ""
-    },
-    {
-      "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
-      "resumen": "La Superintendencia de Seguros de la Nación avanza con la implementación de la Etapa 2 del nuevo Régimen de Información, que introduce cambios en la presentación de Estados Contables e información financiera y de…",
-      "fuente": "100% Seguro",
-      "fecha": "2026-12-15",
-      "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
       "organismo": "ssn",
       "doc": ""
     },
@@ -222,6 +231,15 @@
   ],
   "noticias": [
     {
+      "titulo": "SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado",
+      "resumen": "10 de diciembre de 2026. Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (se habían…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Regulación",
+      "fecha": "2026-12-31",
+      "url": "https://www.prensaaseguradora.com/post/ssn-10-aseguradoras-concentran-dos-terceras-partes-del-total-del-parque-asegurado",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_b8974ecce6b74a28bfd12b6cc39cce9d~mv2.png/v1/fit/w_886,h_498,al_c,q_80/file.png"
+    },
+    {
       "titulo": "Seguro argentino: fraude, justicia y la meta de duplicar su peso",
       "resumen": "ADEAA detalló en 2026 sus tres ejes de trabajo contra el fraude y la litigiosidad, en alianza con la Justicia y la SSN, y plantea para 2027 duplicar el peso del seguro en el PBI argentino.",
       "fuente": "Mercado y Seguros",
@@ -258,6 +276,33 @@
       "imagen": ""
     },
     {
+      "titulo": "JH BROKER. Convención Anual y Compromiso con la capacitación y el crecimiento profesional",
+      "resumen": "30 de diciembre de 2026. La compañía, nacida en Mendoza hace más de 25 años y con presencia en distintas provincias del país, reunió a su equipo en una jornada de formación y planificación de cara a 2027. La…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://www.prensaaseguradora.com/post/jh-broker-convenci%C3%B3n-anual-y-compromiso-con-la-capacitaci%C3%B3n-y-el-crecimiento-profesional",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_bd1990b2f4b54a338ebf4f62cad3327a~mv2.png/v1/fit/w_886,h_664,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "EL NORTE. Calificación AAA por Evaluadora Latinoamericana",
+      "resumen": "30 de diciembre de 2026. El pasado 16 de diciembre, Evaluadora Latinoamericana elevó la calificación de riesgo de El Norte Seguros de AA+ a AAA, la máxima categoría de su escala de calificación. La calificación de…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://www.prensaaseguradora.com/post/el-norte-calificaci%C3%B3n-aaa-por-evaluadora-latinoamericana",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_0f6af56816bc4cf9ad1b9a4837e1d92a~mv2.png/v1/fit/w_886,h_554,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "La Corte Suprema revocó una sentencia que había condenado a una aseguradora a responder sin limitación alguna",
+      "resumen": "Fallos",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-30",
+      "url": "https://todoriesgo.com.ar/corte-suprema-aseguradora-limitacion/",
+      "imagen": ""
+    },
+    {
       "titulo": "Pérdida total económica en seguros autos: qué cambia",
       "resumen": "La Resolución 542/2026 de la SSN incorpora la pérdida total económica al seguro automotor, separándola de la destrucción total técnica y redefiniendo costos, recuperos y controles periciales.",
       "fuente": "Mercado y Seguros",
@@ -285,6 +330,15 @@
       "imagen": ""
     },
     {
+      "titulo": "BAIC y 1Broker, inscriptas en el Registro de Sociedades de Productores de Seguros",
+      "resumen": "La Superintendencia de Seguros de la Nación realizó dos inscripciones en el Registro de Sociedades de Productores de Seguros...",
+      "fuente": "Todo Riesgo",
+      "categoria": "Regulación",
+      "fecha": "2026-12-30",
+      "url": "https://todoriesgo.com.ar/baic-1broker-registro-sociedades/",
+      "imagen": ""
+    },
+    {
       "titulo": "Mercado asegurador: balance 2026 y desafíos para 2027",
       "resumen": "La edición 800 de El Seguro en Acción llega al cierre de 2026 con un balance del mercado asegurador argentino, sus desafíos técnicos y las perspectivas clave para 2027.",
       "fuente": "Mercado y Seguros",
@@ -303,24 +357,6 @@
       "imagen": ""
     },
     {
-      "titulo": "El Norte Seguros alcanzó la máxima calificación de riesgo: AAA",
-      "resumen": "El pasado 16 de diciembre, Evaluadora Latinoamericana elevó la calificación de riesgo de El Norte Seguros de AA+ a AAA, la máxima categoría de su escala de calificación.",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-30",
-      "url": "https://100seguro.com.ar/el-norte-seguros-alcanzo-la-maxima-calificacion-de-riesgo-aaa/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Tan solo 10 compañías de seguros concentran dos terceras partes del total del parque asegurado",
-      "resumen": "Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (cuando se habían registrado…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-30",
-      "url": "https://100seguro.com.ar/tan-solo-10-companias-de-seguros-concentran-dos-terceras-partes-del-total-del-parque-asegurado/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/VER-por-tipo-de-vehiculo-al-30-09-2026.png"
-    },
-    {
       "titulo": "En el tercer trimestre de 2026 crecieron los siniestros pagados y repuntó la emisión de pólizas patrimoniales",
       "resumen": "Las aseguradoras pagaron más de 965 mil siniestros entre julio y septiembre, un 0,8% más que en igual período de 2025, aunque un 6,3% menos que en el trimestre anterior. En paralelo, se emitieron más de 11,2 millones de…",
       "fuente": "100% Seguro",
@@ -330,21 +366,39 @@
       "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/Cantidad-de-siniestros-pagados-3T-2026.png"
     },
     {
-      "titulo": "JH Brokers cerró el año con su Convención Anual y renovó su compromiso con la capacitación y el crecimiento profesional",
-      "resumen": "La compañía, nacida en Mendoza hace más de 25 años y con presencia en distintas provincias del país, reunió a su equipo en una jornada de formación y planificación de cara a 2027. La capacitación continua y el…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-30",
-      "url": "https://100seguro.com.ar/jh-brokers-cerro-el-ano-con-su-convencion-anual-y-renovo-su-compromiso-con-la-capacitacion-y-el-crecimiento-profesional/",
-      "imagen": "https://100seguro.com.ar/wp-content/uploads/2026/12/JH-Brokers-cerro-el-ano-con-su-Convencion-Anual-y-renovo-su-compromiso-con-la-capacitacion-y-el-crecimiento-profesional-2026.jpeg"
-    },
-    {
       "titulo": "Todo parece bien hasta que llega la emergencia: lo que las mujeres no preguntan sobre su seguro",
       "resumen": "La profesional venezolana radicada en Suiza con más de veinte años de trayectoria en la banca privada suiza, oradora y consultora enfocada en la independencia y el empoderamiento económico de las mujeres, afirma que una…",
       "fuente": "100% Seguro",
       "categoria": "Mercado",
       "fecha": "2026-12-30",
       "url": "https://100seguro.com.ar/todo-parece-bien-hasta-que-llega-la-emergencia-lo-que-las-mujeres-no-preguntan-sobre-su-seguro/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Ranking de vehículos expuestos a riesgo con exclusión de las motos a septiembre de 2026",
+      "resumen": "Estadisticas",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-30",
+      "url": "https://todoriesgo.com.ar/vehiculos-exclusion-motos-septiembre-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "ALUMNI y la Facultad de Ingeniería (UNLP) presentaron en AAPAS la tercera entrega del informe sobre electromovilidad",
+      "resumen": "Además de compartir los avances de su investigación, los integrantes de ALUMNI convocaron a referentes de la Universidad Nacional de La Plata (UNLP) que trabajan sobre la misma temática...",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-30",
+      "url": "https://todoriesgo.com.ar/alumni-unlp-informe-electromovilidad/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Tres inscripciones en el Registro de Sociedades de Productores de Seguros",
+      "resumen": "La Superintendencia de Seguros de la Nación inscribió en el Registro de Sociedades de Productores de Seguros a Safecorp, Organización Glinka y Grupo Spilere...",
+      "fuente": "Todo Riesgo",
+      "categoria": "Regulación",
+      "fecha": "2026-12-29",
+      "url": "https://todoriesgo.com.ar/registro-sociedades-diciembre-2026/",
       "imagen": ""
     },
     {
@@ -375,6 +429,33 @@
       "imagen": ""
     },
     {
+      "titulo": "GAFILAT publicó la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”",
+      "resumen": "El Grupo de Acción Financiera para Latinoamérica (GAFILAT) publicó en su sitio web la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”...",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://todoriesgo.com.ar/gafilat-evaluacion-seguros-diciembre-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Descenso interanual del 0,5% en los vehículos expuestos a riesgo a septiembre de 2026",
+      "resumen": "Estadisticas",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://todoriesgo.com.ar/septiembre-vehiculos-expuestos-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Ranking total del mercado asegurador de Buenos Aires a junio de 2026",
+      "resumen": "Estadisticas",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://todoriesgo.com.ar/buenos-aires-ranking-junio-2026/",
+      "imagen": ""
+    },
+    {
       "titulo": "Claims Services amplió las capacidades de Peritación Inteligente con agentes de IA",
       "resumen": "La insurtech líder del mercado asegurador incorporó agentes expertos a su plataforma Peritación Inteligente para automatizar la auditoría de presupuestos, la clasificación de daños y la negociación con terceros. Estos…",
       "fuente": "100% Seguro",
@@ -390,6 +471,15 @@
       "categoria": "Mercado",
       "fecha": "2026-12-29",
       "url": "https://informeoperadores.com.ar/2026/12/29/reporte-de-rse-de-rus-2026/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Los mercados vuelven a golpear",
+      "resumen": "\"Los mercados financieros que reflejan las expectativas -particularmente, el riesgo país- volvieron a retornar a su tendencia negativa\", escribe Horacio Lachman...",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://todoriesgo.com.ar/mercados-golpear-lachman-economia/",
       "imagen": ""
     },
     {
@@ -420,6 +510,33 @@
       "imagen": ""
     },
     {
+      "titulo": "SRT. Catamarca es la 19ª jurisdicción en adherir a la Ley 27.348",
+      "resumen": "23 de diciembre de 2026. El Senado provincial dio sanción definitiva a la Ley 5.986, mediante la cual Catamarca adhiere a la Ley Complementaria de la Ley sobre Riesgos del Trabajo. La medida alcanzará, en una primera…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Regulación",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/srt-catamarca-es-la-19%C2%AA-jurisdicci%C3%B3n-en-adherir-a-la-ley-27-348",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_a8db510291bf4579a2496135dea4a47b~mv2.png/v1/fit/w_886,h_497,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "SSN. Postergación de nuevas exigencias hasta julio de 2027 en TPP",
+      "resumen": "23 de diciembre de 2026. RESOLUCIÓN SSN 541/2026.- La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Regulación",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/ssn-postergaci%C3%B3n-de-nuevas-exigencias-hasta-julio-de-2027-en-tpp",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_72db18244e5548ef99fea94fd1db2482~mv2.png/v1/fit/w_886,h_498,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "CIDeS. Insurance Week 2027. Presentación Cronograma Temático",
+      "resumen": "23 de diciembre de 2026. La tercera edición del encuentro organizado por el Centro de Investigaciones para el Desarrollo del Seguro (CIDeS) se realizará del 6 al 8 de abril de 2027 en Salta. Política, regulación,…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/cides-insurance-week-2027-presentaci%C3%B3n-cronograma-tem%C3%A1tico",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_a9fcbf479f5646e085f39b26b7a66154~mv2.png/v1/fit/w_886,h_473,al_c,q_80/file.png"
+    },
+    {
       "titulo": "Guillermo Pastore: «Estamos desarrollando productos para riesgos que no siempre encuentran una cobertura adecuada»",
       "resumen": "Guillermo Pastore, chairman de Special Division Reinsurance Brokers, analiza las perspectivas del mercado asegurador y reasegurador para 2027, el desarrollo de nuevas coberturas y las oportunidades de crecimiento en…",
       "fuente": "NBS",
@@ -427,6 +544,51 @@
       "fecha": "2026-12-25",
       "url": "https://nbs.ar/guillermo-pastore-reaseguros-nuevas-coberturas-2027/",
       "imagen": ""
+    },
+    {
+      "titulo": "Mapfre Trade y Solunion. Joint Venture de Seguros de Crédito y Caución",
+      "resumen": "23 de diciembre de 2026. Allianz Trade, líder mundial en seguro de crédito, y Mapfre, el mayor grupo asegurador multinacional de Latinoamérica, han alcanzado un acuerdo por el que Solunion, su joint venture de seguros…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/mapfre-trade-y-solunion-joint-venture-de-seguros-de-cr%C3%A9dito-y-cauci%C3%B3n",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_9715ced3e8394c318623d826bd614f7b~mv2.png/v1/fit/w_886,h_497,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "MAPFRE. 40 años en la Argentina y una nueva identidad de marca y apuesta al fútbol sudamericano",
+      "resumen": "23 de diciembre de 2026. La compañía celebró cuatro décadas en el país con un rebranding, renovó hasta 2030 su patrocinio de la CONMEBOL Libertadores y sumó alianzas comerciales para acercar sus coberturas a más…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/mapfre-40-a%C3%B1os-en-la-argentina-y-una-nueva-identidad-de-marca-y-apuesta-al-f%C3%BAtbol-sudamericano",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_8704b6c81bf94c27a277ea65db0a8dd5~mv2.png/v1/fit/w_886,h_886,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "AIDA Argentina y FAPASA. Convenio de Capacitación y Difusión del Seguro",
+      "resumen": "23 de diciembre de 2026. Asegurando Digital. El acuerdo, firmado el pasado 9 de diciembre, consolida cuatro años de trabajo conjunto y proyecta nuevas actividades académicas y eventos en todo el país durante 2027. Así,…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Innovación",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/aida-argentina-y-fapasa-convenio-de-capacitaci%C3%B3n-y-difusi%C3%B3n-del-seguro",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_61146c87403a4659b5fb1b88f780aebf~mv2.png/v1/fit/w_886,h_633,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "Allianz Argentina se sumó a \"PROYECTO EN JUEGO\"",
+      "resumen": "23 de diciembre de 2026. En el marco de la estrategia de Impacto Social Move Now, la compañía acompaña a la Escuela Formativa de Básquet de la organización en Barrio Fraga, Playón de Chacarita. Allianz Argentina se sumó…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/allianz-argentina-se-sum%C3%B3-a-proyecto-en-juego",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_cc4508e0fafe4f888235bf774eb9a257~mv2.png/v1/fit/w_886,h_589,al_c,q_80/file.png"
+    },
+    {
+      "titulo": "ITURAN. Recomendaciones para manejar más seguro",
+      "resumen": "23 de diciembre de 2026. Las fiestas de fin de año son una época en la que es importante tomar precauciones adicionales al volante. Las altas temperaturas, el tránsito intenso y las apuradas propias de esta época pueden…",
+      "fuente": "Prensa Aseguradora",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://www.prensaaseguradora.com/post/ituran-recomendaciones-para-manejar-m%C3%A1s-seguro",
+      "imagen": "https://static.wixstatic.com/media/fa7e3c_5b6bac1c98854726b84ae225b290c57e~mv2.png/v1/fit/w_886,h_590,al_c,q_80/file.png"
     }
   ]
 }
