@@ -6,6 +6,10 @@
 <title>En modo seguro · Noticias del mercado asegurador</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIgMiAzNiAzNiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMEIzRDkxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMkU2QkQ2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiByeD0iMTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB4PSI2LjUiIHk9IjEyIiB3aWR0aD0iMjciIGhlaWdodD0iMTYiIHJ4PSI4IiBmaWxsPSIjRkY4QzAwIi8+PGNpcmNsZSBjeD0iMjUuNSIgY3k9IjIwIiByPSI1LjgiIGZpbGw9IiNmZmYiLz48L3N2Zz4=">
 <meta name="theme-color" content="#0B3D91">
+<link rel="canonical" href="https://enmodoseguro.github.io/En-modo-Seguro/">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://enmodoseguro.github.io/En-modo-Seguro/#sitio", "url": "https://enmodoseguro.github.io/En-modo-Seguro/", "name": "En modo seguro", "inLanguage": "es-AR", "description": "Las noticias del mercado asegurador argentino, reunidas y ordenadas cada día: novedades de la SSN y la SRT, entrevistas y rankings.", "publisher": {"@id": "https://enmodoseguro.github.io/En-modo-Seguro/#organizacion"}}, {"@type": "Organization", "@id": "https://enmodoseguro.github.io/En-modo-Seguro/#organizacion", "name": "En modo seguro", "url": "https://enmodoseguro.github.io/En-modo-Seguro/", "logo": "https://enmodoseguro.github.io/En-modo-Seguro/icon-512.png", "email": "enmodoseguro.noticias@gmail.com"}]}</script>
 <meta name="description" content="El portal de noticias del mercado asegurador argentino: noticias del día, novedades de la SSN y la SRT, entrevistas y rankings.">
 <!-- Vista previa al compartir el link (WhatsApp, LinkedIn, Facebook) -->
 <meta property="og:type" content="website">
@@ -264,6 +268,13 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .nl p.nl-priv{margin:16px auto 0;font-size:12.5px;color:rgba(255,255,255,.62);line-height:1.5;}.nl-priv a{color:#9EC2FF;text-decoration:underline;}
 
 /* FOOTER */
+.sus-band{padding:0 0 10px;}
+.sus-in{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:18px;padding:18px 24px;}
+.sus-tx{font-size:15.5px;color:var(--ink);flex:1 1 260px;}.sus-tx b{font-family:var(--display);}
+.sus-form{display:flex;gap:10px;flex:1 1 340px;}
+.sus-form input{flex:1;min-width:0;font:500 15px var(--display);padding:11px 16px;border-radius:30px;border:1px solid var(--brand-line);background:#fff;color:var(--ink);}
+.sus-form .btn{white-space:nowrap;}
+.sus-ok{flex-basis:100%;margin-top:0;font-size:13.5px;color:var(--brand-ink);}.sus-ok.err{color:#B3261E;}
 .compartir{padding:6px 0 54px;}
 .comp-in{display:flex;align-items:center;justify-content:center;gap:12px 22px;flex-wrap:wrap;text-align:center;}
 .comp-in p{font-size:15px;color:var(--muted);}.comp-in p b{color:var(--ink);}
@@ -303,6 +314,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   .faq-a p{padding-left:20px;}
 }
 @media (max-width:560px){
+  .sus-in{padding:16px;}.sus-form{flex-direction:column;}.sus-form .btn{width:100%;}
   .vid-grid3{grid-template-columns:1fr;}
   .nfiltros{flex-direction:column;align-items:stretch;}.nchip{padding:7px 13px;font-size:13px;}
   .nmedio{width:100%;}.nmedio select{flex:1;min-width:0;width:100%;}
@@ -385,6 +397,15 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   </div>
 </section>
 
+<!-- Invitación a suscribirse (corta, después de lo más importante) -->
+<section class="sus-band" aria-label="Suscribirse al boletín">
+  <div class="wrap"><div class="sus-in">
+    <div class="sus-tx"><b>¿Te sirve este resumen?</b> Recibilo en tu correo, sin costo.</div>
+    <form class="sus-form js-sub" novalidate><input type="email" name="email" placeholder="tu@email.com" aria-label="Tu correo electrónico" required autocomplete="email"><button class="btn btn-grad" type="submit">Suscribirme</button></form>
+    <div class="nl-ok sus-ok" role="status"></div>
+  </div></div>
+</section>
+
 <!-- 2) ÚLTIMAS NOTICIAS -->
 <section class="section reveal" id="noticias">
   <div class="wrap">
@@ -413,7 +434,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
     <div class="reso-filters"><button class="rfilter active" data-org="all">Todas</button><button class="rfilter" data-org="ssn">SSN</button><button class="rfilter" data-org="srt">SRT</button></div>
     <h3 class="reso-h" id="resoAutoH" hidden>Últimas novedades</h3>
     <div class="reso" id="resoAuto" data-max="4"></div>
-    <h3 class="reso-h">Resoluciones clave, explicadas</h3>
+    <h3 class="reso-h">Resoluciones clave de 2026, explicadas</h3>
     <div class="reso" id="resoList" data-max="2">
       <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 269/2026</b><p>Deroga reservas técnicas (caución ambiental y desvíos de siniestralidad).</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-avanza-en-la-desregulacion-del-marco-normativo-asegurador" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
       <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 258/2026</b><p>Habilita los seguros de salud con cobertura prestacional.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-habilita-la-comercializacion-de-seguros-de-salud-con-cobertura-prestacional" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
@@ -517,8 +538,8 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   <div class="wrap">
     <div class="nl"><div class="nl-in">
       <span class="lbl">Sumate</span>
-      <h2 class="disp">Las noticias del seguro, cada mañana</h2>
-      <p>Recibí lo más importante del mercado, los organismos y los eventos, sin tener que buscar en ningún otro lado.</p>
+      <h2 class="disp">El resumen del mercado, en tu correo</h2>
+      <p>Recibí lo más importante del mercado asegurador y de los organismos de control, sin tener que buscar en ningún otro lado.</p>
       <form class="nl-form" id="nlForm" novalidate><input type="email" id="nlEmail" name="email" placeholder="tu@email.com" aria-label="Tu correo electrónico" required autocomplete="email"><button class="btn btn-grad btn-lg" id="nlBtn" type="submit">Suscribirme →</button></form>
       <div class="nl-ok" id="nlOk"></div>
       <p class="nl-priv">Usamos tu correo solo para enviarte el boletín y podés darte de baja cuando quieras. <a href="acerca.html#privacidad">Privacidad</a></p>
@@ -610,29 +631,38 @@ limitar('resoList');limitar('entrevistas');
   document.querySelectorAll('#eventos .ev').forEach(ev=>{const ok=(ev.dataset.fecha||'')>=hoy;ev.hidden=!ok;hay=hay||ok;});
   document.getElementById('eventos').hidden=!hay;document.querySelectorAll('[data-ev]').forEach(x=>{x.hidden=!hay;});
 })();
-/* Newsletter → MailerLite (envío real) */
+/* Suscripción → MailerLite (envío real). Sirve para todos los formularios de suscripción. */
 (function(){
-  var form=document.getElementById('nlForm');if(!form)return;
-  var email=document.getElementById('nlEmail'),btn=document.getElementById('nlBtn'),ok=document.getElementById('nlOk');
   var ENDPOINT='https://assets.mailerlite.com/jsonp/2483031/forms/191792340383303027/subscribe';
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    if(!email.value||(email.checkValidity&&!email.checkValidity())){if(email.reportValidity)email.reportValidity();return;}
-    var original=btn.textContent;btn.disabled=true;btn.textContent='Enviando…';
-    function aviso(txt,mal){ok.textContent=txt;ok.classList.toggle('err',!!mal);ok.classList.add('show');}
-    ok.classList.remove('show');
-    /* Lee la respuesta de MailerLite: solo dice "Listo" si la suscripción fue aceptada. */
-    var q=new URLSearchParams({'fields[email]':email.value.trim(),'ml-submit':'1','anticsrf':'true'});
-    fetch(ENDPOINT+'?'+q.toString()).then(function(r){
-      return r.json().catch(function(){return{success:false,message:'código '+r.status};});
-    }).then(function(d){
-      if(d&&d.success){aviso('¡Listo! Te mandamos un mail para confirmar tu suscripción. Si no lo ves, revisá spam o promociones. 📬');form.reset();return;}
-      var campo=d&&d.errors&&d.errors.fields&&d.errors.fields.email;
-      var motivo=campo?[].concat(campo).join(' '):((d&&d.message)||'sin detalle');
-      aviso('No pudimos registrar tu suscripción. Motivo: '+motivo,true);
-    }).catch(function(){
-      aviso('No pudimos conectarnos con el servicio de suscripción. Probá de nuevo en un momento.',true);
-    }).finally(function(){btn.disabled=false;btn.textContent=original;});
+  function conectar(form,email,btn,ok,lugar){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!email.value||(email.checkValidity&&!email.checkValidity())){if(email.reportValidity)email.reportValidity();return;}
+      var original=btn.textContent;btn.disabled=true;btn.textContent='Enviando…';
+      function aviso(txt,mal){ok.textContent=txt;ok.classList.toggle('err',!!mal);ok.classList.add('show');}
+      ok.classList.remove('show');
+      /* Lee la respuesta de MailerLite: solo dice "Listo" si la suscripción fue aceptada. */
+      var q=new URLSearchParams({'fields[email]':email.value.trim(),'ml-submit':'1','anticsrf':'true'});
+      fetch(ENDPOINT+'?'+q.toString()).then(function(r){
+        return r.json().catch(function(){return{success:false,message:'código '+r.status};});
+      }).then(function(d){
+        if(d&&d.success){
+          aviso('¡Listo! Te mandamos un mail para confirmar tu suscripción. Si no lo ves en unos minutos, revisá Spam o Promociones. 📬');form.reset();
+          /* Cuenta la suscripción en el contador de visitas (sin datos personales) */
+          try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'suscripcion-'+lugar,title:'Suscripción al boletín ('+lugar+')',event:true});}catch(_){}
+          return;}
+        var campo=d&&d.errors&&d.errors.fields&&d.errors.fields.email;
+        var motivo=campo?[].concat(campo).join(' '):((d&&d.message)||'sin detalle');
+        aviso('No pudimos registrar tu suscripción. Motivo: '+motivo,true);
+      }).catch(function(){
+        aviso('No pudimos conectarnos con el servicio de suscripción. Probá de nuevo en un momento.',true);
+      }).finally(function(){btn.disabled=false;btn.textContent=original;});
+    });
+  }
+  var f=document.getElementById('nlForm');
+  if(f)conectar(f,document.getElementById('nlEmail'),document.getElementById('nlBtn'),document.getElementById('nlOk'),'final');
+  document.querySelectorAll('.js-sub').forEach(function(f){
+    conectar(f,f.querySelector('input[type=email]'),f.querySelector('button'),f.parentNode.querySelector('.sus-ok'),'arriba');
   });
 })();
 /* Reveal al hacer scroll */
@@ -640,16 +670,13 @@ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.tar
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 /* Noticias + ticker — leen noticias.json (lo genera el motor actualizar_noticias.py) */
-const SEED=[
-  {titulo:'La SSN revocó la autorización de Galeno ART por un déficit de capital',categoria:'Mercado',fuente:'SSN',fecha:'2026-02-20',url:'https://www.boletinoficial.gob.ar/',imagen:''},
-  {titulo:'Nueva etapa de desregulación: la SSN deroga dos reservas técnicas',categoria:'Regulación',fuente:'SSN',fecha:'2026-06-22',url:'https://www.argentina.gob.ar/noticias/la-ssn-avanza-en-la-desregulacion-del-marco-normativo-asegurador',imagen:''},
-  {titulo:'La SSN habilita los seguros de salud con cobertura prestacional',categoria:'Regulación',fuente:'SSN',fecha:'2026-06-22',url:'https://www.argentina.gob.ar/noticias/la-ssn-habilita-la-comercializacion-de-seguros-de-salud-con-cobertura-prestacional',imagen:''},
-  {titulo:'Salud mental obligatoria en las ART: el nuevo protocolo de la SRT',categoria:'Regulación',fuente:'SRT',fecha:'2026-01-28',url:'https://www.boletinoficial.gob.ar/detalleAviso/primera/338015/20260130',imagen:''},
-  {titulo:'Andrés Quantín asumió como CEO de Experta Seguros y Experta ART',categoria:'Mercado',fuente:'100% Seguro',fecha:'2026-05-30',url:'https://100seguro.com.ar/',imagen:''},
-  {titulo:'La SSN suma nuevos datasets a su Portal de Datos Abiertos',categoria:'Innovación',fuente:'SSN',fecha:'2026-01-20',url:'https://www.argentina.gob.ar/noticias/la-ssn-actualiza-su-portal-de-datos-abiertos-con-nuevos-datasets-sobre-el-mercado',imagen:''},
-  {titulo:'El SIEP exige informar las pólizas dentro de las 24 horas',categoria:'Regulación',fuente:'SSN',fecha:'2026-01-02',url:'https://www.argentina.gob.ar/noticias/la-ssn-moderniza-el-sistema-informativo-de-emision-de-polizas',imagen:''},
-  {titulo:'Plate cerró el 11º Congreso Regional de Seguros en Paraná',categoria:'Mercado',fuente:'Mercado y Seguros',fecha:'2026-05-28',url:'https://www.argentina.gob.ar/noticias/la-ssn-en-el-11deg-congreso-regional-de-seguros-2026-2',imagen:''}
-];
+/* Si no se pueden leer las noticias, no se muestra contenido viejo: se avisa y se ofrece recargar */
+function sinNoticias(){
+  document.getElementById('newsGrid').innerHTML='<p class="nvacio">No pudimos cargar las noticias en este momento. <button type="button" onclick="location.reload()">Recargar</button></p>';
+  const f=document.getElementById('nFiltros');if(f)f.hidden=true;
+  const tk=document.getElementById('ticker');if(tk)tk.innerHTML='<span class="ticker-it">En modo seguro · Las noticias del mercado asegurador argentino</span>';
+  limitar('newsGrid');
+}
 const M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 function fmt(d){if(!d)return'';const p=d.split('-');if(p.length<3)return d;return parseInt(p[2],10)+' '+(M[parseInt(p[1],10)-1]||'');}
 function cc(c){return c==='Regulación'?'k-reg':c==='Innovación'?'k-inn':'k-mer';}
@@ -719,7 +746,7 @@ document.addEventListener('click',e=>{
   const i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1';
   i.title=b.getAttribute('aria-label').replace('Reproducir: ','');i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';i.allowFullscreen=true;b.replaceWith(i);
 });
-function setStatus(s,cuando){const el=document.getElementById('newsStatus');if(s==='loading')el.innerHTML='<span class="nspin"></span> Buscando novedades…';else if(s==='live')el.innerHTML='<span class="ndot live"></span> Actualizado'+(cuando?(' '+cuando):'');else el.innerHTML='<span class="ndot amber"></span> Últimas novedades';}
+function setStatus(s,cuando){const el=document.getElementById('newsStatus');if(s==='loading')el.innerHTML='<span class="nspin"></span> Buscando novedades…';else if(s==='live')el.innerHTML='<span class="ndot live"></span> Actualizado'+(cuando?(' '+cuando):'');else el.innerHTML='<span class="ndot amber"></span> Sin conexión con las noticias';}
 async function loadNews(){
   setStatus('loading');
   try{
@@ -732,7 +759,7 @@ async function loadNews(){
       const dia=diaAR(d)===diaAR(new Date())?'hoy':diaAR(d)===diaAR(new Date(Date.now()-864e5))?'ayer':'el '+d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'long'},z));
       cuando=dia+' a las '+hora+' h';}}
     renderNews(items,data.destacadas);renderDestacadas(data.destacadas);renderNormas(data.normas);renderEntrevistas(data.entrevistas);setStatus('live',cuando);
-  }catch(e){renderDestacadas(null);renderNews(SEED);setStatus('seed');}
+  }catch(e){renderDestacadas(null);sinNoticias();setStatus('seed');}
 }
 loadNews();
 document.getElementById('copiarLink').addEventListener('click',async e=>{
