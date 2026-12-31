@@ -117,6 +117,8 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .nspin{width:11px;height:11px;border:2px solid var(--line);border-top-color:var(--brand);border-radius:50%;animation:spin .7s linear infinite;}
 @keyframes spin{to{transform:rotate(360deg);}}
 .nlist{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;border-top:1px solid var(--line);}
+.ndia{grid-column:1/-1;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.02em;color:var(--brand-ink);padding:26px 0 10px;border-bottom:2px solid var(--brand-line);}
+.ndia:first-child{padding-top:16px;}.ndia span{font-weight:600;color:var(--muted);}
 .nitem{padding:18px 0 17px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:7px;}
 .nitem h3{font-family:var(--display);font-weight:700;font-size:17.5px;line-height:1.32;letter-spacing:-0.01em;color:var(--ink);}
 .nitem h3 a:hover{color:var(--brand-ink);text-decoration:underline;text-underline-offset:3px;}
@@ -362,7 +364,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
       <div><span class="lbl">El portal</span><h2 class="disp">Últimas noticias</h2><p>De los organismos de control y de todo el mercado, actualizado solo.</p></div>
       <div class="news-status" id="newsStatus"><span class="nspin"></span> Buscando novedades…</div>
     </div>
-    <div class="nlist" id="newsGrid" data-max="8"></div>
+    <div class="nlist" id="newsGrid" data-max="8" data-paso="12"></div>
   </div>
 </section>
 
@@ -523,18 +525,29 @@ document.querySelectorAll('.rfilter').forEach(b=>b.addEventListener('click',()=>
 /* "Ver más": cada lista muestra los primeros data-max elementos y un botón para abrir el resto */
 function limitar(id){
   const cont=document.getElementById(id);if(!cont)return;
-  const max=+cont.dataset.max,abierta=cont.dataset.abierta==='1';
+  const max=+cont.dataset.max,paso=+cont.dataset.paso||0,abierta=cont.dataset.abierta==='1';
   const act=document.querySelector('.rfilter.active'),org=cont.classList.contains('reso')&&act?act.dataset.org:'all';
-  const van=[...cont.children].filter(it=>{const ok=org==='all'||it.dataset.org===org;it.hidden=!ok;return ok;});
-  van.forEach((it,i)=>{it.hidden=!abierta&&i>=max;});
+  const hijos=[...cont.children],items=hijos.filter(it=>!it.classList.contains('ndia'));
+  const van=items.filter(it=>{const ok=org==='all'||it.dataset.org===org;it.hidden=!ok;return ok;});
+  const tope=paso?Math.max(max,+cont.dataset.ver||max):(abierta?van.length:max);
+  van.forEach((it,i)=>{it.hidden=i>=tope;});
+  /* el título de cada día se ve solo si alguna nota de ese día está a la vista */
+  hijos.forEach(h=>{if(!h.classList.contains('ndia'))return;let s=h.nextElementSibling,vis=false;
+    while(s&&!s.classList.contains('ndia')){if(!s.hidden){vis=true;break;}s=s.nextElementSibling;}h.hidden=!vis;});
+  const quedan=Math.max(0,van.length-tope);cont.dataset.quedan=quedan;
   let caja=cont.nextElementSibling;
   if(!caja||!caja.classList.contains('mas')){
     caja=document.createElement('div');caja.className='mas';caja.innerHTML='<button type="button" class="btn btn-mas"></button>';cont.after(caja);
-    caja.firstChild.addEventListener('click',()=>{const cerrar=cont.dataset.abierta==='1';cont.dataset.abierta=cerrar?'':'1';limitar(id);if(cerrar)cont.scrollIntoView({block:'center'});});
+    caja.firstChild.addEventListener('click',()=>{
+      const p=+cont.dataset.paso||0;
+      if(p){if(+cont.dataset.quedan>0){cont.dataset.ver=Math.max(+cont.dataset.max,+cont.dataset.ver||0)+p;limitar(id);}
+            else{cont.dataset.ver=cont.dataset.max;limitar(id);cont.scrollIntoView({block:'start'});}return;}
+      const cerrar=cont.dataset.abierta==='1';cont.dataset.abierta=cerrar?'':'1';limitar(id);if(cerrar)cont.scrollIntoView({block:'center'});});
   }
   caja.hidden=van.length<=max;
-  caja.firstChild.textContent=abierta?'Ver menos':'Ver más ('+(van.length-max)+')';
-  caja.firstChild.setAttribute('aria-expanded',abierta);
+  const abiertoAhora=paso?quedan===0:abierta;
+  caja.firstChild.textContent=abiertoAhora?'Ver menos':(paso?'Ver más noticias ('+quedan+')':'Ver más ('+(van.length-max)+')');
+  caja.firstChild.setAttribute('aria-expanded',abiertoAhora);
 }
 limitar('resoList');limitar('entrevistas');
 /* Eventos: muestra solo los que todavía no pasaron; sin próximos, la sección no aparece */
@@ -586,15 +599,26 @@ const SEED=[
 const M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 function fmt(d){if(!d)return'';const p=d.split('-');if(p.length<3)return d;return parseInt(p[2],10)+' '+(M[parseInt(p[1],10)-1]||'');}
 function cc(c){return c==='Regulación'?'k-reg':c==='Innovación'?'k-inn':'k-mer';}
+function diaAR(d){return d.toLocaleDateString('en-CA',{timeZone:'America/Argentina/Buenos_Aires'});}
+function tituloDia(f){
+  const hoy=new Date(),ayer=new Date(hoy.getTime()-864e5);
+  const d=new Date(f+'T12:00:00-03:00');if(isNaN(d.getTime()))return f;
+  const larga=d.toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long',timeZone:'America/Argentina/Buenos_Aires'}).replace(',','');
+  const cap=larga.charAt(0).toUpperCase()+larga.slice(1);
+  return f===diaAR(hoy)?'Hoy <span>· '+cap+'</span>':f===diaAR(ayer)?'Ayer <span>· '+cap+'</span>':cap;
+}
 function renderNews(list,destacadas){
   const grid=document.getElementById('newsGrid'),arriba=new Set((destacadas||[]).map(n=>n.titulo));
+  let dia=null;
   grid.innerHTML=list.filter(n=>!arriba.has(n.titulo)).map(n=>{
     const tl=n.url?'<a href="'+esc(n.url)+'" target="_blank" rel="noopener">'+esc(n.titulo)+'</a>':esc(n.titulo);
-    return '<article class="nitem"><div class="nmeta"><span class="kick '+cc(n.categoria)+'">'+esc(n.categoria||'Mercado')+'</span><span>'+esc(n.fuente||'')+(n.fecha?' · '+esc(fmt(n.fecha)):'')+'</span></div><h3>'+tl+'</h3></article>';
+    let cab='';if(n.fecha&&n.fecha!==dia){dia=n.fecha;cab='<h3 class="ndia">'+tituloDia(n.fecha)+'</h3>';}
+    return cab+'<article class="nitem"><div class="nmeta"><span class="kick '+cc(n.categoria)+'">'+esc(n.categoria||'Mercado')+'</span><span>'+esc(n.fuente||'')+'</span></div><h3>'+tl+'</h3></article>';
   }).join('');
+  grid.dataset.ver='';
   limitar('newsGrid');
   const tk=document.getElementById('ticker');
-  tk.innerHTML=list.concat(list).map(n=>'<span class="ticker-it">'+esc(n.titulo)+'</span>').join('');
+  const recientes=list.slice(0,20);tk.innerHTML=recientes.concat(recientes).map(n=>'<span class="ticker-it">'+esc(n.titulo)+'</span>').join('');
   window.__tickSpeed=()=>{if(!tk.scrollWidth)return;const spd=window.matchMedia('(max-width:560px)').matches?26:44;tk.style.animationDuration=Math.max(30,Math.round((tk.scrollWidth/2)/spd))+'s';};
   window.__tickSpeed();setTimeout(window.__tickSpeed,400);
   if(!window.__tickR){window.__tickR=1;window.addEventListener('resize',()=>window.__tickSpeed&&window.__tickSpeed());}

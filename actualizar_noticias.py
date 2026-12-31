@@ -38,7 +38,8 @@ from dateutil import parser as dateparser
 # CONFIGURACIÓN
 # ------------------------------------------------------------------
 SALIDA = "noticias.json"          # archivo que lee la web
-MAX_NOTICIAS = 24                 # cuántas noticias guardar
+MAX_NOTICIAS = 150                # tope de noticias guardadas
+DIAS_ARCHIVO = 7                  # se muestran las noticias de los últimos N días
 TIMEOUT = 20                      # segundos máximos por pedido
 BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
@@ -588,8 +589,32 @@ def main():
     if len(sin_repetir) < len(unicas):
         print(f"Repetidas con otro título: se quitaron {len(unicas) - len(sin_repetir)}")
     unicas = sin_repetir
+    # "Lo más importante" se elige solo entre lo que publican hoy los portales
     destacadas = elegir_destacadas(unicas)
     anterior = leer_anterior()
+
+    # Se suman las noticias de los días anteriores que ya estaban guardadas
+    hoy_ar = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date()
+    desde_archivo = (hoy_ar - datetime.timedelta(days=DIAS_ARCHIVO - 1)).isoformat()
+    titulos = {it["titulo"].lower() for it in unicas}
+    urls = {it.get("url") for it in unicas if it.get("url")}
+    guardadas = 0
+    for it in anterior.get("noticias", []):
+        if not isinstance(it, dict) or not it.get("titulo"):
+            continue
+        it = dict({"resumen": "", "fuente": "", "categoria": "", "url": "", "imagen": "", "fecha": ""}, **it)
+        if (it.get("fecha") or "") < desde_archivo or it["fecha"] > hoy_ar.isoformat():
+            continue
+        if it["titulo"].lower() in titulos or (it.get("url") and it["url"] in urls):
+            continue
+        if not es_del_seguro(it) or any(misma_noticia(it, x) for x in unicas):
+            continue
+        unicas.append(it)
+        titulos.add(it["titulo"].lower())
+        guardadas += 1
+    unicas.sort(key=lambda x: (x["fecha"] or "0000-00-00", puntaje(x)), reverse=True)
+    unicas = [it for it in unicas if (it["fecha"] or "") >= desde_archivo or not it["fecha"]]
+    print(f"Días anteriores: se suman {guardadas} noticias ya guardadas (desde el {desde_archivo})")
     normas = juntar_normas(unicas, anterior.get("normas", []))
     entrevistas = leer_entrevistas(anterior.get("entrevistas", []))
     unicas = unicas[:MAX_NOTICIAS]
