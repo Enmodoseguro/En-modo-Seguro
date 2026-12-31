@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T16:03-03:00",
-  "total": 42,
+  "actualizado": "2026-12-31T17:24-03:00",
+  "total": 45,
   "destacadas": [
     {
       "titulo": "SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado",
@@ -21,12 +21,12 @@
       "imagen": ""
     },
     {
-      "titulo": "Pérdida total económica en seguros autos: qué cambia",
-      "resumen": "La Resolución 542/2026 de la SSN incorpora la pérdida total económica al seguro automotor, separándola de la destrucción total técnica y redefiniendo costos, recuperos y controles periciales.",
-      "fuente": "Mercado y Seguros",
+      "titulo": "Pese a la evolución positiva del resultado técnico, el seguro perdió terreno frente a la inflación en el primer trimestre del ejercicio 2026/2027",
+      "resumen": "Los datos de la SSN al 30 de septiembre de 2026 muestran que las primas emitidas netas de anulaciones sumaron $7,47 billones, con una baja real interanual cercana al 5%. El resultado técnico fue positivo por $207 mil…",
+      "fuente": "100% Seguro",
       "categoria": "Regulación",
       "fecha": "2026-12-30",
-      "url": "https://mercadosyseguros.com/perdida-total-economica-en-seguros-autos-que-cambia/",
+      "url": "https://100seguro.com.ar/pese-a-la-evolucion-positiva-del-resultado-tecnico-el-seguro-perdio-terreno-frente-a-la-inflacion-en-el-primer-trimestre-del-ejercicio-2026-2027/",
       "imagen": ""
     }
   ],
@@ -323,6 +323,33 @@
       "categoria": "Mercado",
       "fecha": "2026-12-31",
       "url": "https://mercadosyseguros.com/distribucion-geografica-del-seguro-60-en-buenos-aires-y-caba/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Allianz se suma a proyecto de Escuela Formativa de Básquet",
+      "resumen": "Allianz se suma al Proyecto En Juego de la Escuela Formativa de Básquet de Chacarita, una iniciativa que promueve la inclusión social, la educación y el desarrollo integral de niños y jóvenes a través del deporte.",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://nbs.ar/allianz-proyecto-en-juego-basquet-inclusion-social/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Grupo San Cristóbal reúne a productores asesores de seguros en encuentros a nivel nacional",
+      "resumen": "Grupo San Cristóbal cerró su ciclo de 13 encuentros federales con más de 1.300 productores asesores de seguros invitados, fortaleciendo su red comercial y generando espacios de intercambio sobre los desafíos y…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://nbs.ar/grupo-san-cristobal-encuentros-federales-pas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Allianz advierte sobre los riesgos emergentes vinculados a la IA",
+      "resumen": "Según un nuevo informe de Allianz Commercial, los incidentes y litigios relacionados con la IA han aumentado rápidamente en los últimos años, y se prevé un fuerte incremento en las reclamaciones de seguros a medida que…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-31",
+      "url": "https://nbs.ar/allianz-advierte-sobre-los-riesgos-emergentes-vinculados-a-la-ia/",
       "imagen": ""
     },
     {
