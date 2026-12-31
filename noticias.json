@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T13:45-03:00",
-  "total": 24,
+  "actualizado": "2026-12-31T14:18-03:00",
+  "total": 23,
   "destacadas": [
     {
       "titulo": "Seguro argentino: fraude, justicia y la meta de duplicar su peso",
@@ -32,12 +32,40 @@
   ],
   "normas": [
     {
+      "titulo": "Resolución 555/2026 – Impedimento Punto 7 RGAA – Ficsa S.A",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "fecha": "2026-12-30",
+      "url": "https://elseguroenaccion.com.ar/resol-2026-555-apn-ssnmec-impedimento-punto-7-rgaa-ficsa-s-a/",
+      "organismo": "ssn",
+      "doc": "ssn"
+    },
+    {
+      "titulo": "Estado de Cobertura de Compromisos Exigibles y Siniestros Liquidados a Pagar – Septiembre de 2026",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "fecha": "2026-12-30",
+      "url": "https://elseguroenaccion.com.ar/if-2026-124719320-apn-geyessn-estado-de-cobertura-de-compromisos-exigibles-y-siniestros-liquidados-a-pagar-septiembre-de-2026/",
+      "organismo": "ssn",
+      "doc": "ssn"
+    },
+    {
+      "titulo": "Indicadores del Mercado Asegurador – Septiembre de 2026",
+      "resumen": "",
+      "fuente": "El Seguro en Acción",
+      "fecha": "2026-12-30",
+      "url": "https://elseguroenaccion.com.ar/if-2026-124300663-apn-geyessn-indicadores-del-mercado-asegurador-septiembre-de-2026/",
+      "organismo": "ssn",
+      "doc": "ssn"
+    },
+    {
       "titulo": "SRT avaló la plataforma de notificaciones electrónicas de Andina ART",
       "resumen": "La SRT, mediante la disposición conjunta 4/2026, acreditó la plataforma de notificaciones electrónicas de Andina ART tras verificar que cumple con requisitos de seguridad, integridad de datos e identificación de…",
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-25",
       "url": "https://mercadosyseguros.com/srt-avalo-la-plataforma-de-notificaciones-electronicas-de-andina-art/",
-      "organismo": "srt"
+      "organismo": "srt",
+      "doc": ""
     },
     {
       "titulo": "La SSN actualiza la normativa del seguro para vehículos destinados al transporte de pasajeros",
@@ -45,7 +73,8 @@
       "fuente": "El Seguro en Acción",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/la-ssn-actualiza-la-normativa-del-seguro-para-vehiculos-destinados-al-transporte-de-pasajeros/",
-      "organismo": "ssn"
+      "organismo": "ssn",
+      "doc": ""
     },
     {
       "titulo": "La SSN define el nuevo régimen normativo para el seguro de vehículos automotores y remolcados",
@@ -53,7 +82,8 @@
       "fuente": "El Seguro en Acción",
       "fecha": "2026-12-23",
       "url": "https://elseguroenaccion.com.ar/la-ssn-define-el-nuevo-regimen-normativo-para-el-seguro-de-vehiculos-automotores-y-remolcados/",
-      "organismo": "ssn"
+      "organismo": "ssn",
+      "doc": ""
     },
     {
       "titulo": "SSN prohíbe a Libra Seguros nuevos contratos por fuerte déficit",
@@ -61,7 +91,8 @@
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-20",
       "url": "https://mercadosyseguros.com/ssn-prohibe-a-libra-seguros-nuevos-contratos-por-fuerte-deficit/",
-      "organismo": "ssn"
+      "organismo": "ssn",
+      "doc": ""
     },
     {
       "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
@@ -69,7 +100,8 @@
       "fuente": "El Seguro en Acción",
       "fecha": "2026-12-17",
       "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
-      "organismo": "ssn"
+      "organismo": "ssn",
+      "doc": ""
     },
     {
       "titulo": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
@@ -77,7 +109,8 @@
       "fuente": "100% Seguro",
       "fecha": "2026-12-15",
       "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
-      "organismo": "ssn"
+      "organismo": "ssn",
+      "doc": ""
     },
     {
       "titulo": "Radar de Litigiosidad de la SRT: datos por provincia y costo del juicio",
@@ -85,7 +118,8 @@
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-11",
       "url": "https://mercadosyseguros.com/radar-de-litigiosidad-de-la-srt-datos-por-provincia-y-costo-del-juicio/",
-      "organismo": "srt"
+      "organismo": "srt",
+      "doc": ""
     },
     {
       "titulo": "Prevención 4.0: la SRT puso a prueba un casco inteligente en Vaca Muerta",
@@ -93,7 +127,8 @@
       "fuente": "100% Seguro",
       "fecha": "2026-12-11",
       "url": "https://100seguro.com.ar/prevencion-4-0-la-srt-puso-a-prueba-un-casco-inteligente-en-vaca-muerta/",
-      "organismo": "srt"
+      "organismo": "srt",
+      "doc": ""
     },
     {
       "titulo": "SRT aprueba plataforma de notificaciones electrónicas de Serena ART",
@@ -101,7 +136,8 @@
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-10",
       "url": "https://mercadosyseguros.com/srt-aprueba-plataforma-de-notificaciones-electronicas-de-serena-art/",
-      "organismo": "srt"
+      "organismo": "srt",
+      "doc": ""
     },
     {
       "titulo": "SRT celebró 30 años y debatió futuro del sistema de riesgos",
@@ -109,7 +145,8 @@
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-09",
       "url": "https://mercadosyseguros.com/srt-celebro-30-anos-y-debatio-futuro-del-sistema-de-riesgos/",
-      "organismo": "srt"
+      "organismo": "srt",
+      "doc": ""
     },
     {
       "titulo": "A 30 años del Sistema de Riesgos del Trabajo, la SRT reunió a la Justicia y al sector productivo para debatir su futuro",
@@ -117,10 +154,17 @@
       "fuente": "100% Seguro",
       "fecha": "2026-12-02",
       "url": "https://100seguro.com.ar/a-30-anos-del-sistema-de-riesgos-del-trabajo-la-srt-reunio-a-la-justicia-y-al-sector-productivo-para-debatir-su-futuro/",
-      "organismo": "srt"
+      "organismo": "srt",
+      "doc": ""
     }
   ],
   "entrevistas": [
+    {
+      "id": "KYifvV_oDwo",
+      "titulo": "Entrevista a  Patricio Carballés, Director de ACG – Aseguradora de Créditos y Garantías",
+      "canal": "Informe Operadores de Mercado",
+      "fecha": "2026-12-31T14:18-03:00"
+    },
     {
       "id": "T1CWTAv_mFI",
       "titulo": "Adrián Serfaty: El Norte Seguros, crecimiento federal, riesgos climáticos e IA",
@@ -128,28 +172,10 @@
       "fecha": "2026-12-29T21:22:26+00:00"
     },
     {
-      "id": "Ub0dVbixasI",
-      "titulo": "Emisión en directo de EL SEGURO Y LA PREVENCION",
-      "canal": "EL SEGURO Y LA PREVENCION",
-      "fecha": "2026-12-29T08:50:44+00:00"
-    },
-    {
-      "id": "GlPQ0ABuoDA",
-      "titulo": "Emisión en directo de EL SEGURO Y LA PREVENCION",
-      "canal": "EL SEGURO Y LA PREVENCION",
-      "fecha": "2026-12-28T20:52:06+00:00"
-    },
-    {
       "id": "3hxIQgFeB44",
       "titulo": "Diego Peverelli y Gilda Caputto: red nacional de productores y prevención del fraude",
       "canal": "EL SEGURO Y LA PREVENCION",
       "fecha": "2026-12-22T19:27:37+00:00"
-    },
-    {
-      "id": "DEkl6BwWEOI",
-      "titulo": "Emisión en directo de EL SEGURO Y LA PREVENCION",
-      "canal": "EL SEGURO Y LA PREVENCION",
-      "fecha": "2026-12-22T08:45:41+00:00"
     },
     {
       "id": "VUxriBUcuOA",
@@ -322,93 +348,84 @@
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-124719320-APN-GEYE#SSN  Estado de Cobertura de Compromisos Exigibles y Siniestros Liquidados a Pagar – Septiembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-124719320-apn-geyessn-estado-de-cobertura-de-compromisos-exigibles-y-siniestros-liquidados-a-pagar-septiembre-de-2026/",
+      "titulo": "Seguros agropecuarios: cómo enfrentar El Niño en Argentina",
+      "resumen": "El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/seguros-agropecuarios-como-enfrentar-el-nino-en-argentina/",
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-124300663-APN-GEYE#SSN – Indicadores del Mercado Asegurador – Septiembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-124300663-apn-geyessn-indicadores-del-mercado-asegurador-septiembre-de-2026/",
+      "titulo": "Federación Patronal ART evalúa riesgos en impresora 3D de Techint",
+      "resumen": "Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales y gestionar la siniestralidad en…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-techint/",
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-124028213-APN-GPYCL#SSN – EVALUACIÓN SECTORIAL DE RIESGOS REGIONAL DE LA/FT DEL SECTOR SEGUROS PARA LOS PAÍSES MIEMBROS DEL GAFILAT – DICIEMBRE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-124028213-apn-gpyclssn-evaluacion-sectorial-de-riesgos-regional-de-la-ft-del-sector-seguros-para-los-paises-miembros-del-gafilat-diciembre-2026/",
+      "titulo": "Eduardo Felizia: «Para nosotros, la rentabilidad debe construirse desde la propia operación aseguradora»",
+      "resumen": "Eduardo Felizia, director de EL NORTE Seguros, analiza los desafíos del mercado asegurador para 2027 y destaca la rentabilidad técnica, la eficiencia operativa, la innovación tecnológica y el fortalecimiento del canal…",
+      "fuente": "NBS",
+      "categoria": "Innovación",
+      "fecha": "2026-12-29",
+      "url": "https://nbs.ar/eduardo-felizia-el-norte-seguros-rentabilidad-2027/",
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-123908304-APN-GEYE#SSN – VEHÍCULOS EXPUESTOS A RIESGO AL 30 DE SEPTIEMBRE DE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123908304-apn-geyessn-vehiculos-expuestos-a-riesgo-al-30-de-septiembre-de-2026/",
+      "titulo": "Claims Services amplió las capacidades de Peritación Inteligente con agentes de IA",
+      "resumen": "La insurtech líder del mercado asegurador incorporó agentes expertos a su plataforma Peritación Inteligente para automatizar la auditoría de presupuestos, la clasificación de daños y la negociación con terceros. Estos…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-29",
+      "url": "https://100seguro.com.ar/claims-services-amplio-las-capacidades-de-peritacion-inteligente-con-agentes-de-ia/",
+      "imagen": "https://100seguro.com.ar/wp-content/uploads/2023/11/Leonardo-Valseche_3.jpg"
+    },
+    {
+      "titulo": "Reporte de RSE de RUS 2026",
+      "resumen": "En Río Uruguay Seguros (RUS) creemos que crecer significa también contribuir al desarrollo de las personas y de las comunidades de las que formamos parte. Por eso, compartimos con ustedes el Resumen Ejecutivo de nuestro…",
+      "fuente": "Informe Operadores",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://informeoperadores.com.ar/2026/12/29/reporte-de-rse-de-rus-2026/",
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-123834115-APN-GEYE#SSN – CIRCULAR INFORMACIÓN ESTADÍSTICA PÓLIZAS Y CANTIDAD DE SINIESTROS (AL 3ER TRIMESTRE DE 2026)",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123834115-apn-geyessn-circular-informacion-estadistica-polizas-y-cantidad-de-siniestros-al-3er-trimestre-de-2026/",
+      "titulo": "Ocho señales que dejó 2026 y anticipan el futuro del seguro en América Latina",
+      "resumen": "De la inteligencia artificial agéntica a los seguros embebidos, pasando por la evolución de los intermediarios, la maduración del ecosistema insurtech y las brechas de protección. Un recorrido por las principales…",
+      "fuente": "100% Seguro",
+      "categoria": "Innovación",
+      "fecha": "2026-12-28",
+      "url": "https://100seguro.com.ar/ocho-senales-que-dejo-2026-y-anticipan-el-futuro-del-seguro-en-america-latina/",
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-123834033-APN-GEYE#SSN – INVERSIONES, CRÉDITOS Y DEUDAS – SEPTIEMBRE DE 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123834033-apn-geyessn-inversiones-creditos-y-deudas-septiembre-de-2026/",
+      "titulo": "Voluntarios de Fundación Mapfre recorrieron más de 1.000 kilómetros para dar talleres en Tres Isletas, Chaco",
+      "resumen": "Un grupo de voluntarios argentinos compartió su experiencia en educación financiera, seguridad vial y mecánica ligera con chicos, jóvenes y emprendedores de una comunidad que la Fundación acompaña desde hace más de 20…",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://100seguro.com.ar/voluntarios-de-fundacion-mapfre-recorrieron-mas-de-1-000-kilometros-para-dar-talleres-en-tres-isletas-chaco/",
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-123801843-APN-GEYE#SSN – Personal y Distribución Geográfica de los Locales Ejerc. 2025/2026.",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123801843-apn-geyessn-personal-y-distribucion-geografica-de-los-locales-ejerc-2025-2026/",
+      "titulo": "Daniel Marx: “Si no se manejan las presiones sociales y las dificultades personales, habrá tensiones más fuertes”",
+      "resumen": "Daniel Marx, director de Quantum Finanzas, analiza las perspectivas económicas de la Argentina para 2027, los riesgos de una mayor dolarización, la volatilidad cambiaria, las disparidades sectoriales y las tensiones…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-28",
+      "url": "https://nbs.ar/daniel-marx-perspectivas-economicas-2027-dolarizacion/",
       "imagen": ""
     },
     {
-      "titulo": "IF-2026-123800230-APN-GEYE#SSN – Circular Boletin Estadístico Nro. 160 (Al 30 de septiembre de 2026)",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-123800230-apn-geyessn-circular-boletin-estadistico-nro-160-al-30-de-septiembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "IF-2026-12384075-APN-GEYE#SSN – Evolución Mensual de la Tasa Testigo del Conjunto de Inversiones a diciembre de 2026",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/if-2026-12384075-apn-geyessn-evolucion-mensual-de-la-tasa-testigo-del-conjunto-de-inversiones-a-diciembre-de-2026/",
-      "imagen": ""
-    },
-    {
-      "titulo": "RESOL-2026-555-APN-SSN#MEC – IMPEDIMENTO PUNTO 7 RGAA – FICSA S.A",
-      "resumen": "",
-      "fuente": "El Seguro en Acción",
-      "categoria": "Regulación",
-      "fecha": "2026-12-30",
-      "url": "https://elseguroenaccion.com.ar/resol-2026-555-apn-ssnmec-impedimento-punto-7-rgaa-ficsa-s-a/",
+      "titulo": "Guillermo Pastore: «Estamos desarrollando productos para riesgos que no siempre encuentran una cobertura adecuada»",
+      "resumen": "Guillermo Pastore, chairman de Special Division Reinsurance Brokers, analiza las perspectivas del mercado asegurador y reasegurador para 2027, el desarrollo de nuevas coberturas y las oportunidades de crecimiento en…",
+      "fuente": "NBS",
+      "categoria": "Mercado",
+      "fecha": "2026-12-25",
+      "url": "https://nbs.ar/guillermo-pastore-reaseguros-nuevas-coberturas-2027/",
       "imagen": ""
     }
   ]
