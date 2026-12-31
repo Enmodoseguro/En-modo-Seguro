@@ -278,6 +278,12 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .sus-form input{flex:1;min-width:0;font:500 15px var(--display);padding:11px 16px;border-radius:30px;border:1px solid var(--brand-line);background:#fff;color:var(--ink);}
 .sus-form .btn{white-space:nowrap;}
 .sus-ok{flex-basis:100%;margin-top:0;font-size:13.5px;color:var(--brand-ink);}.sus-ok.err{color:#B3261E;}
+.fiestas{background:linear-gradient(90deg,#0B2A66,#1E5AB8 55%,#0B2A66);color:#fff;border-bottom:2px solid #FF8C00;}
+.fiestas-in{display:flex;align-items:center;gap:12px;padding:11px 0;}
+.fiestas-in p{flex:1;font-size:14.5px;line-height:1.45;color:#E8EEF9;}.fiestas-in p b{color:#FFB347;font-family:var(--display);}
+.fiestas-ic{font-size:20px;}
+.fiestas-x{background:none;border:0;color:#C9D8F2;font-size:24px;line-height:1;cursor:pointer;padding:2px 6px;border-radius:8px;}
+.fiestas-x:hover{background:rgba(255,255,255,.12);color:#fff;}
 .compartir{padding:6px 0 54px;}
 .comp-in{display:flex;align-items:center;justify-content:center;gap:12px 22px;flex-wrap:wrap;text-align:center;}
 .comp-in p{font-size:15px;color:var(--muted);}.comp-in p b{color:var(--ink);}
@@ -376,6 +382,23 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
   <div class="ticker-lab">Última hora</div>
   <div class="ticker-tr"><div class="ticker-mv" id="ticker"></div></div>
 </div>
+
+<!-- Saludo de fin de año: se muestra solo hasta las 00:00 del 1/1/2027 (hora argentina) -->
+<div class="fiestas" id="fiestas" hidden>
+  <div class="wrap fiestas-in">
+    <span class="fiestas-ic" aria-hidden="true">✨</span>
+    <p><b>¡Felices fiestas!</b> Gracias por acompañarnos en este 2026. Nos vemos en 2027 con todas las novedades del mercado asegurador.</p>
+    <button type="button" class="fiestas-x" aria-label="Cerrar el saludo">×</button>
+  </div>
+</div>
+<script>
+(function(){
+  var FIN=new Date('2027-01-01T00:00:00-03:00').getTime(),b=document.getElementById('fiestas');
+  function revisar(){if(Date.now()>=FIN){b.hidden=true;return false;}return true;}
+  if(revisar()){b.hidden=false;setInterval(revisar,60000);}
+  b.querySelector('.fiestas-x').addEventListener('click',function(){b.hidden=true;});
+})();
+</script>
 
 <!-- HERO -->
 <section class="hero">
