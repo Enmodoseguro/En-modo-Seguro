@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T15:01-03:00",
+  "actualizado": "2026-12-31T09:18-03:00",
   "total": 24,
   "destacadas": [
     {
@@ -181,6 +181,15 @@
       "imagen": ""
     },
     {
+      "titulo": "El Norte Seguros alcanzó la máxima calificación de riesgo: AAA",
+      "resumen": "El pasado 16 de diciembre, Evaluadora Latinoamericana elevó la calificación de riesgo de El Norte Seguros de AA+ a AAA, la máxima categoría de su escala de calificación.",
+      "fuente": "100% Seguro",
+      "categoria": "Mercado",
+      "fecha": "2026-12-30",
+      "url": "https://100seguro.com.ar/el-norte-seguros-alcanzo-la-maxima-calificacion-de-riesgo-aaa/",
+      "imagen": ""
+    },
+    {
       "titulo": "Tan solo 10 compañías de seguros concentran dos terceras partes del total del parque asegurado",
       "resumen": "Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (cuando se habían registrado…",
       "fuente": "100% Seguro",
@@ -340,15 +349,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-29",
       "url": "https://mercadosyseguros.com/allianz-apoya-a-proyecto-en-juego-y-equipa-a-jovenes-del-fraga/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Eduardo Felizia: «Para nosotros, la rentabilidad debe construirse desde la propia operación aseguradora»",
-      "resumen": "Eduardo Felizia, director de EL NORTE Seguros, analiza los desafíos del mercado asegurador para 2027 y destaca la rentabilidad técnica, la eficiencia operativa, la innovación tecnológica y el fortalecimiento del canal…",
-      "fuente": "NBS",
-      "categoria": "Innovación",
-      "fecha": "2026-12-29",
-      "url": "https://nbs.ar/eduardo-felizia-el-norte-seguros-rentabilidad-2027/",
       "imagen": ""
     }
   ]
