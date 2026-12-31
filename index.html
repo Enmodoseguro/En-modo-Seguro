@@ -671,7 +671,7 @@ limitar('resoList');limitar('entrevistas');
         return r.json().catch(function(){return{success:false,message:'código '+r.status};});
       }).then(function(d){
         if(d&&d.success){
-          aviso('¡Listo! Te mandamos un mail para confirmar tu suscripción. Si no lo ves en unos minutos, revisá Spam o Promociones.');form.reset();
+          aviso('¡Listo, ya estás suscripto! Te enviamos un mail de bienvenida. Si no lo ves en unos minutos, revisá Spam o Promociones y marcalo como "No es spam".');form.reset();
           /* Cuenta la suscripción en el contador de visitas (sin datos personales) */
           try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'suscripcion-'+lugar,title:'Suscripción al boletín ('+lugar+')',event:true});}catch(_){}
           return;}
