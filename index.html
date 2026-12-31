@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>En modo seguro · Noticias del mercado asegurador</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="shortcut icon" href="favicon.ico">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIgMiAzNiAzNiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMEIzRDkxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMkU2QkQ2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiByeD0iMTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB4PSI2LjUiIHk9IjEyIiB3aWR0aD0iMjciIGhlaWdodD0iMTYiIHJ4PSI4IiBmaWxsPSIjRkY4QzAwIi8+PGNpcmNsZSBjeD0iMjUuNSIgY3k9IjIwIiByPSI1LjgiIGZpbGw9IiNmZmYiLz48L3N2Zz4=">
 <meta name="theme-color" content="#0B3D91">
 <link rel="canonical" href="https://enmodoseguro.github.io/En-modo-Seguro/">
@@ -220,6 +222,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .reso-badge.ssn{background:var(--brand);}.reso-badge.srt{background:var(--violet-ink);}
 .reso-txt b{font-family:var(--display);font-weight:700;font-size:14.5px;}
 .reso-txt p{font-size:13.5px;color:var(--muted);margin:3px 0 6px;line-height:1.5;}
+.reso-txt p.reso-src{font-size:12.5px;margin:0 0 6px;}
 .reso-txt a{font-size:13px;color:var(--brand-ink);font-weight:700;}
 .quick{margin-top:30px;background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:var(--radius);padding:22px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
 .quick h4{font-family:var(--display);font-weight:600;font-size:15px;color:var(--brand-ink);flex:none;}
@@ -434,15 +437,8 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
     <div class="reso-filters"><button class="rfilter active" data-org="all">Todas</button><button class="rfilter" data-org="ssn">SSN</button><button class="rfilter" data-org="srt">SRT</button></div>
     <h3 class="reso-h" id="resoAutoH" hidden>Últimas novedades</h3>
     <div class="reso" id="resoAuto" data-max="4"></div>
-    <h3 class="reso-h">Resoluciones clave de 2026, explicadas</h3>
-    <div class="reso" id="resoList" data-max="2">
-      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 269/2026</b><p>Deroga reservas técnicas (caución ambiental y desvíos de siniestralidad).</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-avanza-en-la-desregulacion-del-marco-normativo-asegurador" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 258/2026</b><p>Habilita los seguros de salud con cobertura prestacional.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-habilita-la-comercializacion-de-seguros-de-salud-con-cobertura-prestacional" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 8/2026</b><p>Protocolo de Prestaciones en Salud Mental, obligatorio para las ART.</p><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/338015/20260130" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 7/2026</b><p>Nuevo protocolo para valorar el daño corporal y la incapacidad.</p><a href="https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-7-2026-422829/texto" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="ssn"><span class="reso-badge ssn">SSN</span><div class="reso-txt"><b>Res. 464/2025</b><p>Reforma del SIEP: pólizas informadas dentro de las 24 horas.</p><a href="https://www.argentina.gob.ar/noticias/la-ssn-moderniza-el-sistema-informativo-de-emision-de-polizas" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-      <div class="reso-item" data-org="srt"><span class="reso-badge srt">SRT</span><div class="reso-txt"><b>Res. 26/2026</b><p>Actualiza el importe vinculado al Haber Mínimo Garantizado.</p><a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/342727/20260603" target="_blank" rel="noopener">Ver detalle ↗</a></div></div>
-    </div>
+    <h3 class="reso-h" id="resoListH" hidden>Resoluciones clave, explicadas</h3>
+    <div class="reso" id="resoList" data-max="2"></div>
     <div class="org">
       <div class="org-card"><span class="org-badge">● SSN</span><h3 class="disp">Superintendencia de Seguros de la Nación</h3><p>Autoriza y controla a las compañías de seguros y reaseguros, vela por su solvencia y protege a los asegurados. Marco: Ley 20.091.</p><div class="org-meta"><span>Ley 20.091</span><a href="https://www.argentina.gob.ar/superintendencia-de-seguros" target="_blank" rel="noopener">Sitio oficial ↗</a><span>0800-666-8400</span></div></div>
       <div class="org-card"><span class="org-badge srt">● SRT</span><h3 class="disp">Superintendencia de Riesgos del Trabajo</h3><p>Entidad autárquica que supervisa a las ART y a los empleadores autoasegurados, administra las comisiones médicas e impulsa la prevención. Marco: leyes 24.557, 26.773 y 27.348.</p><div class="org-meta"><span>Ley 24.557</span><a href="https://www.argentina.gob.ar/srt" target="_blank" rel="noopener">Sitio oficial ↗</a></div></div>
@@ -604,6 +600,7 @@ function limitar(id){
   const fcat=cont.dataset.fcat||'',fmed=cont.dataset.fmedio||'';
   const van=items.filter(it=>{const ok=(org==='all'||it.dataset.org===org)&&(!fcat||it.dataset.cat===fcat)&&(!fmed||it.dataset.medio===fmed);it.hidden=!ok;return ok;});
   if(id==='newsGrid'){const v=document.getElementById('nVacio');if(v)v.hidden=van.length>0||!items.length;}
+  if(id==='resoList'){const t=document.getElementById('resoListH');if(t)t.hidden=!van.length;}
   const tope=paso?Math.max(max,+cont.dataset.ver||max):(abierta?van.length:max);
   van.forEach((it,i)=>{it.hidden=i>=tope;});
   /* el título de cada día se ve solo si alguna nota de ese día está a la vista */
@@ -725,6 +722,17 @@ function renderNormas(list){
   }).join('');
   limitar('resoAuto');
 }
+/* "Resoluciones clave, explicadas": las arma el motor con las notas que explican cada resolución */
+function renderResoluciones(list){
+  list=(list||[]).filter(r=>r&&r.numero);
+  document.getElementById('resoListH').hidden=!list.length;
+  document.getElementById('resoList').innerHTML=list.map(r=>{
+    const o=r.organismo==='srt'?'srt':'ssn';
+    return '<div class="reso-item" data-org="'+o+'"><span class="reso-badge '+o+'">'+o.toUpperCase()+'</span><div class="reso-txt"><b>Res. '+esc(r.numero)+' · '+esc(r.explicacion||'')+'</b><p>'+esc(r.detalle||'')+'</p><p class="reso-src">'+esc(r.fuente||'')+(r.fecha?' · '+esc(fmt(r.fecha)):'')+'</p>'+(r.url?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">Leer la explicación ↗</a>':'')+'</div></div>';
+  }).join('');
+  document.getElementById('resoList').dataset.abierta='';
+  limitar('resoList');
+}
 /* Canal Digital de Informe Operadores: el motor trae la lista de videos */
 function fechaLarga(f){if(!f)return'';const d=new Date(f);if(isNaN(d.getTime()))return'';return d.toLocaleDateString('es-AR',{day:'numeric',month:'long',year:'numeric',timeZone:'America/Argentina/Buenos_Aires'});}
 const CANALES={'el seguro y la prevencion':'El Seguro y la Prevención','informe operadores de mercado':'Informe Operadores'};
@@ -758,7 +766,7 @@ async function loadNews(){
       const hora=d.toLocaleTimeString('es-AR',Object.assign({hour:'2-digit',minute:'2-digit',hour12:false},z));
       const dia=diaAR(d)===diaAR(new Date())?'hoy':diaAR(d)===diaAR(new Date(Date.now()-864e5))?'ayer':'el '+d.toLocaleDateString('es-AR',Object.assign({day:'numeric',month:'long'},z));
       cuando=dia+' a las '+hora+' h';}}
-    renderNews(items,data.destacadas);renderDestacadas(data.destacadas);renderNormas(data.normas);renderEntrevistas(data.entrevistas);setStatus('live',cuando);
+    renderNews(items,data.destacadas);renderDestacadas(data.destacadas);renderNormas(data.normas);renderResoluciones(data.resoluciones);renderEntrevistas(data.entrevistas);setStatus('live',cuando);
   }catch(e){renderDestacadas(null);sinNoticias();setStatus('seed');}
 }
 loadNews();

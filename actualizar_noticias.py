@@ -471,6 +471,101 @@ def juntar_normas(noticias: list, anteriores: list) -> list:
     return salida
 
 
+MAX_RESOLUCIONES = 8              # "Resoluciones clave, explicadas"
+NUMERO_RESOLUCION = re.compile(
+    r"(?:resoluci[oó]n(?:\s+general)?|res\.)\s*(?:n[°º.]*\s*|ssn\s*|srt\s*)*(\d{1,5})\s*/\s*(20\d\d)", re.I)
+
+
+# Punto de partida (resoluciones explicadas en diciembre de 2026); se usa solo la primera vez
+RESOLUCIONES_INICIALES = [
+    {
+        "organismo": "ssn",
+        "numero": "541/2026",
+        "explicacion": "Postergación de nuevas exigencias hasta julio de 2027 en TPP",
+        "detalle": "La Superintendencia de Seguros de la Nación (SSN) aprobó una nueva actualización del marco regulatorio aplicable al seguro de vehículos destinados al transporte de…",
+        "fuente": "Prensa Aseguradora",
+        "fecha": "2026-12-25",
+        "url": "https://www.prensaaseguradora.com/post/ssn-postergaci%C3%B3n-de-nuevas-exigencias-hasta-julio-de-2027-en-tpp"
+    },
+    {
+        "organismo": "ssn",
+        "numero": "542/2026",
+        "explicacion": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
+        "detalle": "La Resolución 542/2026 introduce una reforma de fondo en el régimen contractual de Automotores y Motovehículos. Las aseguradoras podrán diseñar sus propias condiciones de Casco y Accidentes Personales, con mayor…",
+        "fuente": "100% Seguro",
+        "fecha": "2026-12-22",
+        "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/"
+    },
+    {
+        "organismo": "ssn",
+        "numero": "527/2026",
+        "explicacion": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
+        "detalle": "La Superintendencia de Seguros de la Nación concedió el recurso de apelación presentado por Providencia Compañía Argentina de Seguros S.A. contra la inhibición general de bienes que pesa sobre…",
+        "fuente": "100% Seguro",
+        "fecha": "2026-12-15",
+        "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/"
+    },
+    {
+        "organismo": "ssn",
+        "numero": "526/2026",
+        "explicacion": "La SSN rechazó el plan de saneamiento de caucionera y le dio 30 días para adecuar sus riesgos retenidos",
+        "detalle": "La Superintendencia de Seguros de la Nación (SSN) rechazó el Plan de Regularización y Saneamiento presentado por Aseguradores de Cauciones, luego de considerar que las medidas propuestas no…",
+        "fuente": "100% Seguro",
+        "fecha": "2026-12-15",
+        "url": "https://100seguro.com.ar/la-ssn-rechazo-el-plan-de-saneamiento-de-caucionera-y-le-dio-30-dias-para-adecuar-sus-riesgos-retenidos/"
+    },
+    {
+        "organismo": "ssn",
+        "numero": "522/2026",
+        "explicacion": "La SSN prohibió a Libra Seguros celebrar nuevos contratos por un déficit de cobertura de casi $9.523 millones",
+        "detalle": "Mediante la Resolución 522/2026, el organismo de control intensificó las medidas cautelares sobre la aseguradora, que ya tenía una inhibición general de bienes, y le dio 15 días corridos para presentar un Plan de…",
+        "fuente": "El Seguro en Acción",
+        "fecha": "2026-12-13",
+        "url": "https://elseguroenaccion.com.ar/la-ssn-prohibio-a-libra-seguros-celebrar-nuevos-contratos-por-un-deficit-de-cobertura-de-casi-9-523-millones/"
+    },
+    {
+        "organismo": "ssn",
+        "numero": "514/2026",
+        "explicacion": "La SSN levantó la inhibición de bienes a una aseguradora tras regularizar su situación patrimonial",
+        "detalle": "La Superintendencia de Seguros de la Nación (SSN) resolvió levantar la inhibición general de bienes que pesaba sobre Compagnie Française d’Assurance pour le Commerce Extérieur (Coface Sucursal…",
+        "fuente": "100% Seguro",
+        "fecha": "2026-12-09",
+        "url": "https://100seguro.com.ar/la-ssn-levanto-la-inhibicion-de-bienes-a-una-aseguradora-tras-regularizar-su-situacion-patrimonial/"
+    }
+]
+
+
+def juntar_resoluciones(noticias: list, normas: list, anteriores: list) -> list:
+    """Resoluciones de la SSN y la SRT que algún medio explicó (nota con resumen).
+    Se suman a las ya guardadas: de cada resolución queda la explicación más reciente."""
+    por_numero = {}
+    for r in anteriores:
+        if isinstance(r, dict) and r.get("numero") and r.get("organismo"):
+            por_numero[(r["organismo"], r["numero"])] = r
+    for n in list(noticias) + list(normas):
+        if n.get("doc") or not n.get("resumen"):
+            continue
+        org = n.get("organismo") or organismo_de(n)
+        if org not in ("ssn", "srt"):
+            continue
+        m = NUMERO_RESOLUCION.search(n["titulo"] + " " + n["resumen"])
+        if not m:
+            continue
+        clave = (org, f"{int(m.group(1))}/{m.group(2)}")
+        previa = por_numero.get(clave)
+        if previa and (previa.get("fecha") or "") >= (n.get("fecha") or ""):
+            continue
+        resumen = re.sub(r"^\s*RESOLUCI[OÓ]N\s+(?:SSN|SRT)?\s*N?[°º]?\s*\d{1,5}/20\d\d\s*[.\-–:]*\s*", "", n["resumen"], flags=re.I)
+        if len(resumen) > 220:
+            resumen = resumen[:217].rsplit(" ", 1)[0] + "…"
+        por_numero[clave] = {"organismo": org, "numero": clave[1],
+                             "explicacion": re.sub(r"^(SSN|SRT)\.\s*", "", n["titulo"]),
+                             "detalle": resumen, "fuente": n.get("fuente", ""),
+                             "fecha": n.get("fecha", ""), "url": n.get("url", "")}
+    lista = sorted(por_numero.values(), key=lambda r: (r.get("fecha") or "", r["numero"]), reverse=True)
+    return lista[:MAX_RESOLUCIONES]
+
+
 def leer_anterior() -> dict:
     try:
         with open(SALIDA, encoding="utf-8") as fp:
@@ -707,6 +802,8 @@ def main():
     unicas = [it for it in unicas if (it["fecha"] or "") >= desde_archivo or not it["fecha"]]
     print(f"Días anteriores: se suman {guardadas} noticias ya guardadas (desde el {desde_archivo})")
     normas = juntar_normas(unicas, anterior.get("normas", []))
+    resoluciones = juntar_resoluciones(unicas, normas,
+                                       anterior.get("resoluciones", RESOLUCIONES_INICIALES))
     entrevistas = leer_entrevistas(anterior.get("entrevistas", []))
     # Los documentos con expediente van solo a "Cambios y normas"
     unicas = [it for it in unicas if not it.get("doc")]
@@ -719,6 +816,7 @@ def main():
         "total": len(unicas),
         "destacadas": destacadas,
         "normas": normas,
+        "resoluciones": resoluciones,
         "entrevistas": entrevistas,
         "noticias": unicas,
     }
