@@ -38,6 +38,9 @@ from dateutil import parser as dateparser
 # CONFIGURACIÓN
 # ------------------------------------------------------------------
 SALIDA = "noticias.json"          # archivo que lee la web
+SALIDA_RSS = "feed.xml"           # canal RSS (lectores de noticias y boletín automático)
+SITIO = "https://enmodoseguro.github.io/En-modo-Seguro/"
+MAX_RSS = 30
 MAX_NOTICIAS = 150                # tope de noticias guardadas
 DIAS_ARCHIVO = 7                  # se muestran las noticias de los últimos N días
 TIMEOUT = 20                      # segundos máximos por pedido
@@ -574,6 +577,70 @@ def juntar_resoluciones(noticias: list, normas: list, anteriores: list) -> list:
     return lista[:MAX_RESOLUCIONES]
 
 
+def escribir_rss(noticias: list, destacadas: list, actualizado: datetime.datetime) -> None:
+    """Canal RSS con las últimas noticias: primero las destacadas del día, después el resto."""
+    from email.utils import format_datetime
+    from xml.sax.saxutils import escape
+    ar = datetime.timezone(datetime.timedelta(hours=-3))
+    vistos, items = set(), []
+    for n in list(destacadas) + list(noticias):
+        clave = n.get("url") or n.get("titulo")
+        if not n.get("titulo") or clave in vistos:
+            continue
+        vistos.add(clave)
+        items.append(n)
+    items = items[:MAX_RSS]
+    partes = []
+    for n in items:
+        try:
+            fecha = datetime.datetime.combine(datetime.date.fromisoformat(n["fecha"]),
+                                              datetime.time(6, 0), tzinfo=ar)
+        except (KeyError, ValueError):
+            fecha = actualizado
+        link = n.get("url") or SITIO
+        texto = (n.get("resumen") or "").strip()
+        fuente = n.get("fuente") or ""
+        descripcion = (texto + " " if texto else "") + (f"Fuente: {fuente}." if fuente else "")
+        partes.append(
+            "    <item>\n"
+            f"      <title>{escape(n['titulo'])}</title>\n"
+            f"      <link>{escape(link)}</link>\n"
+            f"      <guid isPermaLink=\"false\">{escape(clave_rss(n))}</guid>\n"
+            f"      <pubDate>{format_datetime(fecha)}</pubDate>\n"
+            f"      <category>{escape(n.get('categoria') or 'Mercado')}</category>\n"
+            + (f"      <source url=\"{escape(SITIO)}\">{escape(fuente)}</source>\n" if fuente else "")
+            + f"      <description>{escape(descripcion.strip())}</description>\n"
+            "    </item>")
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        "    <title>En modo seguro · Noticias del mercado asegurador</title>\n"
+        f"    <link>{SITIO}</link>\n"
+        f'    <atom:link href="{SITIO}feed.xml" rel="self" type="application/rss+xml"/>\n'
+        "    <description>Las noticias del mercado asegurador argentino, reunidas y ordenadas cada día: "
+        "novedades de la SSN y la SRT, entrevistas y datos del mercado.</description>\n"
+        "    <language>es-AR</language>\n"
+        f"    <lastBuildDate>{format_datetime(actualizado)}</lastBuildDate>\n"
+        "    <image>\n"
+        f"      <url>{SITIO}icon-192.png</url>\n"
+        "      <title>En modo seguro · Noticias del mercado asegurador</title>\n"
+        f"      <link>{SITIO}</link>\n"
+        "    </image>\n"
+        + "\n".join(partes) + "\n"
+        "  </channel>\n"
+        "</rss>\n")
+    with open(SALIDA_RSS, "w", encoding="utf-8") as fp:
+        fp.write(xml)
+
+
+def clave_rss(n: dict) -> str:
+    """Identificador estable de cada nota (no cambia aunque el robot corra varias veces)."""
+    import hashlib
+    base = n.get("url") or (n.get("fuente", "") + "|" + n.get("titulo", ""))
+    return "enmodoseguro-" + hashlib.sha1(base.encode("utf-8")).hexdigest()[:16]
+
+
 def leer_anterior() -> dict:
     try:
         with open(SALIDA, encoding="utf-8") as fp:
@@ -830,6 +897,11 @@ def main():
     }
     with open(SALIDA, "w", encoding="utf-8") as fp:
         json.dump(salida, fp, ensure_ascii=False, indent=2)
+    try:
+        escribir_rss(unicas, destacadas, datetime.datetime.now(ar))
+        print(f"✓ Canal RSS guardado en '{SALIDA_RSS}'")
+    except Exception as ex:                 # el canal RSS nunca debe frenar la actualización
+        print(f"[ERROR] Canal RSS: {ex}", file=sys.stderr)
 
     print(f"\n✓ {len(unicas)} noticias, {len(destacadas)} destacadas y "
           f"{len(normas)} novedades de SSN/SRT y {len(entrevistas)} entrevistas guardadas en '{SALIDA}'")
