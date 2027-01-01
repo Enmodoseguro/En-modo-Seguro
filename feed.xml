@@ -6,7 +6,7 @@
     <atom:link href="https://enmodoseguro.github.io/En-modo-Seguro/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Las noticias del mercado asegurador argentino, reunidas y ordenadas cada día: novedades de la SSN y la SRT, entrevistas y datos del mercado.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:47:25 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:33:33 -0300</lastBuildDate>
     <image>
       <url>https://enmodoseguro.github.io/En-modo-Seguro/icon-192.png</url>
       <title>En modo seguro · Noticias del mercado asegurador</title>
@@ -112,15 +112,6 @@
       <description>El pasado 16 de diciembre, Evaluadora Latinoamericana elevó la calificación de riesgo de El Norte Seguros de AA+ a AAA, la máxima categoría de su escala de calificación. La calificación de… Fuente: Prensa Aseguradora.</description>
     </item>
     <item>
-      <title>Pérdida total económica en seguros autos: qué cambia</title>
-      <link>https://mercadosyseguros.com/perdida-total-economica-en-seguros-autos-que-cambia/</link>
-      <guid isPermaLink="false">enmodoseguro-ebd0bf1dac1efbb4</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Regulación</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>La Resolución 542/2026 de la SSN incorpora la pérdida total económica al seguro automotor, separándola de la destrucción total técnica y redefiniendo costos, recuperos y controles periciales. Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
       <title>Riesgos del Trabajo: litigiosidad, costos y nueva agenda</title>
       <link>https://mercadosyseguros.com/riesgos-del-trabajo-litigiosidad-costos-y-nueva-agenda/</link>
       <guid isPermaLink="false">enmodoseguro-5569bb53ab32b80f</guid>
@@ -220,24 +211,6 @@
       <description>La Superintendencia de Seguros de la Nación inscribió en el Registro de Sociedades de Productores de Seguros a Safecorp, Organización Glinka y Grupo Spilere... Fuente: Todo Riesgo.</description>
     </item>
     <item>
-      <title>Seguros agropecuarios: cómo enfrentar El Niño en Argentina</title>
-      <link>https://mercadosyseguros.com/seguros-agropecuarios-como-enfrentar-el-nino-en-argentina/</link>
-      <guid isPermaLink="false">enmodoseguro-fb8f15267fd91bfd</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas. Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
-      <title>Federación Patronal ART evalúa riesgos en impresora 3D de Techint</title>
-      <link>https://mercadosyseguros.com/federacion-patronal-art-evalua-riesgos-en-impresora-3d-de-techint/</link>
-      <guid isPermaLink="false">enmodoseguro-afbbb6f42a6bda2b</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>Federación Patronal ART realizó una evaluación ergonómica de los puestos vinculados a la impresora 3D de hormigón de Techint Ingeniería y Construcción, para anticipar riesgos laborales y gestionar la siniestralidad en… Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
       <title>Eduardo Felizia: «Para nosotros, la rentabilidad debe construirse desde la propia operación aseguradora»</title>
       <link>https://nbs.ar/eduardo-felizia-el-norte-seguros-rentabilidad-2027/</link>
       <guid isPermaLink="false">enmodoseguro-408546da129d7a7b</guid>
@@ -245,6 +218,15 @@
       <category>Innovación</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">NBS</source>
       <description>Eduardo Felizia, director de EL NORTE Seguros, analiza los desafíos del mercado asegurador para 2027 y destaca la rentabilidad técnica, la eficiencia operativa, la innovación tecnológica y el fortalecimiento del canal… Fuente: NBS.</description>
+    </item>
+    <item>
+      <title>Seguros agropecuarios: cómo enfrentar El Niño en Argentina</title>
+      <link>https://mercadosyseguros.com/seguros-agropecuarios-como-enfrentar-el-nino-en-argentina/</link>
+      <guid isPermaLink="false">enmodoseguro-fb8f15267fd91bfd</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Mercado</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas. Fuente: Mercado y Seguros.</description>
     </item>
     <item>
       <title>GAFILAT publicó la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”</title>
@@ -281,6 +263,24 @@
       <category>Innovación</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Prensa Aseguradora</source>
       <description>La Unión Argentina de Salud (UAS) dio a conocer su opinión sobre la transformación de la ANMAT y destacó especialmente el fortalecimiento de sus competencias en materia de evaluación de… Fuente: Prensa Aseguradora.</description>
+    </item>
+    <item>
+      <title>Descenso interanual del 0,5% en los vehículos expuestos a riesgo a septiembre de 2026</title>
+      <link>https://todoriesgo.com.ar/septiembre-vehiculos-expuestos-2026/</link>
+      <guid isPermaLink="false">enmodoseguro-11b3f0d10fc342cb</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Mercado</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Todo Riesgo</source>
+      <description>Fuente: Todo Riesgo.</description>
+    </item>
+    <item>
+      <title>Ranking total del mercado asegurador de Buenos Aires a junio de 2026</title>
+      <link>https://todoriesgo.com.ar/buenos-aires-ranking-junio-2026/</link>
+      <guid isPermaLink="false">enmodoseguro-9d1c2b79074b09c0</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Mercado</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Todo Riesgo</source>
+      <description>Fuente: Todo Riesgo.</description>
     </item>
   </channel>
 </rss>
