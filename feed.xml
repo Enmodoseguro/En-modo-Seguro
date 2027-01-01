@@ -6,7 +6,7 @@
     <atom:link href="https://enmodoseguro.github.io/En-modo-Seguro/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Las noticias del mercado asegurador argentino, reunidas y ordenadas cada día: novedades de la SSN y la SRT, entrevistas y datos del mercado.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:33:33 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:50:11 -0300</lastBuildDate>
     <image>
       <url>https://enmodoseguro.github.io/En-modo-Seguro/icon-192.png</url>
       <title>En modo seguro · Noticias del mercado asegurador</title>
@@ -112,15 +112,6 @@
       <description>El pasado 16 de diciembre, Evaluadora Latinoamericana elevó la calificación de riesgo de El Norte Seguros de AA+ a AAA, la máxima categoría de su escala de calificación. La calificación de… Fuente: Prensa Aseguradora.</description>
     </item>
     <item>
-      <title>Riesgos del Trabajo: litigiosidad, costos y nueva agenda</title>
-      <link>https://mercadosyseguros.com/riesgos-del-trabajo-litigiosidad-costos-y-nueva-agenda/</link>
-      <guid isPermaLink="false">enmodoseguro-5569bb53ab32b80f</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Regulación</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>La SRT detectó una brecha de 11,3 puntos entre incapacidades administrativas y judiciales y estimó un sobrecosto de USD 2.347 millones en 2026. Claves normativas y propuestas para bajar la litigiosidad. Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
       <title>La Corte Suprema revocó una sentencia que había condenado a una aseguradora a responder sin limitación alguna</title>
       <link>https://todoriesgo.com.ar/corte-suprema-aseguradora-limitacion/</link>
       <guid isPermaLink="false">enmodoseguro-2f71f3c57ff6caf7</guid>
@@ -137,6 +128,15 @@
       <category>Regulación</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Todo Riesgo</source>
       <description>La Superintendencia de Seguros de la Nación realizó dos inscripciones en el Registro de Sociedades de Productores de Seguros... Fuente: Todo Riesgo.</description>
+    </item>
+    <item>
+      <title>Riesgos del Trabajo: litigiosidad, costos y nueva agenda</title>
+      <link>https://mercadosyseguros.com/riesgos-del-trabajo-litigiosidad-costos-y-nueva-agenda/</link>
+      <guid isPermaLink="false">enmodoseguro-5569bb53ab32b80f</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Regulación</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>La SRT detectó una brecha de 11,3 puntos entre incapacidades administrativas y judiciales y estimó un sobrecosto de USD 2.347 millones en 2026. Claves normativas y propuestas para bajar la litigiosidad. Fuente: Mercado y Seguros.</description>
     </item>
     <item>
       <title>Mercado asegurador: balance 2026 y desafíos para 2027</title>
@@ -220,15 +220,6 @@
       <description>Eduardo Felizia, director de EL NORTE Seguros, analiza los desafíos del mercado asegurador para 2027 y destaca la rentabilidad técnica, la eficiencia operativa, la innovación tecnológica y el fortalecimiento del canal… Fuente: NBS.</description>
     </item>
     <item>
-      <title>Seguros agropecuarios: cómo enfrentar El Niño en Argentina</title>
-      <link>https://mercadosyseguros.com/seguros-agropecuarios-como-enfrentar-el-nino-en-argentina/</link>
-      <guid isPermaLink="false">enmodoseguro-fb8f15267fd91bfd</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas. Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
       <title>GAFILAT publicó la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”</title>
       <link>https://todoriesgo.com.ar/gafilat-evaluacion-seguros-diciembre-2026/</link>
       <guid isPermaLink="false">enmodoseguro-34f687fb1de8738e</guid>
@@ -236,6 +227,15 @@
       <category>Mercado</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Todo Riesgo</source>
       <description>El Grupo de Acción Financiera para Latinoamérica (GAFILAT) publicó en su sitio web la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”... Fuente: Todo Riesgo.</description>
+    </item>
+    <item>
+      <title>Seguros agropecuarios: cómo enfrentar El Niño en Argentina</title>
+      <link>https://mercadosyseguros.com/seguros-agropecuarios-como-enfrentar-el-nino-en-argentina/</link>
+      <guid isPermaLink="false">enmodoseguro-fb8f15267fd91bfd</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Mercado</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas. Fuente: Mercado y Seguros.</description>
     </item>
     <item>
       <title>Claims Services amplió las capacidades de Peritación Inteligente con agentes de IA</title>

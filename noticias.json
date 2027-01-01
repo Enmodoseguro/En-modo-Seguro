@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T11:33-03:00",
+  "actualizado": "2027-01-01T13:50-03:00",
   "total": 35,
   "destacadas": [
     {
@@ -380,6 +380,24 @@
       "imagen": ""
     },
     {
+      "titulo": "La Corte Suprema revocó una sentencia que había condenado a una aseguradora a responder sin limitación alguna",
+      "resumen": "",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-30",
+      "url": "https://todoriesgo.com.ar/corte-suprema-aseguradora-limitacion/",
+      "imagen": ""
+    },
+    {
+      "titulo": "BAIC y 1Broker, inscriptas en el Registro de Sociedades de Productores de Seguros",
+      "resumen": "La Superintendencia de Seguros de la Nación realizó dos inscripciones en el Registro de Sociedades de Productores de Seguros...",
+      "fuente": "Todo Riesgo",
+      "categoria": "Regulación",
+      "fecha": "2026-12-30",
+      "url": "https://todoriesgo.com.ar/baic-1broker-registro-sociedades/",
+      "imagen": ""
+    },
+    {
       "resumen": "La SRT detectó una brecha de 11,3 puntos entre incapacidades administrativas y judiciales y estimó un sobrecosto de USD 2.347 millones en 2026. Claves normativas y propuestas para bajar la litigiosidad.",
       "fuente": "Mercado y Seguros",
       "categoria": "Regulación",
@@ -387,24 +405,6 @@
       "imagen": "",
       "fecha": "2026-12-30",
       "titulo": "Riesgos del Trabajo: litigiosidad, costos y nueva agenda"
-    },
-    {
-      "resumen": "",
-      "fuente": "Todo Riesgo",
-      "categoria": "Mercado",
-      "url": "https://todoriesgo.com.ar/corte-suprema-aseguradora-limitacion/",
-      "imagen": "",
-      "fecha": "2026-12-30",
-      "titulo": "La Corte Suprema revocó una sentencia que había condenado a una aseguradora a responder sin limitación alguna"
-    },
-    {
-      "resumen": "La Superintendencia de Seguros de la Nación realizó dos inscripciones en el Registro de Sociedades de Productores de Seguros...",
-      "fuente": "Todo Riesgo",
-      "categoria": "Regulación",
-      "url": "https://todoriesgo.com.ar/baic-1broker-registro-sociedades/",
-      "imagen": "",
-      "fecha": "2026-12-30",
-      "titulo": "BAIC y 1Broker, inscriptas en el Registro de Sociedades de Productores de Seguros"
     },
     {
       "titulo": "Mercado asegurador: balance 2026 y desafíos para 2027",
@@ -443,40 +443,40 @@
       "imagen": ""
     },
     {
+      "titulo": "ALUMNI y la Facultad de Ingeniería (UNLP) presentaron en AAPAS la tercera entrega del informe sobre electromovilidad",
       "resumen": "Además de compartir los avances de su investigación, los integrantes de ALUMNI convocaron a referentes de la Universidad Nacional de La Plata (UNLP) que trabajan sobre la misma temática...",
       "fuente": "Todo Riesgo",
       "categoria": "Mercado",
+      "fecha": "2026-12-30",
       "url": "https://todoriesgo.com.ar/alumni-unlp-informe-electromovilidad/",
-      "imagen": "",
-      "fecha": "2026-12-30",
-      "titulo": "ALUMNI y la Facultad de Ingeniería (UNLP) presentaron en AAPAS la tercera entrega del informe sobre electromovilidad"
+      "imagen": ""
     },
     {
+      "titulo": "Ranking de vehículos expuestos a riesgo con exclusión de las motos a septiembre de 2026",
       "resumen": "",
       "fuente": "Todo Riesgo",
       "categoria": "Mercado",
+      "fecha": "2026-12-30",
       "url": "https://todoriesgo.com.ar/vehiculos-exclusion-motos-septiembre-2026/",
-      "imagen": "",
-      "fecha": "2026-12-30",
-      "titulo": "Ranking de vehículos expuestos a riesgo con exclusión de las motos a septiembre de 2026"
+      "imagen": ""
     },
     {
+      "titulo": "A septiembre de 2026, los juicios y mediaciones en trámite disminuyeron un 7,2% respecto de septiembre de 2025",
       "resumen": "",
       "fuente": "Todo Riesgo",
       "categoria": "Mercado",
-      "url": "https://todoriesgo.com.ar/juicios-mediaciones-septiembre-2026/",
-      "imagen": "",
       "fecha": "2026-12-30",
-      "titulo": "A septiembre de 2026, los juicios y mediaciones en trámite disminuyeron un 7,2% respecto de septiembre de 2025"
+      "url": "https://todoriesgo.com.ar/juicios-mediaciones-septiembre-2026/",
+      "imagen": ""
     },
     {
+      "titulo": "Tres inscripciones en el Registro de Sociedades de Productores de Seguros",
       "resumen": "La Superintendencia de Seguros de la Nación inscribió en el Registro de Sociedades de Productores de Seguros a Safecorp, Organización Glinka y Grupo Spilere...",
       "fuente": "Todo Riesgo",
       "categoria": "Regulación",
-      "url": "https://todoriesgo.com.ar/registro-sociedades-diciembre-2026/",
-      "imagen": "",
       "fecha": "2026-12-29",
-      "titulo": "Tres inscripciones en el Registro de Sociedades de Productores de Seguros"
+      "url": "https://todoriesgo.com.ar/registro-sociedades-diciembre-2026/",
+      "imagen": ""
     },
     {
       "titulo": "Eduardo Felizia: «Para nosotros, la rentabilidad debe construirse desde la propia operación aseguradora»",
@@ -488,6 +488,15 @@
       "imagen": ""
     },
     {
+      "titulo": "GAFILAT publicó la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”",
+      "resumen": "El Grupo de Acción Financiera para Latinoamérica (GAFILAT) publicó en su sitio web la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”...",
+      "fuente": "Todo Riesgo",
+      "categoria": "Mercado",
+      "fecha": "2026-12-29",
+      "url": "https://todoriesgo.com.ar/gafilat-evaluacion-seguros-diciembre-2026/",
+      "imagen": ""
+    },
+    {
       "resumen": "El Niño aumenta las lluvias y el riesgo para cultivos en Argentina. Sancor Seguros ofrece coberturas agropecuarias y multirriesgo para proteger la inversión ante exceso de agua, granizo, vientos y heladas.",
       "fuente": "Mercado y Seguros",
       "categoria": "Mercado",
@@ -495,15 +504,6 @@
       "imagen": "",
       "fecha": "2026-12-29",
       "titulo": "Seguros agropecuarios: cómo enfrentar El Niño en Argentina"
-    },
-    {
-      "resumen": "El Grupo de Acción Financiera para Latinoamérica (GAFILAT) publicó en su sitio web la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”...",
-      "fuente": "Todo Riesgo",
-      "categoria": "Mercado",
-      "url": "https://todoriesgo.com.ar/gafilat-evaluacion-seguros-diciembre-2026/",
-      "imagen": "",
-      "fecha": "2026-12-29",
-      "titulo": "GAFILAT publicó la “Evaluación sectorial de riesgos regional de LA/FT del sector seguros”"
     },
     {
       "titulo": "Claims Services amplió las capacidades de Peritación Inteligente con agentes de IA",
@@ -533,31 +533,31 @@
       "imagen": "https://static.wixstatic.com/media/fa7e3c_1ff78b5b73bf493385c8ad54b8b3a6ea~mv2.png/v1/fit/w_719,h_400,al_c,q_80/file.png"
     },
     {
+      "titulo": "Descenso interanual del 0,5% en los vehículos expuestos a riesgo a septiembre de 2026",
       "resumen": "",
       "fuente": "Todo Riesgo",
       "categoria": "Mercado",
+      "fecha": "2026-12-29",
       "url": "https://todoriesgo.com.ar/septiembre-vehiculos-expuestos-2026/",
-      "imagen": "",
-      "fecha": "2026-12-29",
-      "titulo": "Descenso interanual del 0,5% en los vehículos expuestos a riesgo a septiembre de 2026"
+      "imagen": ""
     },
     {
+      "titulo": "Ranking total del mercado asegurador de Buenos Aires a junio de 2026",
       "resumen": "",
       "fuente": "Todo Riesgo",
       "categoria": "Mercado",
-      "url": "https://todoriesgo.com.ar/buenos-aires-ranking-junio-2026/",
-      "imagen": "",
       "fecha": "2026-12-29",
-      "titulo": "Ranking total del mercado asegurador de Buenos Aires a junio de 2026"
+      "url": "https://todoriesgo.com.ar/buenos-aires-ranking-junio-2026/",
+      "imagen": ""
     },
     {
+      "titulo": "Los mercados vuelven a golpear",
       "resumen": "\"Los mercados financieros que reflejan las expectativas -particularmente, el riesgo país- volvieron a retornar a su tendencia negativa\", escribe Horacio Lachman...",
       "fuente": "Todo Riesgo",
       "categoria": "Mercado",
-      "url": "https://todoriesgo.com.ar/mercados-golpear-lachman-economia/",
-      "imagen": "",
       "fecha": "2026-12-29",
-      "titulo": "Los mercados vuelven a golpear"
+      "url": "https://todoriesgo.com.ar/mercados-golpear-lachman-economia/",
+      "imagen": ""
     },
     {
       "titulo": "RUS. Impacto en Movimiento",
