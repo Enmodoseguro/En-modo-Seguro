@@ -287,6 +287,24 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
 .sus-form input{flex:1;min-width:0;font:500 15px var(--display);padding:11px 16px;border-radius:30px;border:1px solid var(--brand-line);background:#fff;color:var(--ink);}
 .sus-form .btn{white-space:nowrap;}
 .sus-ok{flex-basis:100%;margin-top:0;font-size:13.5px;color:var(--brand-ink);}.sus-ok.err{color:#B3261E;}
+/* Instalar en el celular */
+.mnav a.nav-inst{color:#FFB255;}
+.instalar{padding:0 0 46px;text-align:center;}
+.inst-btn{display:inline-flex;align-items:center;gap:8px;font:700 14.5px var(--display);padding:12px 22px;border-radius:30px;border:1.5px solid var(--brand-line,#C9D6EE);background:var(--surface);color:var(--ink);cursor:pointer;min-height:46px;}
+.inst-btn:hover{box-shadow:0 8px 22px rgba(8,21,46,.12);}
+.inst-barra{position:fixed;left:10px;right:10px;bottom:10px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:16px;padding:10px 10px 10px 12px;box-shadow:0 14px 36px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.10);font-size:14px;line-height:1.3;}
+.inst-barra[hidden]{display:none;}
+.inst-barra svg{flex:none;}
+.inst-barra p{flex:1;margin:0;}.inst-barra p b{font-family:var(--display);}
+.inst-barra .btn{min-height:40px;padding:8px 16px;font-size:13.5px;white-space:nowrap;}
+.inst-x{background:none;border:0;color:#C9D8F2;font-size:24px;line-height:1;cursor:pointer;padding:4px 8px;border-radius:8px;min-width:36px;min-height:40px;}
+.inst-modal{position:fixed;inset:0;z-index:70;background:rgba(6,15,38,.62);display:flex;align-items:flex-end;justify-content:center;padding:12px;}
+.inst-modal[hidden]{display:none;}
+.inst-caja{background:#fff;color:var(--ink);border-radius:18px;padding:22px 20px 18px;max-width:420px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.35);}
+.inst-caja h3{font:700 19px var(--display);margin:0 0 12px;}
+.inst-caja ol{margin:0 0 16px;padding-left:22px;font-size:15.5px;line-height:1.5;}
+.inst-caja li{margin-bottom:6px;}
+.inst-caja .btn{width:100%;}
 .fiestas{background:linear-gradient(90deg,#0B2A66,#1E5AB8 55%,#0B2A66);color:#fff;border-bottom:2px solid #FF8C00;}
 .fiestas-in{display:flex;align-items:center;gap:12px;padding:11px 0;}
 .fiestas-in p{flex:1;font-size:14.5px;line-height:1.45;color:#E8EEF9;}.fiestas-in p b{color:#FFB347;font-family:var(--display);}
@@ -373,6 +391,7 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
       <a href="#videos">Videos</a>
       <a href="#rankings">Rankings</a>
       <a href="#eventos" data-ev hidden>Eventos</a>
+      <a href="#" class="nav-inst js-inst" data-lugar="menu" hidden>📱 Llevala en tu celular</a>
     </nav>
     <div class="mast-cta">
       <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
@@ -579,6 +598,24 @@ a{color:inherit;text-decoration:none;}svg{display:block;}
     </div>
   </div>
 </section>
+
+<!-- INSTALAR EN EL CELULAR (solo se muestra en celulares) -->
+<div class="instalar" id="instalar" hidden>
+  <button type="button" class="inst-btn js-inst" data-lugar="final">📱 Llevala en tu celular</button>
+</div>
+<div class="inst-barra" id="instBarra" role="region" aria-label="Instalar En modo seguro" hidden>
+  <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#1E5AB8"/><rect x="6.5" y="12" width="27" height="16" rx="8" fill="#FF8C00"/><circle cx="25.5" cy="20" r="5.8" fill="#fff"/></svg>
+  <p>Tené <b>En modo seguro</b> a un toque.</p>
+  <button type="button" class="btn btn-grad js-inst" data-lugar="barra">Instalar</button>
+  <button type="button" class="inst-x" aria-label="Cerrar">×</button>
+</div>
+<div class="inst-modal" id="instModal" role="dialog" aria-modal="true" aria-labelledby="instTit" hidden>
+  <div class="inst-caja">
+    <h3 id="instTit">Instalala en tu celular</h3>
+    <ol id="instPasos"></ol>
+    <button type="button" class="btn btn-grad" id="instOk">Entendido</button>
+  </div>
+</div>
 
 <!-- FOOTER -->
 <footer class="foot">
@@ -809,6 +846,57 @@ document.getElementById('copiarLink').addEventListener('click',async e=>{
 })();
 </script>
 <!-- Contador de visitas (GoatCounter): sin cookies ni datos personales -->
+<script>
+/* Instalar en el celular: botón al final, opción en el menú y barra desde la segunda visita */
+(function(){
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  var android=/Android/.test(ua);
+  if(!ios&&!android)return;                                   // en la computadora no se muestra
+  var instalada=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+  if(instalada)return;                                        // ya la abrió como app
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(_){return null;}}
+  function ev(n,t){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:n,title:t,event:true});}catch(_){}}
+  var aviso=null, bloque=document.getElementById('instalar'), barra=document.getElementById('instBarra'),
+      modal=document.getElementById('instModal'), pasos=document.getElementById('instPasos');
+  function ocultarTodo(){bloque.hidden=true;barra.hidden=true;document.querySelectorAll('.nav-inst').forEach(function(a){a.hidden=true;});}
+  if(ls('ems_instalada')==='1')return;
+  bloque.hidden=false;
+  document.querySelectorAll('.nav-inst').forEach(function(a){a.hidden=false;});
+
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();aviso=e;});
+  window.addEventListener('appinstalled',function(){ls('ems_instalada','1');ocultarTodo();ev('instalada','App instalada');});
+
+  function mostrarPasos(){
+    pasos.innerHTML=ios
+      ?'<li>Tocá el botón <b>Compartir</b> <span aria-hidden="true">⬆️</span> del navegador.</li><li>Elegí <b>Agregar a inicio</b>.</li><li>Tocá <b>Agregar</b>. Listo: el ícono queda en tu pantalla.</li>'
+      :'<li>Tocá el menú <b>⋮</b> del navegador (arriba a la derecha).</li><li>Elegí <b>Instalar aplicación</b> o <b>Agregar a la pantalla principal</b>.</li><li>Confirmá. Listo: el ícono queda en tu pantalla.</li>';
+    modal.hidden=false;document.getElementById('instOk').focus();
+  }
+  function cerrarModal(){modal.hidden=true;}
+  document.getElementById('instOk').addEventListener('click',cerrarModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)cerrarModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)cerrarModal();});
+
+  document.querySelectorAll('.js-inst').forEach(function(b){
+    b.addEventListener('click',function(e){
+      e.preventDefault();
+      ev('instalar-'+(b.getAttribute('data-lugar')||'boton'),'Tocó Instalar ('+(b.getAttribute('data-lugar')||'')+')');
+      barra.hidden=true;
+      if(aviso){aviso.prompt();aviso.userChoice.then(function(r){if(r&&r.outcome==='accepted'){ls('ems_instalada','1');ocultarTodo();}aviso=null;});}
+      else mostrarPasos();
+    });
+  });
+
+  // Barra: solo desde la segunda visita y si nunca la cerró
+  var visitas=parseInt(ls('ems_visitas')||'0',10)||0;
+  try{if(!sessionStorage.getItem('ems_sesion')){sessionStorage.setItem('ems_sesion','1');visitas++;ls('ems_visitas',String(visitas));}}catch(_){}
+  if(visitas>=2&&ls('ems_barra_cerrada')!=='1'){
+    setTimeout(function(){barra.hidden=false;},2500);
+  }
+  barra.querySelector('.inst-x').addEventListener('click',function(){barra.hidden=true;ls('ems_barra_cerrada','1');});
+})();
+</script>
 <script data-goatcounter="https://enmodoseguro.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
