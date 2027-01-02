@@ -1,7 +1,16 @@
 {
-  "actualizado": "2027-01-02T08:28-03:00",
-  "total": 35,
+  "actualizado": "2027-01-02T12:33-03:00",
+  "total": 36,
   "destacadas": [
+    {
+      "titulo": "Nuevo Régimen de Información de la SSN: plazos y sistemas",
+      "resumen": "La Superintendencia de Seguros de la Nación emitió el 23 de diciembre una circular sobre el nuevo Régimen de Información, que define sistemas disponibles, apertura para estados contables al 31 de diciembre y prórroga de…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2027-01-02",
+      "url": "https://mercadosyseguros.com/nuevo-regimen-de-informacion-de-la-ssn-plazos-y-sistemas/",
+      "imagen": ""
+    },
     {
       "titulo": "SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado",
       "resumen": "Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (se habían…",
@@ -10,15 +19,6 @@
       "fecha": "2026-12-31",
       "url": "https://www.prensaaseguradora.com/post/ssn-10-aseguradoras-concentran-dos-terceras-partes-del-total-del-parque-asegurado",
       "imagen": "https://static.wixstatic.com/media/fa7e3c_b8974ecce6b74a28bfd12b6cc39cce9d~mv2.png/v1/fit/w_886,h_498,al_c,q_80/file.png"
-    },
-    {
-      "titulo": "Seguro argentino: fraude, justicia y la meta de duplicar su peso",
-      "resumen": "ADEAA detalló en 2026 sus tres ejes de trabajo contra el fraude y la litigiosidad, en alianza con la Justicia y la SSN, y plantea para 2027 duplicar el peso del seguro en el PBI argentino.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Regulación",
-      "fecha": "2026-12-31",
-      "url": "https://mercadosyseguros.com/seguro-argentino-fraude-justicia-y-la-meta-de-duplicar-su-peso/",
-      "imagen": ""
     },
     {
       "titulo": "Pese a la evolución positiva del resultado técnico, el seguro perdió terreno frente a la inflación en el primer trimestre del ejercicio 2026/2027",
@@ -31,6 +31,15 @@
     }
   ],
   "normas": [
+    {
+      "titulo": "Nuevo Régimen de Información de la SSN: plazos y sistemas",
+      "resumen": "La Superintendencia de Seguros de la Nación emitió el 23 de diciembre una circular sobre el nuevo Régimen de Información, que define sistemas disponibles, apertura para estados contables al 31 de diciembre y prórroga de…",
+      "fuente": "Mercado y Seguros",
+      "fecha": "2027-01-02",
+      "url": "https://mercadosyseguros.com/nuevo-regimen-de-informacion-de-la-ssn-plazos-y-sistemas/",
+      "organismo": "ssn",
+      "doc": ""
+    },
     {
       "titulo": "SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado",
       "resumen": "Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (se habían…",
@@ -109,15 +118,6 @@
       "fuente": "Mercado y Seguros",
       "fecha": "2026-12-20",
       "url": "https://mercadosyseguros.com/ssn-prohibe-a-libra-seguros-nuevos-contratos-por-fuerte-deficit/",
-      "organismo": "ssn",
-      "doc": ""
-    },
-    {
-      "titulo": "La SSN intimó a una aseguradora a readecuar su Plan de Regularización",
-      "resumen": "El organismo regulador rechazó la propuesta presentada por una compañía tras detectar excesos en los límites de retención de riesgos y le otorgó un plazo perentorio de 30 días para solucionar sus inconsistencias…",
-      "fuente": "El Seguro en Acción",
-      "fecha": "2026-12-17",
-      "url": "https://elseguroenaccion.com.ar/la-ssn-intimo-a-una-aseguradora-a-readecuar-su-plan-de-regularizacion/",
       "organismo": "ssn",
       "doc": ""
     },
@@ -225,6 +225,12 @@
   ],
   "entrevistas": [
     {
+      "id": "d928nEhe5Vs",
+      "titulo": "Juan Mazzini: insurtech, IA y perspectivas 2027",
+      "canal": "EL SEGURO Y LA PREVENCION",
+      "fecha": "2027-01-02T13:00:08+00:00"
+    },
+    {
       "id": "KYifvV_oDwo",
       "titulo": "Entrevista a  Patricio Carballés, Director de ACG – Aseguradora de Créditos y Garantías",
       "canal": "Informe Operadores de Mercado",
@@ -281,6 +287,33 @@
   ],
   "noticias": [
     {
+      "titulo": "Nuevo Régimen de Información de la SSN: plazos y sistemas",
+      "resumen": "La Superintendencia de Seguros de la Nación emitió el 23 de diciembre una circular sobre el nuevo Régimen de Información, que define sistemas disponibles, apertura para estados contables al 31 de diciembre y prórroga de…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Regulación",
+      "fecha": "2027-01-02",
+      "url": "https://mercadosyseguros.com/nuevo-regimen-de-informacion-de-la-ssn-plazos-y-sistemas/",
+      "imagen": ""
+    },
+    {
+      "titulo": "Fundación Mapfre llevó talleres de educación financiera a Chaco",
+      "resumen": "Voluntarios argentinos de Fundación Mapfre viajaron más de 1.000 km a Tres Isletas, Chaco, para dictar talleres de educación financiera, seguridad vial y mecánica ligera, en un año en que el programa de voluntariado fue…",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "fecha": "2027-01-02",
+      "url": "https://mercadosyseguros.com/fundacion-mapfre-llevo-talleres-de-educacion-financiera-a-chaco/",
+      "imagen": ""
+    },
+    {
+      "titulo": "SEGUGUIA 2027: inscripción gratuita para productores de seguros",
+      "resumen": "Todo Riesgo abrió la inscripción gratuita a SEGUGUIA 2027, la nueva Guía Nacional del Seguro digital. El registro es para productores asesores de seguros de todo el país y la plataforma se lanzará en marzo de 2027.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "fecha": "2027-01-02",
+      "url": "https://mercadosyseguros.com/seguguia-2027-inscripcion-gratuita-para-productores-de-seguros/",
+      "imagen": ""
+    },
+    {
       "titulo": "SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado",
       "resumen": "Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (se habían…",
       "fuente": "Prensa Aseguradora",
@@ -305,24 +338,6 @@
       "categoria": "Mercado",
       "fecha": "2026-12-31",
       "url": "https://mercadosyseguros.com/solunion-compra-el-negocio-de-allianz-trade-en-brasil/",
-      "imagen": ""
-    },
-    {
-      "titulo": "AIDA Argentina y FAPASA refuerzan alianza de capacitación en seguros",
-      "resumen": "AIDA Argentina y FAPASA firmaron el 9 de diciembre un convenio que formaliza cuatro años de trabajo conjunto en capacitación en seguros y proyecta nuevas actividades académicas y eventos federales orientados a…",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-31",
-      "url": "https://mercadosyseguros.com/aida-argentina-y-fapasa-refuerzan-alianza-de-capacitacion-en-seguros/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Distribución geográfica del seguro: 60% en Buenos Aires y CABA",
-      "resumen": "En el ejercicio 2025-2026, Buenos Aires y CABA concentraron el 59,8% de las primas de seguros. Santa Fe y Córdoba elevaron la participación de cuatro jurisdicciones al 76,5% del mercado.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-31",
-      "url": "https://mercadosyseguros.com/distribucion-geografica-del-seguro-60-en-buenos-aires-y-caba/",
       "imagen": ""
     },
     {
@@ -360,6 +375,15 @@
       "fecha": "2026-12-31",
       "url": "https://www.prensaaseguradora.com/post/jh-broker-convenci%C3%B3n-anual-y-compromiso-con-la-capacitaci%C3%B3n-y-el-crecimiento-profesional",
       "imagen": "https://static.wixstatic.com/media/fa7e3c_bd1990b2f4b54a338ebf4f62cad3327a~mv2.png/v1/fit/w_886,h_664,al_c,q_80/file.png"
+    },
+    {
+      "resumen": "En el ejercicio 2025-2026, Buenos Aires y CABA concentraron el 59,8% de las primas de seguros. Santa Fe y Córdoba elevaron la participación de cuatro jurisdicciones al 76,5% del mercado.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "url": "https://mercadosyseguros.com/distribucion-geografica-del-seguro-60-en-buenos-aires-y-caba/",
+      "imagen": "",
+      "fecha": "2026-12-31",
+      "titulo": "Distribución geográfica del seguro: 60% en Buenos Aires y CABA"
     },
     {
       "titulo": "EL NORTE. Calificación AAA por Evaluadora Latinoamericana",
@@ -407,24 +431,6 @@
       "titulo": "Riesgos del Trabajo: litigiosidad, costos y nueva agenda"
     },
     {
-      "titulo": "Mercado asegurador: balance 2026 y desafíos para 2027",
-      "resumen": "La edición 800 de El Seguro en Acción llega al cierre de 2026 con un balance del mercado asegurador argentino, sus desafíos técnicos y las perspectivas clave para 2027.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Mercado",
-      "fecha": "2026-12-30",
-      "url": "https://mercadosyseguros.com/mercado-asegurador-balance-2026-y-desafios-para-2027/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Productores de seguros: red nacional y lucha contra el fraude",
-      "resumen": "Diego Peverelli y Gilda Caputto detallan cómo la red nacional Peverelli Caputto asiste a productores en todo el país, previene el fraude en seguros y se adapta a la digitalización y a nuevos riesgos.",
-      "fuente": "Mercado y Seguros",
-      "categoria": "Innovación",
-      "fecha": "2026-12-30",
-      "url": "https://mercadosyseguros.com/productores-de-seguros-red-nacional-y-lucha-contra-el-fraude/",
-      "imagen": ""
-    },
-    {
       "titulo": "En el tercer trimestre de 2026 crecieron los siniestros pagados y repuntó la emisión de pólizas patrimoniales",
       "resumen": "Las aseguradoras pagaron más de 965 mil siniestros entre julio y septiembre, un 0,8% más que en igual período de 2025, aunque un 6,3% menos que en el trimestre anterior. En paralelo, se emitieron más de 11,2 millones de…",
       "fuente": "100% Seguro",
@@ -450,6 +456,24 @@
       "fecha": "2026-12-30",
       "url": "https://todoriesgo.com.ar/alumni-unlp-informe-electromovilidad/",
       "imagen": ""
+    },
+    {
+      "resumen": "La edición 800 de El Seguro en Acción llega al cierre de 2026 con un balance del mercado asegurador argentino, sus desafíos técnicos y las perspectivas clave para 2027.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Mercado",
+      "url": "https://mercadosyseguros.com/mercado-asegurador-balance-2026-y-desafios-para-2027/",
+      "imagen": "",
+      "fecha": "2026-12-30",
+      "titulo": "Mercado asegurador: balance 2026 y desafíos para 2027"
+    },
+    {
+      "resumen": "Diego Peverelli y Gilda Caputto detallan cómo la red nacional Peverelli Caputto asiste a productores en todo el país, previene el fraude en seguros y se adapta a la digitalización y a nuevos riesgos.",
+      "fuente": "Mercado y Seguros",
+      "categoria": "Innovación",
+      "url": "https://mercadosyseguros.com/productores-de-seguros-red-nacional-y-lucha-contra-el-fraude/",
+      "imagen": "",
+      "fecha": "2026-12-30",
+      "titulo": "Productores de seguros: red nacional y lucha contra el fraude"
     },
     {
       "titulo": "Ranking de vehículos expuestos a riesgo con exclusión de las motos a septiembre de 2026",
@@ -575,15 +599,6 @@
       "categoria": "Innovación",
       "fecha": "2026-12-28",
       "url": "https://100seguro.com.ar/ocho-senales-que-dejo-2026-y-anticipan-el-futuro-del-seguro-en-america-latina/",
-      "imagen": ""
-    },
-    {
-      "titulo": "Voluntarios de Fundación Mapfre recorrieron más de 1.000 kilómetros para dar talleres en Tres Isletas, Chaco",
-      "resumen": "Un grupo de voluntarios argentinos compartió su experiencia en educación financiera, seguridad vial y mecánica ligera con chicos, jóvenes y emprendedores de una comunidad que la Fundación acompaña desde hace más de 20…",
-      "fuente": "100% Seguro",
-      "categoria": "Mercado",
-      "fecha": "2026-12-28",
-      "url": "https://100seguro.com.ar/voluntarios-de-fundacion-mapfre-recorrieron-mas-de-1-000-kilometros-para-dar-talleres-en-tres-isletas-chaco/",
       "imagen": ""
     },
     {

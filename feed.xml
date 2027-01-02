@@ -6,12 +6,21 @@
     <atom:link href="https://enmodoseguro.github.io/En-modo-Seguro/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Las noticias del mercado asegurador argentino, reunidas y ordenadas cada día: novedades de la SSN y la SRT, entrevistas y datos del mercado.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:28:59 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:33:41 -0300</lastBuildDate>
     <image>
       <url>https://enmodoseguro.github.io/En-modo-Seguro/icon-192.png</url>
       <title>En modo seguro · Noticias del mercado asegurador</title>
       <link>https://enmodoseguro.github.io/En-modo-Seguro/</link>
     </image>
+    <item>
+      <title>Nuevo Régimen de Información de la SSN: plazos y sistemas</title>
+      <link>https://mercadosyseguros.com/nuevo-regimen-de-informacion-de-la-ssn-plazos-y-sistemas/</link>
+      <guid isPermaLink="false">enmodoseguro-b98c4939a2f8d2c4</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 -0300</pubDate>
+      <category>Regulación</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>La Superintendencia de Seguros de la Nación emitió el 23 de diciembre una circular sobre el nuevo Régimen de Información, que define sistemas disponibles, apertura para estados contables al 31 de diciembre y prórroga de… Fuente: Mercado y Seguros.</description>
+    </item>
     <item>
       <title>SSN. 10 aseguradoras concentran dos terceras partes del total del parque asegurado</title>
       <link>https://www.prensaaseguradora.com/post/ssn-10-aseguradoras-concentran-dos-terceras-partes-del-total-del-parque-asegurado</link>
@@ -20,15 +29,6 @@
       <category>Regulación</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Prensa Aseguradora</source>
       <description>Al 30 de septiembre de 2026, el parque asegurado alcanzó las 15.013.108 unidades, lo que si bien representa una disminución interanual del 0,5% respecto del tercer trimestre de 2025 (se habían… Fuente: Prensa Aseguradora.</description>
-    </item>
-    <item>
-      <title>Seguro argentino: fraude, justicia y la meta de duplicar su peso</title>
-      <link>https://mercadosyseguros.com/seguro-argentino-fraude-justicia-y-la-meta-de-duplicar-su-peso/</link>
-      <guid isPermaLink="false">enmodoseguro-314cdcdb9dfa11fd</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Regulación</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>ADEAA detalló en 2026 sus tres ejes de trabajo contra el fraude y la litigiosidad, en alianza con la Justicia y la SSN, y plantea para 2027 duplicar el peso del seguro en el PBI argentino. Fuente: Mercado y Seguros.</description>
     </item>
     <item>
       <title>Pese a la evolución positiva del resultado técnico, el seguro perdió terreno frente a la inflación en el primer trimestre del ejercicio 2026/2027</title>
@@ -40,6 +40,33 @@
       <description>Los datos de la SSN al 30 de septiembre de 2026 muestran que las primas emitidas netas de anulaciones sumaron $7,47 billones, con una baja real interanual cercana al 5%. El resultado técnico fue positivo por $207 mil… Fuente: 100% Seguro.</description>
     </item>
     <item>
+      <title>Fundación Mapfre llevó talleres de educación financiera a Chaco</title>
+      <link>https://mercadosyseguros.com/fundacion-mapfre-llevo-talleres-de-educacion-financiera-a-chaco/</link>
+      <guid isPermaLink="false">enmodoseguro-622e9ff848fcce6e</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 -0300</pubDate>
+      <category>Mercado</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>Voluntarios argentinos de Fundación Mapfre viajaron más de 1.000 km a Tres Isletas, Chaco, para dictar talleres de educación financiera, seguridad vial y mecánica ligera, en un año en que el programa de voluntariado fue… Fuente: Mercado y Seguros.</description>
+    </item>
+    <item>
+      <title>SEGUGUIA 2027: inscripción gratuita para productores de seguros</title>
+      <link>https://mercadosyseguros.com/seguguia-2027-inscripcion-gratuita-para-productores-de-seguros/</link>
+      <guid isPermaLink="false">enmodoseguro-cbcd7721e142abb5</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 -0300</pubDate>
+      <category>Innovación</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>Todo Riesgo abrió la inscripción gratuita a SEGUGUIA 2027, la nueva Guía Nacional del Seguro digital. El registro es para productores asesores de seguros de todo el país y la plataforma se lanzará en marzo de 2027. Fuente: Mercado y Seguros.</description>
+    </item>
+    <item>
+      <title>Seguro argentino: fraude, justicia y la meta de duplicar su peso</title>
+      <link>https://mercadosyseguros.com/seguro-argentino-fraude-justicia-y-la-meta-de-duplicar-su-peso/</link>
+      <guid isPermaLink="false">enmodoseguro-314cdcdb9dfa11fd</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Regulación</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>ADEAA detalló en 2026 sus tres ejes de trabajo contra el fraude y la litigiosidad, en alianza con la Justicia y la SSN, y plantea para 2027 duplicar el peso del seguro en el PBI argentino. Fuente: Mercado y Seguros.</description>
+    </item>
+    <item>
       <title>Solunion compra el negocio de Allianz Trade en Brasil</title>
       <link>https://mercadosyseguros.com/solunion-compra-el-negocio-de-allianz-trade-en-brasil/</link>
       <guid isPermaLink="false">enmodoseguro-f4c97a5a4c5d5c60</guid>
@@ -47,24 +74,6 @@
       <category>Mercado</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
       <description>Solunion, la joint venture de Allianz Trade y Mapfre, acordó comprar el negocio de Allianz Trade en Brasil. El cierre está previsto para fines de 2027 y ampliará su plataforma de seguros de crédito y caución a 16… Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
-      <title>AIDA Argentina y FAPASA refuerzan alianza de capacitación en seguros</title>
-      <link>https://mercadosyseguros.com/aida-argentina-y-fapasa-refuerzan-alianza-de-capacitacion-en-seguros/</link>
-      <guid isPermaLink="false">enmodoseguro-5ee2a0d5b7f6fcf8</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>AIDA Argentina y FAPASA firmaron el 9 de diciembre un convenio que formaliza cuatro años de trabajo conjunto en capacitación en seguros y proyecta nuevas actividades académicas y eventos federales orientados a… Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
-      <title>Distribución geográfica del seguro: 60% en Buenos Aires y CABA</title>
-      <link>https://mercadosyseguros.com/distribucion-geografica-del-seguro-60-en-buenos-aires-y-caba/</link>
-      <guid isPermaLink="false">enmodoseguro-93d39be50726fe40</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>En el ejercicio 2025-2026, Buenos Aires y CABA concentraron el 59,8% de las primas de seguros. Santa Fe y Córdoba elevaron la participación de cuatro jurisdicciones al 76,5% del mercado. Fuente: Mercado y Seguros.</description>
     </item>
     <item>
       <title>Allianz se suma a proyecto de Escuela Formativa de Básquet</title>
@@ -103,6 +112,15 @@
       <description>La compañía, nacida en Mendoza hace más de 25 años y con presencia en distintas provincias del país, reunió a su equipo en una jornada de formación y planificación de cara a 2027. La… Fuente: Prensa Aseguradora.</description>
     </item>
     <item>
+      <title>Distribución geográfica del seguro: 60% en Buenos Aires y CABA</title>
+      <link>https://mercadosyseguros.com/distribucion-geografica-del-seguro-60-en-buenos-aires-y-caba/</link>
+      <guid isPermaLink="false">enmodoseguro-93d39be50726fe40</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Mercado</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>En el ejercicio 2025-2026, Buenos Aires y CABA concentraron el 59,8% de las primas de seguros. Santa Fe y Córdoba elevaron la participación de cuatro jurisdicciones al 76,5% del mercado. Fuente: Mercado y Seguros.</description>
+    </item>
+    <item>
       <title>EL NORTE. Calificación AAA por Evaluadora Latinoamericana</title>
       <link>https://www.prensaaseguradora.com/post/el-norte-calificaci%C3%B3n-aaa-por-evaluadora-latinoamericana</link>
       <guid isPermaLink="false">enmodoseguro-d5815010ef849b86</guid>
@@ -139,24 +157,6 @@
       <description>La SRT detectó una brecha de 11,3 puntos entre incapacidades administrativas y judiciales y estimó un sobrecosto de USD 2.347 millones en 2026. Claves normativas y propuestas para bajar la litigiosidad. Fuente: Mercado y Seguros.</description>
     </item>
     <item>
-      <title>Mercado asegurador: balance 2026 y desafíos para 2027</title>
-      <link>https://mercadosyseguros.com/mercado-asegurador-balance-2026-y-desafios-para-2027/</link>
-      <guid isPermaLink="false">enmodoseguro-d27603430305353e</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>La edición 800 de El Seguro en Acción llega al cierre de 2026 con un balance del mercado asegurador argentino, sus desafíos técnicos y las perspectivas clave para 2027. Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
-      <title>Productores de seguros: red nacional y lucha contra el fraude</title>
-      <link>https://mercadosyseguros.com/productores-de-seguros-red-nacional-y-lucha-contra-el-fraude/</link>
-      <guid isPermaLink="false">enmodoseguro-1553454b30fac6be</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Innovación</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
-      <description>Diego Peverelli y Gilda Caputto detallan cómo la red nacional Peverelli Caputto asiste a productores en todo el país, previene el fraude en seguros y se adapta a la digitalización y a nuevos riesgos. Fuente: Mercado y Seguros.</description>
-    </item>
-    <item>
       <title>En el tercer trimestre de 2026 crecieron los siniestros pagados y repuntó la emisión de pólizas patrimoniales</title>
       <link>https://100seguro.com.ar/en-el-tercer-trimestre-de-2026-crecieron-los-siniestros-pagados-y-repunto-la-emision-de-polizas-patrimoniales/</link>
       <guid isPermaLink="false">enmodoseguro-7b0cb5fbd0ab6e22</guid>
@@ -182,6 +182,24 @@
       <category>Mercado</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Todo Riesgo</source>
       <description>Además de compartir los avances de su investigación, los integrantes de ALUMNI convocaron a referentes de la Universidad Nacional de La Plata (UNLP) que trabajan sobre la misma temática... Fuente: Todo Riesgo.</description>
+    </item>
+    <item>
+      <title>Mercado asegurador: balance 2026 y desafíos para 2027</title>
+      <link>https://mercadosyseguros.com/mercado-asegurador-balance-2026-y-desafios-para-2027/</link>
+      <guid isPermaLink="false">enmodoseguro-d27603430305353e</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Mercado</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>La edición 800 de El Seguro en Acción llega al cierre de 2026 con un balance del mercado asegurador argentino, sus desafíos técnicos y las perspectivas clave para 2027. Fuente: Mercado y Seguros.</description>
+    </item>
+    <item>
+      <title>Productores de seguros: red nacional y lucha contra el fraude</title>
+      <link>https://mercadosyseguros.com/productores-de-seguros-red-nacional-y-lucha-contra-el-fraude/</link>
+      <guid isPermaLink="false">enmodoseguro-1553454b30fac6be</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Innovación</category>
+      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Mercado y Seguros</source>
+      <description>Diego Peverelli y Gilda Caputto detallan cómo la red nacional Peverelli Caputto asiste a productores en todo el país, previene el fraude en seguros y se adapta a la digitalización y a nuevos riesgos. Fuente: Mercado y Seguros.</description>
     </item>
     <item>
       <title>Ranking de vehículos expuestos a riesgo con exclusión de las motos a septiembre de 2026</title>
@@ -263,24 +281,6 @@
       <category>Innovación</category>
       <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Prensa Aseguradora</source>
       <description>La Unión Argentina de Salud (UAS) dio a conocer su opinión sobre la transformación de la ANMAT y destacó especialmente el fortalecimiento de sus competencias en materia de evaluación de… Fuente: Prensa Aseguradora.</description>
-    </item>
-    <item>
-      <title>Descenso interanual del 0,5% en los vehículos expuestos a riesgo a septiembre de 2026</title>
-      <link>https://todoriesgo.com.ar/septiembre-vehiculos-expuestos-2026/</link>
-      <guid isPermaLink="false">enmodoseguro-11b3f0d10fc342cb</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Todo Riesgo</source>
-      <description>Fuente: Todo Riesgo.</description>
-    </item>
-    <item>
-      <title>Ranking total del mercado asegurador de Buenos Aires a junio de 2026</title>
-      <link>https://todoriesgo.com.ar/buenos-aires-ranking-junio-2026/</link>
-      <guid isPermaLink="false">enmodoseguro-9d1c2b79074b09c0</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Mercado</category>
-      <source url="https://enmodoseguro.github.io/En-modo-Seguro/">Todo Riesgo</source>
-      <description>Fuente: Todo Riesgo.</description>
     </item>
   </channel>
 </rss>
